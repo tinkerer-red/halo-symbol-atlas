@@ -20,9 +20,9 @@ builds that never had a `.map` still get named.
 ## By the numbers
 
 - **274 binaries** across the series, keyed by SHA-256.
-- **13.6M named function instances**; **402,709 distinct symbols**.
-- Three provenance tiers: **7.69M `map`** (ground truth), **5.92M `exact`**
-  (byte/structure-identical propagation), **15.8k `fuzzy`** (≥0.905, conflict-culled).
+- **13.0M named function instances**; **402,709 distinct symbols**.
+- Three provenance tiers: **7.69M `map`** (ground truth), **5.30M `exact`**
+  (byte/structure-identical propagation), **9.6k `fuzzy`** (≥0.905, conflict-culled).
 - Every symbol the maps carry — Bungie/343 **engine code and statically-linked
   libraries** (Havok, C-runtime, Bink). The `lib` field tags each one's origin
   (`ailib:`, `objectslib:`, `hkbase:`, `LIBCMT:` …) so you can filter to just game
@@ -30,13 +30,21 @@ builds that never had a `.map` still get named.
 
 | game | binaries | names | map | exact (propagated) |
 |---|---:|---:|---:|---:|
-| Halo 4 | 161 | 10,743,353 | 6,929,166 | 3,802,777 |
-| Halo 3 | 29 | 873,866 | 346,968 | 526,069 |
-| Halo Reach | 17 | 782,939 | 410,003 | 370,332 |
-| Halo 2 Anniversary | 13 | 615,822 | 0 | 615,706 |
-| Halo 2 Anniversary MP alpha | 12 | 575,836 | 0 | 575,756 |
-| Halo: CE Anniversary | 4 | 28,173 | 0 | 27,611 |
-| Halo 3: ODST | 1 | 3,404 | 0 | 3,273 |
+| Halo 4 | 161 | 10,362,930 | 6,929,166 | 3,427,279 |
+| Halo 3 | 29 | 805,976 | 346,968 | 458,404 |
+| Halo Reach | 17 | 730,183 | 410,003 | 318,085 |
+| Halo 2 Anniversary | 13 | 551,913 | 0 | 551,912 |
+| Halo 2 Anniversary MP alpha | 12 | 517,839 | 0 | 517,839 |
+| Halo: CE Anniversary | 4 | 25,726 | 0 | 25,432 |
+| Halo 3: ODST | 1 | 3,120 | 0 | 3,037 |
+
+**Size floors (why some small functions aren't named).** Propagation is gated by
+function size, because distinct trivial functions genuinely share identical code
+(fifty different getters all compile to the same three instructions). Measured
+against the map ground truth: `map` names are applied at **all sizes** (a build's
+own map is truth for its own binary); `exact` propagation requires **>16
+instructions** (~91%+ same-function precision); `fuzzy` requires **≥50
+instructions** (n-gram identity is unreliable below that even when unambiguous).
 
 H2A / H2A-MP / HCEA / ODST have **zero** maps of their own — every name reached
 them by propagation from Halo 4's maps (shared MCC-era engine).
