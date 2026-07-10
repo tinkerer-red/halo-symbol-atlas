@@ -1,4 +1,4 @@
-{"sha256":"b9013913f1a494d25e9b63e38a91aed6453415fbe3d075f2bad8de5c75d81009","md5":"c06ab9b7c73c27023cac92627947923a","byte_size":24309760,"game":"halo_4","platform":"x360","arch":"ppc","build_tag":"2011-10-20_08257_11_10_20_0230-0_retail__midnight_cache_profile_xex","date":"2011-10-20","symbol_count":4511,"tiers":{"exact":4471,"fuzzy":40},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
+{"sha256":"b9013913f1a494d25e9b63e38a91aed6453415fbe3d075f2bad8de5c75d81009","md5":"c06ab9b7c73c27023cac92627947923a","byte_size":24309760,"game":"halo_4","platform":"x360","arch":"ppc","build_tag":"2011-10-20_08257_11_10_20_0230-0_retail__midnight_cache_profile_xex","date":"2011-10-20","symbol_count":4700,"tiers":{"exact":4654,"fuzzy":46},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
 {"off":"0x82280018","name":"??_H@YAXPAXIHP6APAX0@Z@Z","lib":"i shell_xenon.obj","tier":"exact"}
 {"off":"0x82280058","name":"??_I@YAXPAXIHP6AX0@Z@Z","lib":"i threadlib:async_setup.obj","tier":"exact"}
 {"off":"0x822800c0","name":"?shell_build_string_is_compatible@@YA_NPBD@Z","lib":"shell.obj","tier":"exact"}
@@ -9,19 +9,181 @@
 {"off":"0x822809a0","name":"?shell_halt_if_necessary@@YAXXZ","lib":"shell_xenon.obj","tier":"exact"}
 {"off":"0x822809f8","name":"?utility_drive_update@@YAXXZ","lib":"shell_xenon.obj","tier":"exact"}
 {"off":"0x82280de0","name":"?determine_running_off_dvd@@YAXXZ","lib":"shell_xenon.obj","tier":"exact"}
-{"off":"0x82281860","name":"VerifyCachePartitionData","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x82282d90","name":"XSetFileCacheSize","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x82283178","name":"XapiShowErrorAndWait","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228add8","name":"DeleteFileA","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228b698","name":"XapipCreateThread","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228b7c8","name":"SetThreadPriority","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228b958","name":"GetExitCodeThread","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228ba30","name":"XSetThreadProcessor","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228bce8","name":"rtinit","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228bdc8","name":"XRegisterThreadNotifyRoutine","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228bf28","name":"XapiInitProcess","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228c038","name":"XapiThreadStartup","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228d2b8","name":"RtlSizeHeap","lib":"recomp:twist84","tier":"exact"}
+{"off":"0x82281058","name":"CloseHandle","lib":"xapilibd:closehandle.obj","tier":"exact"}
+{"off":"0x822810c0","name":"CreateFileA","lib":"xapilibi:createfile.obj","tier":"exact"}
+{"off":"0x822812c0","name":"GetDiskFreeSpaceExA","lib":"xapilibi:getdiskfreespaceex.obj","tier":"exact"}
+{"off":"0x822813e8","name":"GetVolumeInformationA","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82281808","name":"XapiGetCurrentTitleId","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82281860","name":"VerifyCachePartitionData","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x822818f0","name":"WriteCachePartitionData","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82281a30","name":"CommitSuicide","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82281d78","name":"FlushStfDrive","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82281e78","name":"XapiValidateDiskPartitionEx","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82282070","name":"MountDrive","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82282100","name":"UnmountDrives","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x822821f8","name":"MountDrives","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x822822a8","name":"InternalFlush","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82282350","name":"XFlushUtilityDrive","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x822823a8","name":"XUnmountUtilityDriveInternal","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x822826c0","name":"XMountUtilityDriveFileSystem","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82282b70","name":"XMountUtilityDriveEx","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82282c18","name":"TitleTerminateNotification","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82282c40","name":"XMountUtilityDriveUseStfc","lib":"xapilibd:stfcmounttable.obj","tier":"exact"}
+{"off":"0x82282cb0","name":"MoveFileA","lib":"xapilibi:filemisc.obj","tier":"exact"}
+{"off":"0x82282d90","name":"XSetFileCacheSize","lib":"xapilibi:filemisc.obj","tier":"exact"}
+{"off":"0x82282eb0","name":"Sleep","lib":"xapilibi:sleep.obj","tier":"exact"}
+{"off":"0x82282ef0","name":"CreateThread","lib":"xapilibi:createthread.obj","tier":"exact"}
+{"off":"0x82282f50","name":"XInputGetCapabilities","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x82282f90","name":"XInputGetState","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x82282fe8","name":"XInputSetState","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x822830c8","name":"XInputGetKeystrokeEx","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x82283120","name":"XInputGetKeystroke","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x82283178","name":"XapiShowErrorAndWait","lib":"xapilibi:xapi0.obj","tier":"exact"}
+{"off":"0x82283238","name":"XapiLookupString","lib":"xapilibd:xapi0.obj","tier":"exact"}
+{"off":"0x822832d8","name":"XapiPAL50Incompatible","lib":"xapilibi:xapi0.obj","tier":"exact"}
+{"off":"0x822834c8","name":"mainCRTStartup","lib":"xapilibi:xapi0.obj","tier":"exact"}
+{"off":"0x822836a8","name":"RtlSetLastError","lib":"xapilibi:rtlerror.obj","tier":"exact"}
+{"off":"0x822836f0","name":"RtlSetLastNTError","lib":"xapilibi:rtlerror.obj","tier":"exact"}
+{"off":"0x82283738","name":"RtlGetLastError","lib":"xapilibi:rtlerror.obj","tier":"exact"}
+{"off":"0x82283788","name":"SetLastError","lib":"xapilibi:setlasterror.obj","tier":"exact"}
+{"off":"0x822837f8","name":"StfcMoveBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822838b8","name":"StfcLookupBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283988","name":"StfcCleanBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283ac0","name":"StfcDiscardBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283b80","name":"StfcMapExistingBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283c08","name":"StfcResetBlockCache","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82283c90","name":"StfcResetWriteableBlockCache","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283ce8","name":"StfcSetInAllocationSupport","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283d58","name":"StfcBuildVolumeDescriptorFn","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283e78","name":"StfcResetWriteableDirectoryEntries","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283ed0","name":"StfcComputeNumberOfDataBlocks","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82283fb8","name":"StfcCreateDevice","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284338","name":"StfcDismountVolume","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x822843c8","name":"StfcDriverShutdown","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284438","name":"StfcAllocateFcb","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x822844d0","name":"StfcCreateFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284648","name":"StfcCreateCloneFcb","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284710","name":"StfcDereferenceFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822847a0","name":"StfcReferenceFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822848f8","name":"StfcFindOpenChildFcb","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x822849a0","name":"StfcIsLevel0HashBlockResident","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284a38","name":"StfcTestForFullyCachedRead","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284ab8","name":"StfcIsValidFileName","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284b78","name":"StfcTimeStampToTime","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284c08","name":"StfcTimeToTimeStamp","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284cc0","name":"StfcComputeLevelNBackingHashBlockNumber","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284d78","name":"StfcResetWriteableDirectoryBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284e80","name":"StfcEndDataBlockUpdate","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284f38","name":"StfcFillDirectoryEntryFromFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285080","name":"StfcFsdQueryVolumeInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285208","name":"StfcSynchronousReadFile","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822852b8","name":"StfcSynchronousWriteFile","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285368","name":"StfcSynchronousWriteFileGather","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285418","name":"StfcWorkerThread","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285548","name":"StfcFsdQueueWorkerThread","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82285620","name":"StfcInitializeWorkerThreadContext","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822856e0","name":"StfcSetPersistentStatus","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285750","name":"ObDissectName","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82285830","name":"IopCopyTemplateFileName","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285970","name":"IoCreateDirectoryEnumContext","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285a70","name":"IoIsNameInExpression","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285b80","name":"StfcFlushBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285cf0","name":"StfcFlushInAllocationSupportBlocks","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285d78","name":"StfcAllocateBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285e60","name":"StfcMapNewBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286040","name":"StfcMapNewEmptyBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286150","name":"StfcMapReadableHashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286318","name":"StfcMapWriteableHashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822866d8","name":"StfcMapWriteableDataBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286760","name":"StfcMapWriteableCopyOfDataBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286800","name":"StfcFlushBlockCache","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822868d0","name":"StfcFsdClose","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82286950","name":"StfcOpenTargetDirectory","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286a60","name":"StfcRefreshDirectoryEntryFromOpenChildFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286b10","name":"StfcQueryNetworkOpenInformation","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82286ba8","name":"StfcFsdQueryInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286ca0","name":"StfcFsdFlushBuffers","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82286d10","name":"StfcByteOffsetToBlockNumber","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287028","name":"StfcLookupElementNameInDirectory","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287228","name":"StfcFindExitingBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287330","name":"StfcExtendBackingFileSize","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287568","name":"StfcAllocateBlocksFromLevel0HashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822876c8","name":"StfcAllocateBlocksFromLevelNHashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822878c8","name":"StfcAllocateBlocks","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287ae8","name":"StfcFreeBlocksFromLevel0HashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287c78","name":"StfcFreeBlocksFromLevelNHashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287e90","name":"StfcFreeBlocks","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287f50","name":"StfcFsdDirectoryControl","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288140","name":"StfcPreloadLevel0Hashblocks","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x822881b0","name":"StfcNonCachedRead","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288440","name":"StfcFullyCachedRead","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288540","name":"StfcPartiallyCachedRead","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822886c8","name":"StfcFsdRead","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82288860","name":"StfcEnsureWriteableBlocksAvailable","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288ac8","name":"StfcBeginDataBlockUpdate","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288eb8","name":"StfcBeginDirectoryEntryUpdate","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288f40","name":"StfcUpdateDirectoryEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288fc8","name":"StfcEnsureWriteableDirectoryEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289050","name":"StfcDeleteFileAllocation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822890e8","name":"StfcTruncateFileAllocation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822891b0","name":"StfcExtendFileAllocation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822892d0","name":"StfcSetAllocationSize","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822893c0","name":"StfcFsdWrite","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289670","name":"StfcFsdCleanup","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289780","name":"StfcCreateNewFile","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289908","name":"StfcOverwriteExistingFile","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289990","name":"StfcFsdCreate","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289f48","name":"StfcFlushUpdateDirectoryEntries","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289fb8","name":"StfcControlDevice","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a138","name":"StfcSetBasicInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a270","name":"StfcSetRenameInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a528","name":"StfcSetDispositionInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a5f0","name":"StfcSetEndOfFileInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a6a0","name":"StfcFsdSetInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a8d0","name":"XapiFormatFATVolumeEx","lib":"xapilibi:format.obj","tier":"exact"}
+{"off":"0x8228ace0","name":"SetFileAttributesA","lib":"xapilibd:setfileattributesa.obj","tier":"exact"}
+{"off":"0x8228add8","name":"DeleteFileA","lib":"xapilibd:deletefile.obj","tier":"exact"}
+{"off":"0x8228aea0","name":"CopyFileExA","lib":"xapilibi:copyfile.obj","tier":"exact"}
+{"off":"0x8228b260","name":"WaitForSingleObjectEx","lib":"xapilibi:waitforsingleobjectex.obj","tier":"exact"}
+{"off":"0x8228b2e0","name":"RtlpFormatTimeOut","lib":"xapilibi:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b340","name":"RtlFindFirstFile","lib":"xapilibi:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b4e0","name":"RtlFindNextFile","lib":"xapilibd:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b560","name":"RtlRemoveDirectory","lib":"xapilibi:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b610","name":"RtlSleep","lib":"xapilibi:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b698","name":"XapipCreateThread","lib":"xapilibd:xapipcreatethread.obj","tier":"exact"}
+{"off":"0x8228b728","name":"XGetOverlappedResult","lib":"xapilibi:xgetoverlappedresult.obj","tier":"exact"}
+{"off":"0x8228b7c8","name":"SetThreadPriority","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228b900","name":"SuspendThread","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228b958","name":"GetExitCodeThread","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228ba30","name":"XSetThreadProcessor","lib":"xapilibd:xthread.obj","tier":"exact"}
+{"off":"0x8228baf8","name":"GetCurrentProcessorNumber","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228bb30","name":"UnhandledExceptionFilter","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228bc00","name":"_cinit","lib":"xapilibi:xapi0dat.obj","tier":"exact"}
+{"off":"0x8228bce8","name":"_rtinit","lib":"xapilibd:xapi0dat.obj","tier":"exact"}
+{"off":"0x8228bd58","name":"XapiCallThreadNotifyRoutines","lib":"xapilibd:xregisterthreadnotifyroutine.obj","tier":"exact"}
+{"off":"0x8228bdc8","name":"XRegisterThreadNotifyRoutine","lib":"xapilibd:xregisterthreadnotifyroutine.obj","tier":"exact"}
+{"off":"0x8228be40","name":"XapiInitHeap","lib":"xapilibi:xapiinit.obj","tier":"exact"}
+{"off":"0x8228bf28","name":"XapiInitProcess","lib":"xapilibd:xapiinit.obj","tier":"exact"}
+{"off":"0x8228bf88","name":"LocalFree","lib":"xapilibd:localfree.obj","tier":"exact"}
+{"off":"0x8228bfd8","name":"LocalAlloc","lib":"xapilibi:localalloc.obj","tier":"exact"}
+{"off":"0x8228c038","name":"XapiThreadStartup","lib":"xapilibi:xapithreadstartup.obj","tier":"exact"}
+{"off":"0x8228c0c0","name":"XapiInitDebugHeap","lib":"xapilibi:xapidebugheap.obj","tier":"exact"}
+{"off":"0x8228c170","name":"NtAllocateVirtualMemoryWrapper","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228c1c0","name":"RtlpCreateUnCommittedRange","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228c3a8","name":"RtlpInsertUnCommittedPages","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228c4d0","name":"RtlpFindAndCommitPages","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228c778","name":"RtlpCoalesceFreeBlocks","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228cb88","name":"RtlpInsertFreeBlock","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228ccd8","name":"RtlpGetExtraStuffPointer","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228cd30","name":"RtlpGrowBlockInPlace","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228d2b8","name":"RtlSizeHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228d370","name":"RtlpInitializeHeapSegment","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228d4e8","name":"RtlpExtendHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228d738","name":"RtlpDeCommitFreeBlock","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228daa8","name":"RtlCreateHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228e990","name":"RtlFreeHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228ec90","name":"RtlReAllocateHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228f5a8","name":"LocalSize","lib":"xapilibi:xapiheap.obj","tier":"exact"}
 {"off":"0x8228f690","name":"?version_get_build_identifier@@YA_JXZ","lib":"corelib:version.obj","tier":"fuzzy"}
 {"off":"0x8228fa58","name":"?ascii_isspace@@YA_ND@Z","lib":"corelib:cseries_string.obj","tier":"exact"}
 {"off":"0x8228fa80","name":"?ascii_tolower@@YAJJ@Z","lib":"corelib:cseries_string.obj","tier":"exact"}
@@ -134,7 +296,7 @@
 {"off":"0x822a3938","name":"?sound_category_get_index@@YAHPBD@Z","lib":"blamlib:sound_manager.obj","tier":"exact"}
 {"off":"0x822a39a0","name":"?sound_category_modify@@YAXPBD_N@Z","lib":"blamlib:sound_manager.obj","tier":"exact"}
 {"off":"0x822a3a70","name":"?sound_manager_debug_sound_channel_set_fadeout_time@@YAXM@Z","lib":"blamlibxbox 360cache_test:sound_manager.obj","tier":"exact"}
-{"off":"0x822a3ab0","name":"?DotProduct@@YAMPBU_D3DVECTOR@@0@Z","lib":"i graphicslibxbox 360cache_test:render_lights.obj","tier":"exact"}
+{"off":"0x822a3ab0","name":"?DotProduct@AkMath@@YAMABUAkVector@@0@Z","lib":"i graphicslibxbox 360cache_test:render_lights.obj","tier":"exact"}
 {"off":"0x822a3ad8","name":"?normalize_and_clamp_linear@@YAMMMM_N@Z","lib":"i objectslibxbox 360cache_test:weapons.obj","tier":"exact"}
 {"off":"0x822a3b60","name":"?interpolate_frequency_scalar@@YAXPAMMM@Z","lib":"i blamlibxbox 360cache_test:sound_manager.obj","tier":"exact"}
 {"off":"0x822a3c10","name":"?sound_definition_map_pitch@@YAMPBUs_cache_file_sound_definition@@MM@Z","lib":"i blamlibxbox 360cache_test:sound_manager.obj","tier":"exact"}
@@ -147,13 +309,14 @@
 {"off":"0x822a6a30","name":"?sound_definition_get_debug_name@@YAPBDJ@Z","lib":"blamlib:sound_manager.obj","tier":"exact"}
 {"off":"0x822a78d8","name":"?sound_impulse_new@@YAJJJPBUs_sound_impulse_definition@@PAW4e_sound_impulse_new_failure_reason@@_N@Z","lib":"blamlib:sound_manager.obj","tier":"exact"}
 {"off":"0x822a9120","name":"?refresh_channel_sounds_for_idle@@YAXXZ","lib":"blamlibxbox 360cache_play:sound_manager.obj","tier":"exact"}
-{"off":"0x822ae490","name":"bufScaleDelayZero","lib":"recomp:twist84","tier":"exact"}
+{"off":"0x822ae490","name":"??0CLockSurface@D3DXTex@@QAA@XZ","lib":"d3dx9:clock.obj","tier":"exact"}
 {"off":"0x822ae720","name":"?clear@c_minidump_secure_writer_helper@@QAAXXZ","lib":"blamlibxbox 360cache_test:minidump_secure_writer_helper.obj","tier":"exact"}
 {"off":"0x822aea78","name":"?input_flush@@YAXXZ","lib":"blamlibxbox 360cache_test:input_xenon.obj","tier":"exact"}
 {"off":"0x822aed40","name":"?input_get_gamepad_state@@YAPBUgamepad_state@@F@Z","lib":"blamlibxbox 360cache_profile:input_xenon.obj","tier":"exact"}
 {"off":"0x822aedf8","name":"?input_update_gamepads_rumble@@YAXXZ","lib":"blamlibxbox 360cache_profile:input_xenon.obj","tier":"exact"}
 {"off":"0x822af2a8","name":"?input_initialize@@YA_NXZ","lib":"blamlibxbox 360cache_profile:input_xenon.obj","tier":"exact"}
 {"off":"0x822af568","name":"?game_state_can_save_to_persistent_storage@@YA_NXZ","lib":"blamlibxbox 360cache_test:game_state.obj","tier":"exact"}
+{"off":"0x822af638","name":"?AddStateGroup@CAkParameterNodeBase@@QAAPAVAkStateGroupChunk@@K@Z","lib":"akSoundEngine:AkParameterNodeBase.obj","tier":"fuzzy"}
 {"off":"0x822afce0","name":"?game_state_allocation_record@@YAXJPBD0J_N@Z","lib":"blamlibxbox 360cache_test:game_state.obj","tier":"exact"}
 {"off":"0x822afe80","name":"?game_state_read_header_from_persistent_storage_blocking@@YA_NW4e_controller_index@@PAUs_game_state_header@@@Z","lib":"blamlibxbox 360cache_test:game_state.obj","tier":"exact"}
 {"off":"0x822b00d8","name":"?get_memory_configuration@c_game_state_compressor_callback@@UAAXW4e_map_memory_configuration@@PAUs_optional_cache_user_memory_configuration@@@Z","lib":"blamlibxbox 360cache_test:game_state.obj","tier":"exact"}
@@ -694,6 +857,7 @@
 {"off":"0x8234d0d0","name":"?get_perspective@c_director@@QBA?AW4e_director_perspective@@XZ","lib":"blamlibxbox 360cache_test:director.obj","tier":"exact"}
 {"off":"0x8234d1b0","name":"?in_free_camera_mode@c_director@@QBA_NXZ","lib":"blamlib:director.obj","tier":"exact"}
 {"off":"0x8234d2b8","name":"?get_currently_viewed_player@c_director@@QBAJXZ","lib":"blamlibxbox 360cache_test:director.obj","tier":"exact"}
+{"off":"0x823511b8","name":"?sound_xaudio_xenon_get_custom_music_playing@@YA_NXZ","lib":"blamlibxbox 360cache_test:sound_xaudio_xenon.obj","tier":"exact"}
 {"off":"0x82351238","name":"?matrix4x3_identity@@YAXPAUreal_matrix4x3@@@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
 {"off":"0x82351280","name":"?matrix4x3_inverse@@YAXPBUreal_matrix4x3@@PAU1@@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
 {"off":"0x823513a0","name":"?matrix4x3_scale@@YAXPAUreal_matrix4x3@@M@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
@@ -978,6 +1142,7 @@
 {"off":"0x823c3e58","name":"?predicted_resources_add_resources_from_player_configuration_type@@YAXPAVc_tag_resource_collector@@JJ@Z","lib":"blamlibxbox 360cache_play:predicted_resources.obj","tier":"exact"}
 {"off":"0x823c3fe8","name":"?is_codec_index@c_cache_file_tag_resource_codec_library@@QBA_NJ@Z","lib":"blamlibxbox 360cache_test:cache_file_tag_resource_codec_library.obj","tier":"exact"}
 {"off":"0x823c4130","name":"?get_codec_index@c_cache_file_tag_resource_codec_library@@QBAJABUs_cache_file_codec_definition@@@Z","lib":"blamlibxbox 360cache_test:cache_file_tag_resource_codec_library.obj","tier":"exact"}
+{"off":"0x823c4230","name":"GetCurrentProcessorNumber","lib":"xapilibd:xthread.obj","tier":"fuzzy"}
 {"off":"0x823c42d0","name":"?done@c_cache_file_decompression_task@@QBA_NXZ","lib":"blamlibxbox 360cache_test:cache_file_codec_work.obj","tier":"exact"}
 {"off":"0x823c4b38","name":"??0c_cache_file_async_task_read_stream@@QAA@Us_file_handle@@KK@Z","lib":"i blamlibxbox 360cache_test:cache_file_codec_work.obj","tier":"exact"}
 {"off":"0x823c58c0","name":"?scenario_structure_bsp_get@@YAPBUstructure_bsp@@PBUScenario@@J@Z","lib":"blamlib:scenario_definitions.obj","tier":"exact"}
@@ -993,7 +1158,9 @@
 {"off":"0x823c7360","name":"?is_managing_effect@c_impact@@QBA_NXZ","lib":"blamlibxbox 360cache_test:impacts.obj","tier":"exact"}
 {"off":"0x823cbb40","name":"??0c_mopp_bv_tree_shape@@QAA@PBVhkpShapeCollection@@PBVhkpMoppCode@@M_N@Z","lib":"i blamlibxbox 360cache_test:havok_component.obj","tier":"exact"}
 {"off":"0x823cbbd8","name":"?levels_initialize@@YAXXZ","lib":"blamlibxbox 360cache_profile:levels.obj","tier":"exact"}
+{"off":"0x823cbe18","name":"GetCurrentProcessorNumber","lib":"xapilibd:xthread.obj","tier":"fuzzy"}
 {"off":"0x823cbf40","name":"?get_aabb_phantom@c_havok_component@@QAAPAVhkpAabbPhantom@@XZ","lib":"blamlibxbox 360cache_play:havok_component.obj","tier":"exact"}
+{"off":"0x823cbff0","name":"?calcAntiClockwiseTriangleNormal@hkpMeshWeldingUtility@@SAXABVhkVector4@@00AAV2@@Z","lib":"hkpcollide:hkpMeshWeldingUtility.obj","tier":"exact"}
 {"off":"0x823cc040","name":"?setWorldSelectFlagsNeg@hkpMotion@@QAAXHHH@Z","lib":"i blamlibxbox 360cache_test:havok_component.obj","tier":"exact"}
 {"off":"0x823cc1b0","name":"??_EhkpSingleShapeContainer@@UAAPAXI@Z","lib":"i blamlib:havok_component.obj","tier":"exact"}
 {"off":"0x823cc858","name":"?get_rigid_body_collision_filter_info@c_havok_component@@QBAKJ@Z","lib":"blamlibxbox 360cache_test:havok_component.obj","tier":"exact"}
@@ -1068,7 +1235,7 @@
 {"off":"0x823f1a50","name":"?breakable_surfaces_reset@@YAXXZ","lib":"blamlib:breakable_surfaces.obj","tier":"exact"}
 {"off":"0x823f1df0","name":"?breakable_surfaces_initialize_for_new_map@@YAXXZ","lib":"blamlibxbox 360cache_test:breakable_surfaces.obj","tier":"exact"}
 {"off":"0x823f2c50","name":"?laser_designation_pre_object_update@@YAXXZ","lib":"blamlib:game_laser_designation.obj","tier":"exact"}
-{"off":"0x823f3818","name":"?fire_team_directive_data_clear@@YAXPAUfire_team_directive_data@@@Z","lib":"blamlibxbox 360cache_test:fire_teams.obj","tier":"exact"}
+{"off":"0x823f3818","name":"??0CFile@D3DXCore@@QAA@XZ","lib":"blamlibxbox 360cache_test:fire_teams.obj","tier":"exact"}
 {"off":"0x823f4e50","name":"?fire_teams_handle_deleted_actor@@YAXJ@Z","lib":"blamlib:fire_teams.obj","tier":"exact"}
 {"off":"0x823f6910","name":"?delete_temp_files@@YAXXZ","lib":"blamlibxbox 360cache_test:autosave_queue.obj","tier":"exact"}
 {"off":"0x823f6a68","name":"?callback@?$s_async_callback_context@XV?$c_async_function0@XP6AXXZ@@@@SA?AW4e_async_completion@@PAX@Z","lib":"i blamlibxbox 360cache_test:autosave_queue.obj","tier":"exact"}
@@ -1229,6 +1396,7 @@
 {"off":"0x82444788","name":"?game_engine_player_indices_swapped@@YAXJJ@Z","lib":"blamlibxbox 360cache_test:game_engine_notifications.obj","tier":"exact"}
 {"off":"0x82445c20","name":"?game_engine_player_is_enemy@@YA_NJJ@Z","lib":"blamlibxbox 360cache_test:game_engine_team.obj","tier":"exact"}
 {"off":"0x82445d98","name":"??$count_bits@G@@YAKG@Z","lib":"i blamlib:game_state_xenon.obj","tier":"exact"}
+{"off":"0x82447410","name":"GetCurrentProcessorNumber","lib":"xapilibd:xthread.obj","tier":"fuzzy"}
 {"off":"0x82447470","name":"?get_object_model@c_aim_target_base@@QBAJXZ","lib":"blamlibxbox 360cache_test:aim_target.obj","tier":"exact"}
 {"off":"0x82447490","name":"?reset@c_aim_target_object@@QAAXXZ","lib":"blamlibxbox 360cache_test:aim_target.obj","tier":"exact"}
 {"off":"0x824474b8","name":"?get_object_index@c_aim_target_object@@QBAJXZ","lib":"blamlibxbox 360cache_test:aim_target.obj","tier":"exact"}
@@ -1315,10 +1483,11 @@
 {"off":"0x8246f5d0","name":"?FirefightModeDecrementLives@@YAXJ@Z","lib":"blamlib:game_engine_firefight.obj","tier":"exact"}
 {"off":"0x8246f648","name":"?get_wave_squad_advance_type@c_game_engine_survival_variant@@QBA?AV?$c_enum@W4e_wave_squad_advance_type@@E$0A@$01Us_default_enum_string_resolver@@@@J@Z","lib":"i blamlibxbox 360cache_test:game_engine_survival.obj","tier":"exact"}
 {"off":"0x8246f7b8","name":"?apply_ai_traits@c_survival_engine@@UBAXPAVc_ai_traits@@@Z","lib":"blamlib:game_engine_survival.obj","tier":"exact"}
-{"off":"0x8246f838","name":"D3DX_png_get_channels","lib":"recomp:twist84","tier":"fuzzy"}
+{"off":"0x8246f838","name":"?png_get_channels@D3DX@@YAEPAUpng_struct_def@1@PAUpng_info_struct@1@@Z","lib":"d3dx9:pngget.obj","tier":"fuzzy"}
 {"off":"0x8246f858","name":"?hs_survival_get_respawn_time_seconds@@YAJW4e_multiplayer_team@@@Z","lib":"blamlibxbox 360cache_test:game_engine_survival.obj","tier":"exact"}
 {"off":"0x8246fa28","name":"?hs_survival_get_team_respawns_on_wave@@YA_NW4e_campaign_team@@@Z","lib":"blamlibxbox 360cache_test:game_engine_survival.obj","tier":"exact"}
 {"off":"0x82472400","name":"?get_bsp_surface_count@@YAJVc_collision_bsp_reference@@@Z","lib":"blamlibxbox 360cache_test:havok_shapes.obj","tier":"exact"}
+{"off":"0x824724a0","name":"GetCurrentProcessorNumber","lib":"xapilibd:xthread.obj","tier":"fuzzy"}
 {"off":"0x824724d0","name":"?getFirstKey@c_collision_geometry_shape@@UBAIXZ","lib":"blamlibxbox 360cache_test:havok_shapes.obj","tier":"exact"}
 {"off":"0x82472510","name":"?getNextKey@c_collision_geometry_shape@@UBAII@Z","lib":"blamlibxbox 360cache_test:havok_shapes.obj","tier":"exact"}
 {"off":"0x82472580","name":"?castRayUtil@hkpSphereUtil@@SA?AVhkBool@@MABUhkpShapeRayCastInput@@AAUhkpShapeRayCastOutput@@@Z","lib":"i hkpcollide:hkpSphereShape.obj","tier":"exact"}
@@ -1415,6 +1584,7 @@
 {"off":"0x82493560","name":"?initialize@c_game_engine_campaign_variant@@UAAXXZ","lib":"blamlib:game_engine_campaign_traits.obj","tier":"exact"}
 {"off":"0x82493640","name":"?get_team_respawn_options@c_game_engine_survival_variant@@UBAPBVc_game_engine_respawn_options@@W4e_multiplayer_team@@@Z","lib":"blamlibxbox 360cache_test:game_engine_survival_traits.obj","tier":"exact"}
 {"off":"0x82493e18","name":"?is_equivalent@c_player_traits@@QBA_NPBV1@@Z","lib":"i blamlib:game_engine_sandbox_traits.obj","tier":"exact"}
+{"off":"0x82494630","name":"GetCurrentProcessorNumber","lib":"xapilibd:xthread.obj","tier":"fuzzy"}
 {"off":"0x82494658","name":"?build_statborg_baseline@c_game_statborg@@SAXJJPAX@Z","lib":"blamlibxbox 360cache_test:game_statborg.obj","tier":"exact"}
 {"off":"0x824946c8","name":"?reset_spawn_profiler@c_game_statborg@@AAAXXZ","lib":"blamlibxbox 360cache_test:game_statborg.obj","tier":"exact"}
 {"off":"0x82494710","name":"?stats_initialize_for_new_map@c_game_statborg@@QAAXXZ","lib":"blamlibxbox 360cache_test:game_statborg.obj","tier":"exact"}
@@ -1588,6 +1758,22 @@
 {"off":"0x824e0498","name":"?capture_virtual_memory_descriptors_internal@c_minidump_writer@@AAAXXZ","lib":"blamlib:minidump_writer.obj","tier":"exact"}
 {"off":"0x824e0800","name":"?write_memory_stream@c_minidump_writer@@AAA_NXZ","lib":"blamlibxbox 360cache_test:minidump_writer.obj","tier":"exact"}
 {"off":"0x824e0b88","name":"?write@c_minidump_writer@@QAA_NPAVc_minidump_provider_interface@@PBDABUs_minidump_exception_information@@@Z","lib":"blamlibxbox 360cache_test:minidump_writer.obj","tier":"exact"}
+{"off":"0x824e0c88","name":"?suspend_non_calling_threads@c_xbdm_minidump_info_provider@@UAAXXZ","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e0d08","name":"?resume_non_calling_threads@c_xbdm_minidump_info_provider@@UAAXXZ","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e0d88","name":"?get_thread_id_array@c_xbdm_minidump_info_provider@@UAAXPAKK0@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e0dd8","name":"?get_thread_information@c_xbdm_minidump_info_provider@@UAAXKPAUs_thread_information@@@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e0ee0","name":"?get_loaded_module_count@c_xbdm_minidump_info_provider@@UAAXPAK@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e0f78","name":"?get_loaded_module@c_xbdm_minidump_info_provider@@UAAXKPAU_MINIDUMP_MODULE@@@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e1058","name":"?end_committed_region_query@c_xbdm_minidump_info_provider@@UAAXXZ","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e1098","name":"?get_committed_region_count@c_xbdm_minidump_info_provider@@UAAXPAK@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e1128","name":"?get_next_committed_region_info@c_xbdm_minidump_info_provider@@UAA_NPAK0@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e11e8","name":"?resolve_memory@c_xbdm_minidump_info_provider@@UAA_NPBXKPAXPAK@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e1270","name":"?end_module_section_memory_query@c_xbdm_minidump_info_provider@@UAAXXZ","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e12b0","name":"?get_loaded_module_name_internal@c_xbdm_minidump_info_provider@@CAXKPADK@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e1358","name":"?is_module_dll@c_xbdm_minidump_info_provider@@CA_NPBD@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e1460","name":"?start_module_section_memory_query@c_xbdm_minidump_info_provider@@UAA_NK@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e14a0","name":"?get_loaded_module_section_count@c_xbdm_minidump_info_provider@@UAAXKPAK@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
+{"off":"0x824e1578","name":"?get_next_module_section_memory_info@c_xbdm_minidump_info_provider@@UAA_NPAK0@Z","lib":"blamlibxbox 360cache_test:xbdm_minidump_info_provider.obj","tier":"exact"}
 {"off":"0x824e1848","name":"?get_thread_id_array@c_retail_minidump_info_provider@@UAAXPAKK0@Z","lib":"blamlibxbox 360cache_test:retail_minidump_info_provider.obj","tier":"exact"}
 {"off":"0x824e18b0","name":"?get_thread_information@c_retail_minidump_info_provider@@UAAXKPAUs_thread_information@@@Z","lib":"blamlibxbox 360cache_test:retail_minidump_info_provider.obj","tier":"exact"}
 {"off":"0x824e19f8","name":"?get_loaded_module@c_retail_minidump_info_provider@@UAAXKPAU_MINIDUMP_MODULE@@@Z","lib":"blamlibxbox 360cache_test:retail_minidump_info_provider.obj","tier":"exact"}
@@ -1768,6 +1954,7 @@
 {"off":"0x8258c078","name":"?extract_object_index@c_sandbox_action@@QBAJXZ","lib":"blamlibxbox 360cache_test:scenario_map_variant_action.obj","tier":"exact"}
 {"off":"0x8258c0c0","name":"?replace_object_index@c_sandbox_action@@QAAXJ@Z","lib":"blamlibxbox 360cache_test:scenario_map_variant_action.obj","tier":"exact"}
 {"off":"0x8258c950","name":"?requires_scenario_object@c_campaign_engine@@UBA_NJW4e_object_type@@JPBUs_scenario_object@@PBUs_scenario_multiplayer_object_properties@@@Z","lib":"blamlibxbox 360cache_test:game_engine_campaign.obj","tier":"exact"}
+{"off":"0x8258ca28","name":"?getDeclaredEnum@hkClass@@QBAABVhkClassEnum@@H@Z","lib":"hkbase:hkClass.obj","tier":"exact"}
 {"off":"0x8258ca88","name":"?try_and_get_global_multiplayer_object_type_list@@YAPBUs_multiplayer_object_type_list@@XZ","lib":"blamlibxbox 360cache_play:multiplayer_object_list_definitions.obj","tier":"exact"}
 {"off":"0x8258e380","name":"?get_blended_animations@c_animation_channel@@QBAXPAUs_blended_animations@@@Z","lib":"blamlib:animation_channel.obj","tier":"exact"}
 {"off":"0x8258e4d0","name":"?GetDebugRenderBlendingMix@c_animation_channel@@QBAXPAUs_blended_animations@@@Z","lib":"blamlib:animation_channel.obj","tier":"exact"}
@@ -2318,7 +2505,7 @@
 {"off":"0x82687728","name":"?render_context_submit_data@@YAX_NU?$TagHandleOf@Us_scenario_lightmap_bsp_data@@@@Us_cluster_reference@@J2JMPBKJP6AMJJJ@Z@Z","lib":"graphicslib:render_context.obj","tier":"exact"}
 {"off":"0x826877b8","name":"?render_context_submit_valid@@YAX_N@Z","lib":"graphicslib:render_context.obj","tier":"exact"}
 {"off":"0x826878e8","name":"?reset@s_rain_parameters@@QAAXXZ","lib":"graphicslibxbox 360cache_test:weather_control.obj","tier":"exact"}
-{"off":"0x82687950","name":"bufFiltZero","lib":"graphicslibxbox 360cache_test:weather_control.obj","tier":"exact"}
+{"off":"0x82687950","name":"?bufFiltZero@xWMA@@YAXPAUBufFilt@1@@Z","lib":"graphicslibxbox 360cache_test:weather_control.obj","tier":"exact"}
 {"off":"0x82687970","name":"?accum@s_rain_parameters_deterministic@@QAAXPBUs_rain_definition@@M@Z","lib":"graphicslibxbox 360cache_test:weather_control.obj","tier":"exact"}
 {"off":"0x826879e0","name":"?normalize@s_rain_parameters@@QAAXXZ","lib":"graphicslib:weather_control.obj","tier":"exact"}
 {"off":"0x82687cf0","name":"?normalize@s_rain_parameters_deterministic@@QAAXXZ","lib":"graphicslibxbox 360cache_test:weather_control.obj","tier":"exact"}
@@ -2979,7 +3166,7 @@
 {"off":"0x8275bba8","name":"??0c_game_type_component_base@@IAA@PBUs_cui_component_description@@PAVc_cui_object_property_table@@@Z","lib":"i interfacelibxbox 360cache_test:game_type_data_reader_component.obj","tier":"exact"}
 {"off":"0x8275bdd0","name":"??$cui_component_clone@Vc_game_variant_component@@@@YAPAVc_cui_component@@PBV0@@Z","lib":"i interfacelibxbox 360cache_play:game_variant_component.obj","tier":"exact"}
 {"off":"0x8275be48","name":"??0c_game_variant_component@@QAA@XZ","lib":"interfacelibxbox 360cache_test:game_variant_component.obj","tier":"exact"}
-{"off":"0x8275bef0","name":"??0c_gate_component@@IAA@PBUs_cui_component_description@@PAVc_cui_object_property_table@@@Z","lib":"recomp:twist84","tier":"exact"}
+{"off":"0x8275bef0","name":"??0c_gate_component@@IAA@PBUs_cui_component_description@@PAVc_cui_object_property_table@@@Z","lib":"xgraphicsd:irinst.obj","tier":"exact"}
 {"off":"0x8275bf38","name":"?do_get_property_count@c_gate_component@@MBAJXZ","lib":"interfacelibxbox 360cache_test:gate_component.obj","tier":"exact"}
 {"off":"0x8275c1d0","name":"??$cui_component_create@Vc_gate_component@@@@YAPAVc_cui_component@@XZ","lib":"i interfacelibxbox 360cache_play:gate_component.obj","tier":"exact"}
 {"off":"0x8275c430","name":"??$cui_component_clone@Vc_global_fade_component@@@@YAPAVc_cui_component@@PBV0@@Z","lib":"i interfacelibxbox 360cache_play:global_fade_component.obj","tier":"exact"}
@@ -3648,6 +3835,7 @@
 {"off":"0x8280e7b0","name":"?shutdown@c_jpeg_compression_target@@SAXPAUjpeg_compress_struct@@@Z","lib":"interfacelibxbox 360cache_test:jpeg_compression_target.obj","tier":"exact"}
 {"off":"0x8280e878","name":"??0c_jpeg_compressor@@IAA@PAVc_jpeg_allocator@@@Z","lib":"interfacelibxbox 360cache_test:jpeg_compressor.obj","tier":"exact"}
 {"off":"0x8280e968","name":"jpeg_compressor_set_rgb_parameters","lib":"interfacelibxbox 360cache_test:jpeg_compressor.obj","tier":"exact"}
+{"off":"0x8280ea10","name":"?output_message@D3DX@@YAXPAUjpeg_common_struct@1@@Z","lib":"d3dx9:jerror.obj","tier":"exact"}
 {"off":"0x8280ea40","name":"jpeg_error_manager_init","lib":"interfacelib:jpeg_error.obj","tier":"exact"}
 {"off":"0x8280ebd0","name":"?MidnightRender@MGSToolbox@@YAXXZ","lib":"mgstoolbox:midnight_interface.obj","tier":"exact"}
 {"off":"0x8280ec50","name":"?MarkBeginTiling@MGSToolbox@@YAXH_N@Z","lib":"mgstoolbox:midnight_interface.obj","tier":"exact"}
@@ -3891,6 +4079,7 @@
 {"off":"0x8286b2b0","name":"?set_valid@c_network_active_roster_player_remote_data_base@@IAAX_N@Z","lib":"networkinglibxbox 360cache_test:network_active_roster.obj","tier":"exact"}
 {"off":"0x8286be58","name":"?network_active_roster_get_online_party_user_state_flags@@YA?AV?$c_flags_no_init@W4e_network_active_roster_player_live_state_flags@@K$0BD@Us_default_enum_string_resolver@@@@PBUs_online_party_user@@@Z","lib":"networkinglibxbox 360cache_test:network_active_roster.obj","tier":"exact"}
 {"off":"0x8286f698","name":"?online_files_memory_initialize@@YAXW4e_map_memory_configuration@@@Z","lib":"networkinglibXbox 360tag_debug:online_files.obj","tier":"exact"}
+{"off":"0x8286f720","name":"DmDebugFree","lib":"xbdm:debugheap.obj","tier":"exact"}
 {"off":"0x828703e8","name":"?network_memory_delete_simulation_view@@YAXPAVc_simulation_view@@@Z","lib":"networkinglibxbox 360cache_profile:network_memory.obj","tier":"exact"}
 {"off":"0x828704e0","name":"??0c_simulation_distributed_world@@QAA@XZ","lib":"i networkinglibxbox 360cache_test:network_memory.obj","tier":"exact"}
 {"off":"0x828706a0","name":"??0c_replication_control_view@@QAA@XZ","lib":"i networkinglibxbox 360cache_test:network_memory.obj","tier":"exact"}
@@ -4119,7 +4308,7 @@
 {"off":"0x828fffe0","name":"?control_view_get_data_block_type_name@@YAPBDW4control_view_data_block_type@@@Z","lib":"networkinglibxbox 360cache_test:replication_control_view.obj","tier":"exact"}
 {"off":"0x82900e00","name":"?simulation_calculate_transmission_period@@YAJMMMJJ@Z","lib":"i networkinglibxbox 360cache_test:simulation_priority.obj","tier":"exact"}
 {"off":"0x82901978","name":"?clear_types@c_simulation_type_collection@@QAAXXZ","lib":"networkinglibXbox 360tag_debug:simulation_type_collection.obj","tier":"exact"}
-{"off":"0x82901ad8","name":"?instance@c_simulation_sandbox_engine_globals_definition@@SAAAV1@XZ","lib":"i networkinglibxbox 360cache_test:simulation_game_interface.obj","tier":"exact"}
+{"off":"0x82901ad8","name":"?createInstance@@YAPAVhkReferencedObject@@XZ","lib":"i networkinglibxbox 360cache_test:simulation_game_interface.obj","tier":"exact"}
 {"off":"0x82902218","name":"?build_motion_flags_from_control_flags@@YAGV?$c_flags_no_init@W4e_unit_control_flags@@_K$0CP@Us_default_enum_string_resolver@@@@@Z","lib":"networkinglibxbox 360cache_test:simulation_game_interface.obj","tier":"exact"}
 {"off":"0x82902348","name":"?build_control_flags_from_motion_flags@@YA?AV?$c_flags_no_init@W4e_unit_control_flags@@_K$0CP@Us_default_enum_string_resolver@@@@G@Z","lib":"networkinglibxbox 360cache_test:simulation_game_interface.obj","tier":"exact"}
 {"off":"0x82903da8","name":"?simulation_damage_tracker_initialize_for_new_map@@YAXXZ","lib":"networkinglib:simulation_damage_tracker.obj","tier":"exact"}
@@ -4212,7 +4401,7 @@
 {"off":"0x82935ce0","name":"?initialize@c_voice_availability@@QAAXXZ","lib":"networkinglibxbox 360cache_profile:voice_availability.obj","tier":"exact"}
 {"off":"0x829366f0","name":"??0c_network_session_parameter_voice@@QAA@XZ","lib":"networkinglibxbox 360cache_test:network_session_parameters_voice.obj","tier":"exact"}
 {"off":"0x82936870","name":"?online_constant_get_leaderboard_column_by_id_and_view@@YA?AW4e_online_leaderboard_column_id@@GK@Z","lib":"networkinglib:online_constants_xenon.obj","tier":"exact"}
-{"off":"0x82936a08","name":"hkJacobianPoweredChainSchema_getAngularJacobians","lib":"recomp:twist84","tier":"fuzzy"}
+{"off":"0x82936a08","name":"hkJacobianPoweredChainSchema_getAngularJacobians","lib":"hkpconstraintsolver:hkpJacobianChainSchemas.obj","tier":"fuzzy"}
 {"off":"0x82936a18","name":"?online_constant_get_game_type@@YA?AW4e_online_context_value@@_N@Z","lib":"networkinglibxbox 360cache_test:online_constants_xenon.obj","tier":"exact"}
 {"off":"0x82936bd0","name":"?valid_real_euler_angles3d@@YA_NPBTeuler_angles3d@@@Z","lib":"i networkinglibxbox 360cache_test:replication_encoding.obj","tier":"exact"}
 {"off":"0x82937280","name":"?is_valid@c_player_prediction_object@@QBA_NXZ","lib":"networkinglibxbox 360cache_test:replication_encoding.obj","tier":"exact"}

@@ -1,4 +1,4 @@
-{"sha256":"6f22f7e5c3d69d398e447422106f4405d95a86e6c8510c2f2c7d1e50c7a5f201","md5":"5618c0a5d3d59f2fb940443568b2c5e4","byte_size":18003968,"game":"halo_online","platform":"pc","arch":"x86","build_tag":"unknown_date_1_155080_cert__eldorado_exe","date":"","symbol_count":31,"tiers":{"exact":31},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
+{"sha256":"6f22f7e5c3d69d398e447422106f4405d95a86e6c8510c2f2c7d1e50c7a5f201","md5":"5618c0a5d3d59f2fb940443568b2c5e4","byte_size":18003968,"game":"halo_online","platform":"pc","arch":"x86","build_tag":"unknown_date_1_155080_cert__eldorado_exe","date":"","symbol_count":40,"tiers":{"exact":40},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
 {"off":"0x4060f0","name":"?online_xuid_is_guest_account@@YA_N_K@Z","lib":"i networkinglibxbox 360cache_debug:network_session.obj","tier":"exact"}
 {"off":"0x406440","name":"?network_life_cycle_in_matchmaking@@YA_NXZ","lib":"networkinglibxbox 360cache_release:network_session_interface.obj","tier":"exact"}
 {"off":"0x457fc0","name":"?network_leaderboard_get_write_status@@YA?AW4e_network_leaderboard_write_status@@XZ","lib":"networkinglibxbox 360cache_profile:network_leaderboard.obj","tier":"exact"}
@@ -22,11 +22,20 @@
 {"off":"0xb32d00","name":"?group_state_searching_next_state@@YAFPAVc_clump_behavior_state@@PAM1@Z","lib":"ailib:clump.obj","tier":"exact"}
 {"off":"0xb32d50","name":"?group_state_attacking_next_state@@YAFPAVc_clump_behavior_state@@PAM1@Z","lib":"ailib:clump.obj","tier":"exact"}
 {"off":"0xb47310","name":"?behavior_atom_update@@YAFJJPAUcs_command@@PAUs_atom_control@@J@Z","lib":"ailib:ai_atoms.obj","tier":"exact"}
-{"off":"0xb76804","name":"_ascii_stricmp","lib":"recomp:twist84","tier":"exact"}
+{"off":"0xb76536","name":"_lock_file2","lib":"LIBCMTD:_file.obj","tier":"exact"}
+{"off":"0xb76804","name":"__ascii_stricmp","lib":"LIBCMT:stricmp.obj","tier":"exact"}
+{"off":"0xb7b560","name":"__getgmtimebuf","lib":"LIBCMT:gmtime.obj","tier":"exact"}
+{"off":"0xb7e5fb","name":"siglookup","lib":"LIBCMTD:winsig.obj","tier":"exact"}
+{"off":"0xb81cac","name":"_set_exp","lib":"LIBCMTD:exp.obj","tier":"exact"}
 {"off":"0xb8f850","name":"?KnownArea@HEAP@@QAAEPAX@Z","lib":"Rockall:Heap.obj","tier":"exact"}
-{"off":"0xb95fe0","name":"?read@hkStdioStreamReader@@UAAHPAXH@Z","lib":"i hkbase:hkBaseSystem.obj","tier":"exact"}
-{"off":"0xb96ee0","name":"hkOstreamManip_endl","lib":"recomp:twist84","tier":"exact"}
-{"off":"0xbb6430","name":"hkGetShapeTypeName","lib":"recomp:twist84","tier":"exact"}
-{"off":"0xbb65c0","name":"hkRegisterAlternateShapeTypes","lib":"recomp:twist84","tier":"exact"}
-{"off":"0xbf0850","name":"hkCpuSolveExportResultsJob","lib":"recomp:twist84","tier":"exact"}
-{"off":"0xc33e40","name":"hkPredGskAgent3_createZombie","lib":"recomp:twist84","tier":"exact"}
+{"off":"0xb95fe0","name":"?read@hkStdioStreamReader@@UAAHPAXH@Z","lib":"hkbase:hkStdioStreamReader.obj","tier":"exact"}
+{"off":"0xb96ee0","name":"?endl@hkOstreamManip@@YAAAVhkOstream@@AAV2@@Z","lib":"hkbase:hkOstream.obj","tier":"exact"}
+{"off":"0xbb6430","name":"?hkGetShapeTypeName@@YAPBDW4hkShapeType@@@Z","lib":"hkcollide:hkShapeType.obj","tier":"exact"}
+{"off":"0xbb65c0","name":"?hkRegisterAlternateShapeTypes@@YAXPAVhkCollisionDispatcher@@@Z","lib":"hkpcollide:hkpShapeType.obj","tier":"exact"}
+{"off":"0xbe8ab0","name":"?removeAgentAndItsToiEvents@hkWorldAgentUtil@@SAXPAUhkAgentNnEntry@@@Z","lib":"hkpdynamics:hkpWorldAgentUtil.obj","tier":"exact"}
+{"off":"0xbf0850","name":"?hkCpuSolveExportResultsJob@@YA?AW4JobStatus@hkJobQueue@@AAUhkMtThreadStructure@@AAV2@AAUJobQueueEntry@2@W4WaitStatus@2@@Z","lib":"hkdynamics:hkCpuSolveConstraintsJobs.obj","tier":"exact"}
+{"off":"0xc33e40","name":"?createZombie@hkPredGskAgent3@@YAXPAUhkpAgentEntry@@PAXG@Z","lib":"hkpcollide:hkpPredGskAgent3.obj","tier":"exact"}
+{"off":"0xc6e1e0","name":"jpeg_stdio_dest","lib":"libjpeg:jdatadst.obj","tier":"exact"}
+{"off":"0xe00d60","name":"jpeg_finish_decompress","lib":"libjpeg:jdapimin.obj","tier":"exact"}
+{"off":"0xec9380","name":"reset_input_controller","lib":"libjpeg:jdinput.obj","tier":"exact"}
+{"off":"0xec93e0","name":"jinit_input_controller","lib":"libjpeg:jdinput.obj","tier":"exact"}

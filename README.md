@@ -20,21 +20,23 @@ builds that never had a `.map` still get named.
 ## By the numbers
 
 - **274 binaries** across the series, keyed by SHA-256.
-- **10.8M named function instances**; **371,143 distinct symbols**.
-- Three provenance tiers: **6.46M `map`** (ground truth), **4.35M `exact`**
-  (byte/structure-identical propagation), **12.7k `fuzzy`** (≥0.905, conflict-culled).
-- Game code only — Havok / C-runtime / D3D / XAudio symbols are excluded (you'd
-  import those from FLIRT/SDKs anyway).
+- **13.6M named function instances**; **402,709 distinct symbols**.
+- Three provenance tiers: **7.69M `map`** (ground truth), **5.92M `exact`**
+  (byte/structure-identical propagation), **15.8k `fuzzy`** (≥0.905, conflict-culled).
+- Every symbol the maps carry — Bungie/343 **engine code and statically-linked
+  libraries** (Havok, C-runtime, Bink). The `lib` field tags each one's origin
+  (`ailib:`, `objectslib:`, `hkbase:`, `LIBCMT:` …) so you can filter to just game
+  code if you want.
 
 | game | binaries | names | map | exact (propagated) |
 |---|---:|---:|---:|---:|
-| Halo 4 | 161 | 8,485,952 | 5,820,853 | 2,656,173 |
-| Halo 3 | 29 | 775,244 | 285,328 | 489,116 |
-| Halo Reach | 17 | 649,694 | 354,157 | 293,107 |
-| Halo 2 Anniversary | 13 | 466,197 | 0 | 466,114 |
-| Halo 2 Anniversary MP alpha | 12 | 434,175 | 0 | 434,107 |
-| Halo: CE Anniversary | 4 | 8,774 | 0 | 8,552 |
-| Halo 3: ODST | 1 | 2,171 | 0 | 2,092 |
+| Halo 4 | 161 | 10,743,353 | 6,929,166 | 3,802,777 |
+| Halo 3 | 29 | 873,866 | 346,968 | 526,069 |
+| Halo Reach | 17 | 782,939 | 410,003 | 370,332 |
+| Halo 2 Anniversary | 13 | 615,822 | 0 | 615,706 |
+| Halo 2 Anniversary MP alpha | 12 | 575,836 | 0 | 575,756 |
+| Halo: CE Anniversary | 4 | 28,173 | 0 | 27,611 |
+| Halo 3: ODST | 1 | 3,404 | 0 | 3,273 |
 
 H2A / H2A-MP / HCEA / ODST have **zero** maps of their own — every name reached
 them by propagation from Halo 4's maps (shared MCC-era engine).

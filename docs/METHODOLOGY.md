@@ -9,11 +9,12 @@ symbol name.
 Some Halo builds shipped or leaked with their MSVC linker **`.map`** file — a text
 table mapping every function's address to its symbol and originating
 `lib:object.obj`. We parse these (auto-detecting each map's CODE sections, since
-the section layout varies by title/era) and keep only **game** symbols — the
-`lib:object` column cleanly separates Bungie/343 engine libraries (`blamlib`,
-`ailib`, `objectslib`, `graphicslib`, `corelib`, `baselib`, `networkinglib`, …)
-from middleware (Havok, Wwise, Bink) and the C runtime / Xbox API, which are
-dropped.
+the section layout varies by title/era) and keep **every** code symbol — Bungie/343
+engine libraries (`blamlib`, `ailib`, `objectslib`, `graphicslib`, `corelib`,
+`baselib`, `networkinglib`, …) *and* the statically-linked libraries compiled into
+the binary (Havok, Bink, the C runtime). The `lib:object` column is preserved on
+every entry so consumers can filter to game code if they wish. (Only import slots
+and read-only string constants are dropped.)
 
 Maps were available for a subset of builds: most Halo 4 builds, several Halo 3 and
 Reach builds. Each map is matched to its exact corpus binary by **address overlap**

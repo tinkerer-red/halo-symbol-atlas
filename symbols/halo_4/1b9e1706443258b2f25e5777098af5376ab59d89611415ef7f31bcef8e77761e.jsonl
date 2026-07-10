@@ -1,4 +1,4 @@
-{"sha256":"1b9e1706443258b2f25e5777098af5376ab59d89611415ef7f31bcef8e77761e","md5":"86984f5c9182dd75c54bb0996b328111","byte_size":24735744,"game":"halo_4","platform":"x360","arch":"ppc","build_tag":"2011-12-21_09550_11_12_21_0300-0_retail__midnight_cache_profile_xex","date":"2011-12-21","symbol_count":1035,"tiers":{"exact":1027,"fuzzy":8},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
+{"sha256":"1b9e1706443258b2f25e5777098af5376ab59d89611415ef7f31bcef8e77761e","md5":"86984f5c9182dd75c54bb0996b328111","byte_size":24735744,"game":"halo_4","platform":"x360","arch":"ppc","build_tag":"2011-12-21_09550_11_12_21_0300-0_retail__midnight_cache_profile_xex","date":"2011-12-21","symbol_count":1199,"tiers":{"exact":1190,"fuzzy":9},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
 {"off":"0x82280010","name":"??_H@YAXPAXIHP6APAX0@Z@Z","lib":"i shell_xenon.obj","tier":"exact"}
 {"off":"0x82280050","name":"??_I@YAXPAXIHP6AX0@Z@Z","lib":"i threadlib:async_setup.obj","tier":"exact"}
 {"off":"0x822800b0","name":"?shell_build_string_is_compatible@@YA_NPBD@Z","lib":"shell.obj","tier":"exact"}
@@ -7,19 +7,180 @@
 {"off":"0x822808a8","name":"?main_thread_routine@@YAKPAX@Z","lib":"shell_xenon.obj","tier":"exact"}
 {"off":"0x822809c0","name":"?utility_drive_update@@YAXXZ","lib":"shell_xenon.obj","tier":"exact"}
 {"off":"0x82280da8","name":"?determine_running_off_dvd@@YAXXZ","lib":"shell_xenon.obj","tier":"exact"}
-{"off":"0x82281828","name":"VerifyCachePartitionData","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x82282dc8","name":"XSetFileCacheSize","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x822831f8","name":"XapiShowErrorAndWait","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228ae58","name":"DeleteFileA","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228b718","name":"XapipCreateThread","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228b848","name":"SetThreadPriority","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228b9d8","name":"GetExitCodeThread","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228bab0","name":"XSetThreadProcessor","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228bd68","name":"rtinit","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228be48","name":"XRegisterThreadNotifyRoutine","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228bfa8","name":"XapiInitProcess","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228c060","name":"XapiThreadStartup","lib":"recomp:twist84","tier":"exact"}
-{"off":"0x8228d2e0","name":"RtlSizeHeap","lib":"recomp:twist84","tier":"exact"}
+{"off":"0x82281020","name":"CloseHandle","lib":"xapilibd:closehandle.obj","tier":"exact"}
+{"off":"0x82281088","name":"CreateFileA","lib":"xapilibi:createfile.obj","tier":"exact"}
+{"off":"0x82281288","name":"GetDiskFreeSpaceExA","lib":"xapilibi:getdiskfreespaceex.obj","tier":"exact"}
+{"off":"0x822813b0","name":"GetVolumeInformationA","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x822817d0","name":"XapiGetCurrentTitleId","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82281828","name":"VerifyCachePartitionData","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x822818b8","name":"WriteCachePartitionData","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x822819f8","name":"CommitSuicide","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82281d40","name":"FlushStfDrive","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82281e40","name":"XapiValidateDiskPartitionEx","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82282038","name":"MountDrive","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x822820c8","name":"UnmountDrives","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x822821c0","name":"MountDrives","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82282270","name":"InternalFlush","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82282318","name":"XFlushUtilityDrive","lib":"xapilibd:pathmisc.obj","tier":"exact"}
+{"off":"0x82282370","name":"XUnmountUtilityDriveInternal","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82282688","name":"XMountUtilityDriveFileSystem","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82282b38","name":"XMountUtilityDriveEx","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82282be0","name":"TitleTerminateNotification","lib":"xapilibi:pathmisc.obj","tier":"exact"}
+{"off":"0x82282c08","name":"XMountUtilityDriveUseStfc","lib":"xapilibd:stfcmounttable.obj","tier":"exact"}
+{"off":"0x82282dc8","name":"XSetFileCacheSize","lib":"xapilibi:filemisc.obj","tier":"exact"}
+{"off":"0x82282f30","name":"Sleep","lib":"xapilibi:sleep.obj","tier":"exact"}
+{"off":"0x82282f70","name":"CreateThread","lib":"xapilibi:createthread.obj","tier":"exact"}
+{"off":"0x82282fd0","name":"XInputGetCapabilities","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x82283010","name":"XInputGetState","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x82283068","name":"XInputSetState","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x82283148","name":"XInputGetKeystrokeEx","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x822831a0","name":"XInputGetKeystroke","lib":"xapilibi:xinpapi.obj","tier":"exact"}
+{"off":"0x822831f8","name":"XapiShowErrorAndWait","lib":"xapilibi:xapi0.obj","tier":"exact"}
+{"off":"0x822832b8","name":"XapiLookupString","lib":"xapilibd:xapi0.obj","tier":"exact"}
+{"off":"0x82283358","name":"XapiPAL50Incompatible","lib":"xapilibi:xapi0.obj","tier":"exact"}
+{"off":"0x82283548","name":"mainCRTStartup","lib":"xapilibi:xapi0.obj","tier":"exact"}
+{"off":"0x82283728","name":"RtlSetLastError","lib":"xapilibi:rtlerror.obj","tier":"exact"}
+{"off":"0x82283770","name":"RtlSetLastNTError","lib":"xapilibi:rtlerror.obj","tier":"exact"}
+{"off":"0x822837b8","name":"RtlGetLastError","lib":"xapilibi:rtlerror.obj","tier":"exact"}
+{"off":"0x82283808","name":"SetLastError","lib":"xapilibi:setlasterror.obj","tier":"exact"}
+{"off":"0x82283878","name":"StfcMoveBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283938","name":"StfcLookupBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283a08","name":"StfcCleanBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283b40","name":"StfcDiscardBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283c00","name":"StfcMapExistingBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283c88","name":"StfcResetBlockCache","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82283d10","name":"StfcResetWriteableBlockCache","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283d68","name":"StfcSetInAllocationSupport","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283dd8","name":"StfcBuildVolumeDescriptorFn","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283ef8","name":"StfcResetWriteableDirectoryEntries","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82283f50","name":"StfcComputeNumberOfDataBlocks","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284038","name":"StfcCreateDevice","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822843b8","name":"StfcDismountVolume","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284448","name":"StfcDriverShutdown","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822844b8","name":"StfcAllocateFcb","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284550","name":"StfcCreateFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822846c8","name":"StfcCreateCloneFcb","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284790","name":"StfcDereferenceFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284820","name":"StfcReferenceFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284978","name":"StfcFindOpenChildFcb","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284a20","name":"StfcIsLevel0HashBlockResident","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284ab8","name":"StfcTestForFullyCachedRead","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284b38","name":"StfcIsValidFileName","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284bf8","name":"StfcTimeStampToTime","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284c88","name":"StfcTimeToTimeStamp","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82284d40","name":"StfcComputeLevelNBackingHashBlockNumber","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284df8","name":"StfcResetWriteableDirectoryBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284f00","name":"StfcEndDataBlockUpdate","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82284fb8","name":"StfcFillDirectoryEntryFromFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285100","name":"StfcFsdQueryVolumeInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285288","name":"StfcSynchronousReadFile","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285338","name":"StfcSynchronousWriteFile","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822853e8","name":"StfcSynchronousWriteFileGather","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285498","name":"StfcWorkerThread","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822855c8","name":"StfcFsdQueueWorkerThread","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x822856a0","name":"StfcInitializeWorkerThreadContext","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285760","name":"StfcSetPersistentStatus","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822857d0","name":"ObDissectName","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x822858b0","name":"IopCopyTemplateFileName","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822859f0","name":"IoCreateDirectoryEnumContext","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285af0","name":"IoIsNameInExpression","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285c00","name":"StfcFlushBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285d70","name":"StfcFlushInAllocationSupportBlocks","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285df8","name":"StfcAllocateBlockCacheEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82285ee0","name":"StfcMapNewBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822860c0","name":"StfcMapNewEmptyBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822861d0","name":"StfcMapReadableHashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286398","name":"StfcMapWriteableHashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286758","name":"StfcMapWriteableDataBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822867e0","name":"StfcMapWriteableCopyOfDataBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286880","name":"StfcFlushBlockCache","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286950","name":"StfcFsdClose","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x822869d0","name":"StfcOpenTargetDirectory","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286ae0","name":"StfcRefreshDirectoryEntryFromOpenChildFcb","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286b90","name":"StfcQueryNetworkOpenInformation","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82286c28","name":"StfcFsdQueryInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82286d20","name":"StfcFsdFlushBuffers","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82286d90","name":"StfcByteOffsetToBlockNumber","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822870a8","name":"StfcLookupElementNameInDirectory","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822872a8","name":"StfcFindExitingBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822873b0","name":"StfcExtendBackingFileSize","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822875e8","name":"StfcAllocateBlocksFromLevel0HashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287748","name":"StfcAllocateBlocksFromLevelNHashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287948","name":"StfcAllocateBlocks","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287b68","name":"StfcFreeBlocksFromLevel0HashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287cf8","name":"StfcFreeBlocksFromLevelNHashBlock","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287f10","name":"StfcFreeBlocks","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82287fd0","name":"StfcFsdDirectoryControl","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822881c0","name":"StfcPreloadLevel0Hashblocks","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x82288230","name":"StfcNonCachedRead","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822884c0","name":"StfcFullyCachedRead","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822885c0","name":"StfcPartiallyCachedRead","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288748","name":"StfcFsdRead","lib":"xapilibd:stfc.obj","tier":"exact"}
+{"off":"0x822888e0","name":"StfcEnsureWriteableBlocksAvailable","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288b48","name":"StfcBeginDataBlockUpdate","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288f38","name":"StfcBeginDirectoryEntryUpdate","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82288fc0","name":"StfcUpdateDirectoryEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289048","name":"StfcEnsureWriteableDirectoryEntry","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822890d0","name":"StfcDeleteFileAllocation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289168","name":"StfcTruncateFileAllocation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289230","name":"StfcExtendFileAllocation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289350","name":"StfcSetAllocationSize","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289440","name":"StfcFsdWrite","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x822896f0","name":"StfcFsdCleanup","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289800","name":"StfcCreateNewFile","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289988","name":"StfcOverwriteExistingFile","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289a10","name":"StfcFsdCreate","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x82289fc8","name":"StfcFlushUpdateDirectoryEntries","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a038","name":"StfcControlDevice","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a1b8","name":"StfcSetBasicInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a2f0","name":"StfcSetRenameInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a5a8","name":"StfcSetDispositionInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a670","name":"StfcSetEndOfFileInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a720","name":"StfcFsdSetInformation","lib":"xapilibi:stfc.obj","tier":"exact"}
+{"off":"0x8228a950","name":"XapiFormatFATVolumeEx","lib":"xapilibi:format.obj","tier":"exact"}
+{"off":"0x8228ad60","name":"SetFileAttributesA","lib":"xapilibd:setfileattributesa.obj","tier":"exact"}
+{"off":"0x8228ae58","name":"DeleteFileA","lib":"xapilibd:deletefile.obj","tier":"exact"}
+{"off":"0x8228af20","name":"CopyFileExA","lib":"xapilibi:copyfile.obj","tier":"exact"}
+{"off":"0x8228b2e0","name":"WaitForSingleObjectEx","lib":"xapilibi:waitforsingleobjectex.obj","tier":"exact"}
+{"off":"0x8228b360","name":"RtlpFormatTimeOut","lib":"xapilibi:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b3c0","name":"RtlFindFirstFile","lib":"xapilibi:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b560","name":"RtlFindNextFile","lib":"xapilibd:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b5e0","name":"RtlRemoveDirectory","lib":"xapilibi:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b690","name":"RtlSleep","lib":"xapilibi:rtlfile.obj","tier":"exact"}
+{"off":"0x8228b718","name":"XapipCreateThread","lib":"xapilibd:xapipcreatethread.obj","tier":"exact"}
+{"off":"0x8228b7a8","name":"XGetOverlappedResult","lib":"xapilibi:xgetoverlappedresult.obj","tier":"exact"}
+{"off":"0x8228b848","name":"SetThreadPriority","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228b980","name":"SuspendThread","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228b9d8","name":"GetExitCodeThread","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228bab0","name":"XSetThreadProcessor","lib":"xapilibd:xthread.obj","tier":"exact"}
+{"off":"0x8228bb78","name":"GetCurrentProcessorNumber","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228bbb0","name":"UnhandledExceptionFilter","lib":"xapilibi:xthread.obj","tier":"exact"}
+{"off":"0x8228bc80","name":"_cinit","lib":"xapilibi:xapi0dat.obj","tier":"exact"}
+{"off":"0x8228bd68","name":"_rtinit","lib":"xapilibd:xapi0dat.obj","tier":"exact"}
+{"off":"0x8228bdd8","name":"XapiCallThreadNotifyRoutines","lib":"xapilibd:xregisterthreadnotifyroutine.obj","tier":"exact"}
+{"off":"0x8228be48","name":"XRegisterThreadNotifyRoutine","lib":"xapilibd:xregisterthreadnotifyroutine.obj","tier":"exact"}
+{"off":"0x8228bec0","name":"XapiInitHeap","lib":"xapilibi:xapiinit.obj","tier":"exact"}
+{"off":"0x8228bfa8","name":"XapiInitProcess","lib":"xapilibd:xapiinit.obj","tier":"exact"}
+{"off":"0x8228c008","name":"LocalFree","lib":"xapilibd:localfree.obj","tier":"exact"}
+{"off":"0x8228c060","name":"XapiThreadStartup","lib":"xapilibi:xapithreadstartup.obj","tier":"exact"}
+{"off":"0x8228c0e8","name":"XapiInitDebugHeap","lib":"xapilibi:xapidebugheap.obj","tier":"exact"}
+{"off":"0x8228c198","name":"NtAllocateVirtualMemoryWrapper","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228c1e8","name":"RtlpCreateUnCommittedRange","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228c3d0","name":"RtlpInsertUnCommittedPages","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228c4f8","name":"RtlpFindAndCommitPages","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228c7a0","name":"RtlpCoalesceFreeBlocks","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228cbb0","name":"RtlpInsertFreeBlock","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228cd00","name":"RtlpGetExtraStuffPointer","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228cd58","name":"RtlpGrowBlockInPlace","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228d2e0","name":"RtlSizeHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228d398","name":"RtlpInitializeHeapSegment","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228d510","name":"RtlpExtendHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228d760","name":"RtlpDeCommitFreeBlock","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228dad0","name":"RtlCreateHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228e9b8","name":"RtlFreeHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228ecb8","name":"RtlReAllocateHeap","lib":"xapilibi:rtlheap.obj","tier":"exact"}
+{"off":"0x8228f5d0","name":"LocalSize","lib":"xapilibi:xapiheap.obj","tier":"exact"}
+{"off":"0x8228f618","name":"GlobalAlloc","lib":"xapilibi:xapiheap.obj","tier":"exact"}
 {"off":"0x8228fad8","name":"?ascii_isspace@@YA_ND@Z","lib":"corelib:cseries_string.obj","tier":"exact"}
 {"off":"0x8228fb00","name":"?ascii_tolower@@YAJJ@Z","lib":"corelib:cseries_string.obj","tier":"exact"}
 {"off":"0x8228fb30","name":"?ascii_toupper@@YAJJ@Z","lib":"corelib:cseries_string.obj","tier":"exact"}
@@ -135,7 +296,7 @@
 {"off":"0x822a4a88","name":"?sound_category_get_index@@YAHPBD@Z","lib":"blamlib:sound_manager.obj","tier":"exact"}
 {"off":"0x822a4af0","name":"?sound_category_modify@@YAXPBD_N@Z","lib":"blamlib:sound_manager.obj","tier":"exact"}
 {"off":"0x822a4bc0","name":"?sound_manager_debug_sound_channel_set_fadeout_time@@YAXM@Z","lib":"blamlibxbox 360cache_test:sound_manager.obj","tier":"exact"}
-{"off":"0x822a4c00","name":"?DotProduct@@YAMPBU_D3DVECTOR@@0@Z","lib":"i graphicslibxbox 360cache_test:render_lights.obj","tier":"exact"}
+{"off":"0x822a4c00","name":"?DotProduct@AkMath@@YAMABUAkVector@@0@Z","lib":"i graphicslibxbox 360cache_test:render_lights.obj","tier":"exact"}
 {"off":"0x822a4c28","name":"?normalize_and_clamp_linear@@YAMMMM_N@Z","lib":"i objectslibxbox 360cache_test:weapons.obj","tier":"exact"}
 {"off":"0x822a4cb0","name":"?interpolate_frequency_scalar@@YAXPAMMM@Z","lib":"i blamlibxbox 360cache_test:sound_manager.obj","tier":"exact"}
 {"off":"0x822a4d60","name":"?sound_definition_map_pitch@@YAMPBUs_cache_file_sound_definition@@MM@Z","lib":"i blamlibxbox 360cache_test:sound_manager.obj","tier":"exact"}
@@ -154,6 +315,7 @@
 {"off":"0x822b0690","name":"?input_initialize@@YA_NXZ","lib":"blamlibxbox 360cache_profile:input_xenon.obj","tier":"exact"}
 {"off":"0x822b0780","name":"?game_state_save@@YAXXZ","lib":"blamlibxbox 360cache_test:game_state.obj","tier":"exact"}
 {"off":"0x822b0940","name":"?game_state_can_save_to_persistent_storage@@YA_NXZ","lib":"blamlibxbox 360cache_test:game_state.obj","tier":"exact"}
+{"off":"0x822b0a10","name":"?AddStateGroup@CAkParameterNodeBase@@QAAPAVAkStateGroupChunk@@K@Z","lib":"akSoundEngine:AkParameterNodeBase.obj","tier":"fuzzy"}
 {"off":"0x822b10b8","name":"?game_state_allocation_record@@YAXJPBD0J_N@Z","lib":"blamlibxbox 360cache_test:game_state.obj","tier":"exact"}
 {"off":"0x822b1258","name":"?game_state_read_header_from_persistent_storage_blocking@@YA_NW4e_controller_index@@PAUs_game_state_header@@@Z","lib":"blamlibxbox 360cache_test:game_state.obj","tier":"exact"}
 {"off":"0x822b14b0","name":"?get_memory_configuration@c_game_state_compressor_callback@@UAAXW4e_map_memory_configuration@@PAUs_optional_cache_user_memory_configuration@@@Z","lib":"blamlibxbox 360cache_test:game_state.obj","tier":"exact"}
@@ -695,6 +857,7 @@
 {"off":"0x82351e28","name":"?get_perspective@c_director@@QBA?AW4e_director_perspective@@XZ","lib":"blamlibxbox 360cache_test:director.obj","tier":"exact"}
 {"off":"0x82351ef0","name":"?in_free_camera_mode@c_director@@QBA_NXZ","lib":"blamlib:director.obj","tier":"exact"}
 {"off":"0x82351ff8","name":"?get_currently_viewed_player@c_director@@QBAJXZ","lib":"blamlibxbox 360cache_test:director.obj","tier":"exact"}
+{"off":"0x82355f10","name":"?sound_xaudio_xenon_get_custom_music_playing@@YA_NXZ","lib":"blamlibxbox 360cache_test:sound_xaudio_xenon.obj","tier":"exact"}
 {"off":"0x82355f90","name":"?matrix4x3_identity@@YAXPAUreal_matrix4x3@@@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
 {"off":"0x82355fd8","name":"?matrix4x3_inverse@@YAXPBUreal_matrix4x3@@PAU1@@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
 {"off":"0x823560f8","name":"?matrix4x3_scale@@YAXPAUreal_matrix4x3@@M@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
@@ -1007,6 +1170,7 @@
 {"off":"0x823d4900","name":"??0c_mopp_bv_tree_shape@@QAA@PBVhkpShapeCollection@@PBVhkpMoppCode@@M_N@Z","lib":"i blamlibxbox 360cache_test:havok_component.obj","tier":"exact"}
 {"off":"0x823d4998","name":"?levels_initialize@@YAXXZ","lib":"blamlibxbox 360cache_profile:levels.obj","tier":"exact"}
 {"off":"0x823d4d10","name":"?get_aabb_phantom@c_havok_component@@QAAPAVhkpAabbPhantom@@XZ","lib":"blamlibxbox 360cache_play:havok_component.obj","tier":"exact"}
+{"off":"0x823d4dc0","name":"?calcAntiClockwiseTriangleNormal@hkpMeshWeldingUtility@@SAXABVhkVector4@@00AAV2@@Z","lib":"hkpcollide:hkpMeshWeldingUtility.obj","tier":"exact"}
 {"off":"0x823d4e10","name":"?setWorldSelectFlagsNeg@hkpMotion@@QAAXHHH@Z","lib":"i blamlibxbox 360cache_test:havok_component.obj","tier":"exact"}
 {"off":"0x823d4f80","name":"??_EhkpSingleShapeContainer@@UAAPAXI@Z","lib":"i blamlib:havok_component.obj","tier":"exact"}
 {"off":"0x823d5628","name":"?get_rigid_body_collision_filter_info@c_havok_component@@QBAKJ@Z","lib":"blamlibxbox 360cache_test:havok_component.obj","tier":"exact"}

@@ -43,6 +43,9 @@ Symbol lines:
 Notes:
 - Offsets are **absolute VAs**, matching the addresses IDA/Ghidra show for a binary
   loaded at its preferred base (0x82000000 for Xbox 360 titles).
-- Only **game** functions are listed. Havok, C-runtime, D3D, XAudio, and Xbox API
-  symbols are intentionally excluded.
-- A binary with no recoverable game names is omitted entirely.
+- **Every** symbol the maps carry is included — Bungie/343 engine code plus
+  statically-linked libraries (Havok, C-runtime, Bink). Use the `lib` field to
+  filter: game modules look like `ailib:` / `objectslib:` / `graphicslib:`, while
+  libraries look like `hkbase:` / `LIBCMT:` / `binkw:`. (Import slots and read-only
+  string constants are excluded.)
+- A binary with no recoverable names is omitted entirely.
