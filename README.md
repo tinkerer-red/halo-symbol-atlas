@@ -20,7 +20,7 @@ builds that never had a `.map` still get named.
 ## By the numbers
 
 - **274 binaries** across the series, keyed by SHA-256.
-- **17.5M named function instances**; **522,098 distinct symbols**.
+- **17.5M named function instances** — **~80% of all 21.8M functions**; **522,098 distinct symbols**.
 - Three provenance tiers: **12.83M `map`** (ground truth), **4.67M `exact`**
   (byte/structure-identical propagation), **14k `fuzzy`** (≥0.905, conflict-culled).
 - Ground truth comes from MSVC linker **maps** *and* debug **PDBs** (parsed via DIA,
@@ -32,17 +32,25 @@ builds that never had a `.map` still get named.
   (`ailib:`, `objectslib:`, `hkbase:`, `LIBCMT:` …) so you can filter to just game
   code if you want.
 
-| game | binaries | names | map | exact (propagated) |
-|---|---:|---:|---:|---:|
-| Halo 4 | 161 | 14,159,490 | 11,761,841 | 2,392,377 |
-| Halo Reach | 17 | 917,506 | 588,743 | 326,705 |
-| Halo 3 | 29 | 806,368 | 346,968 | 458,787 |
-| Halo 2 Anniversary | 13 | 714,423 | 0 | 714,422 |
-| Halo 2 Anniversary MP alpha | 12 | 657,669 | 0 | 657,669 |
-| Halo 2 (original Xbox) | 11 | 67,280 | 51,863 | 15,058 |
-| Halo CE (original Xbox) | 12 | 47,971 | 17,593 | 29,450 |
-| Halo: CE Anniversary | 4 | 136,790 | 62,427 | 70,025 |
-| Halo 3: ODST | 1 | 5,212 | 0 | 4,899 |
+`% named` = share of *all* functions in that game family with a name.
+`flagship` = the single best-covered binary (the one to reverse-engineer first) —
+its own name count and its own coverage.
+
+| game | binaries | names | % named | flagship binary — names (its coverage) |
+|---|---:|---:|---:|---|
+| Halo 4 | 161 | 14,159,490 | 90.6% | `21267` debug (2013-01-18) — 229,388 (97%) |
+| Halo Reach | 17 | 917,506 | 74.3% | `2011-07-07` tag_debug — 160,270 (99%) |
+| Halo 3 | 29 | 806,368 | 79.8% | `2007-03-08` debug — 56,215 (81%) |
+| Halo 2 Anniversary | 13 | 714,423 | 54.1% | `21652` proto — 92,792 (39%) |
+| Halo 2 Anniversary MP alpha | 12 | 657,669 | 54.0% | `21652` debug — 92,792 (39%) |
+| Halo: CE Anniversary | 4 | 136,790 | 47.0% | `HCEX` PDB build — 62,428 (96%) |
+| Halo 2 (original Xbox) | 11 | 67,280 | 39.5% | `halo2tagdebug` (2003-05-03) — 19,830 (99%) |
+| Halo CE (original Xbox) | 12 | 47,971 | 50.2% | `2001-09-25` cache — 9,025 (98%) |
+| Halo 3: ODST | 1 | 5,262 | 25.3% | disc1 default — 5,262 (25%) |
+
+Overall, **~80% of all 21.8M functions are named.** The flagship builds are the
+debug/PDB variants — a decompiler starting fresh should grab those first (they
+carry ~96–99% coverage), then use the atlas to fan names out to every other build.
 
 **Size floors (why some small functions aren't named).** Propagation is gated by
 function size, because distinct trivial functions genuinely share identical code
