@@ -1,4 +1,4 @@
-{"sha256":"26a9ae3afe52d7308d79ae7bf26b8f744072a94d3786b44ad46634e181a1dd82","md5":"ae998d47ec03524d5e539e5efe30af93","byte_size":18236416,"game":"halo_online","platform":"pc","arch":"x86","build_tag":"unknown_date_1_372731_live__halo_online_exe","date":"","symbol_count":73,"tiers":{"exact":73},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
+{"sha256":"26a9ae3afe52d7308d79ae7bf26b8f744072a94d3786b44ad46634e181a1dd82","md5":"ae998d47ec03524d5e539e5efe30af93","byte_size":18236416,"game":"halo_online","platform":"pc","arch":"x86","build_tag":"unknown_date_1_372731_live__halo_online_exe","date":"","symbol_count":93,"tiers":{"exact":93},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
 {"off":"0x468d30","name":"?build_updated_state_data@c_simulation_game_statborg_entity_definition@@UAA_NPBUs_simulation_entity@@PAV?$c_flags@J_K$0EA@Us_default_enum_string_resolver@@@@JPAX@Z","lib":"networkinglibxbox 360cache_profile:simulation_game_statborg.obj","tier":"exact"}
 {"off":"0x487ca0","name":"?rectangle3d_build_vertices@@YAJPBTreal_rectangle3d@@JQATreal_point3d@@@Z","lib":"blamlibxbox 360cache_profile:real_math.obj","tier":"exact"}
 {"off":"0x487e60","name":"?polygon2d_from_bounds@@YAJPBTreal_rectangle2d@@JQATreal_point2d@@@Z","lib":"blamlibxbox 360cache_profile:real_math.obj","tier":"exact"}
@@ -19,6 +19,7 @@
 {"off":"0x7e0b90","name":"?get_invoked_control@c_gui_tag_datasource@@UAA_NJPAJ@Z","lib":"interfacelibxbox 360cache_release:user_interface_data.obj","tier":"exact"}
 {"off":"0x81fc30","name":"?weapons_fire_barrels@@YAXXZ","lib":"objectslibxbox 360cache_release_internal:weapons.obj","tier":"exact"}
 {"off":"0x9687b0","name":"?sort_recycling_entry_descending@@YAHPBX0@Z","lib":"objectslib:object_recycling.obj","tier":"exact"}
+{"off":"0x9aa940","name":"ui_new::UI_FRAME::UpdateViewport","lib":"pdb","tier":"exact"}
 {"off":"0xa99200","name":"?ai_reserve2@@YAXJJ_NF@Z","lib":"ailibxbox 360cache_profile:ai_script.obj","tier":"exact"}
 {"off":"0xb04890","name":"?group_state_searching_next_state@@YAFPAVc_clump_behavior_state@@PAM1@Z","lib":"ailib:clump.obj","tier":"exact"}
 {"off":"0xb048e0","name":"?group_state_attacking_next_state@@YAFPAVc_clump_behavior_state@@PAM1@Z","lib":"ailib:clump.obj","tier":"exact"}
@@ -29,7 +30,7 @@
 {"off":"0xb43db0","name":"_strspn","lib":"LIBCMT:strspn.obj","tier":"exact"}
 {"off":"0xb44370","name":"_strncpy","lib":"LIBCMT:strncpy.obj","tier":"exact"}
 {"off":"0xb48c3b","name":"__hw_cw","lib":"LIBCMT:ieee87.obj","tier":"exact"}
-{"off":"0xb49136","name":"_lock_file2","lib":"LIBCMTD:_file.obj","tier":"exact"}
+{"off":"0xb49136","name":"_lock_file2","lib":"pdb","tier":"exact"}
 {"off":"0xb49954","name":"__ascii_stricmp","lib":"LIBCMT:stricmp.obj","tier":"exact"}
 {"off":"0xb4e4b0","name":"__getgmtimebuf","lib":"LIBCMT:gmtime.obj","tier":"exact"}
 {"off":"0xb4e4f0","name":"__alldiv","lib":"LIBCMT:lldiv.obj","tier":"exact"}
@@ -54,12 +55,31 @@
 {"off":"0xb8a980","name":"?cleanup@hkBvShapeAgent@@UAEXABUhkCollisionEnvironment@@@Z","lib":"hkcollide2:hkBVShapeAgent.obj","tier":"exact"}
 {"off":"0xbc33a0","name":"?hkCpuSolveExportResultsJob@@YA?AW4JobStatus@hkJobQueue@@AAUhkMtThreadStructure@@AAV2@AAUJobQueueEntry@2@W4WaitStatus@2@@Z","lib":"hkdynamics:hkCpuSolveConstraintsJobs.obj","tier":"exact"}
 {"off":"0xbf3f40","name":"?find@hkBpAxis@hk3AxisSweep@@QBEPBVhkBpEndPoint@12@PBV312@0G@Z","lib":"hkcollide2:hk3AxisSweep.obj","tier":"exact"}
-{"off":"0xc06980","name":"?createZombie@hkPredGskAgent3@@YAXPAUhkpAgentEntry@@PAXG@Z","lib":"hkpcollide:hkpPredGskAgent3.obj","tier":"exact"}
+{"off":"0xc06980","name":"?createZombie@hkPredGskAgent3@@YAXPAUhkpAgentEntry@@PAXG@Z","lib":"pdb","tier":"exact"}
 {"off":"0xc15780","name":"?setTerminalsFromVertex@@YAXAAHHH@Z","lib":"hkcollide2:hkBoxBoxCollisionDetection.obj","tier":"exact"}
 {"off":"0xc40ee0","name":"jpeg_stdio_dest","lib":"libjpeg:jdatadst.obj","tier":"exact"}
+{"off":"0xc4ee10","name":"GWaitable_SingleWaitHandler","lib":"pdb","tier":"exact"}
+{"off":"0xc507a0","name":"GMemoryHeapMH::AllocSysDirect","lib":"pdb","tier":"exact"}
+{"off":"0xc50a80","name":"GMemoryHeapMH::FreeSysDirect","lib":"pdb","tier":"exact"}
+{"off":"0xc671b0","name":"GString::GetLength","lib":"pdb","tier":"exact"}
+{"off":"0xc6b640","name":"GASString::GetLength","lib":"pdb","tier":"exact"}
+{"off":"0xc9ee50","name":"GFxAmpViewStats::SetMovieDef","lib":"pdb","tier":"exact"}
+{"off":"0xca3040","name":"GHeapAllocBitSet2MH::GetUsableSize","lib":"pdb","tier":"exact"}
+{"off":"0xe479a0","name":"GFILEFile::GetLength","lib":"pdb","tier":"exact"}
 {"off":"0xe489d0","name":"jpeg_finish_decompress","lib":"libjpeg:jdapimin.obj","tier":"exact"}
 {"off":"0xeacd20","name":"reset_input_controller","lib":"libjpeg:jdinput.obj","tier":"exact"}
 {"off":"0xeacd80","name":"jinit_input_controller","lib":"libjpeg:jdinput.obj","tier":"exact"}
+{"off":"0xecad70","name":"FMOD::EventSystemI::getMemoryUsed","lib":"pdb","tier":"exact"}
+{"off":"0xecf800","name":"FMOD::MusicSystemI::getParameterValue","lib":"pdb","tier":"exact"}
+{"off":"0xed6d80","name":"FMOD::CoreTheme::getStartSegments","lib":"pdb","tier":"exact"}
+{"off":"0xed7790","name":"FMOD::SoundBankEntryList::loadSoundData","lib":"pdb","tier":"exact"}
+{"off":"0xee3360","name":"FMOD::MusicEngine::stop","lib":"pdb","tier":"exact"}
+{"off":"0xee6810","name":"FMOD::SegmentBuffer::Entry::update","lib":"pdb","tier":"exact"}
+{"off":"0xef0ef3","name":"FMOD::SystemI::setHardwareChannels","lib":"pdb","tier":"exact"}
+{"off":"0xefa3b9","name":"FMOD::ChannelI::set3DPanLevel","lib":"pdb","tier":"exact"}
+{"off":"0xf34ae8","name":"FMOD::MusicChannelIT::volumeSlide","lib":"pdb","tier":"exact"}
+{"off":"0xf3a5f4","name":"FMOD::CodecPlaylist::getQuoteData","lib":"pdb","tier":"exact"}
+{"off":"0xf3e41e","name":"FMOD::MusicChannelS3M::volumeSlide","lib":"pdb","tier":"exact"}
 {"off":"0xf77f94","name":"?_UnwindNestedFrames@@YGXPAUEHRegistrationNode@@PAUEHExceptionRecord@@@Z","lib":"LIBCMT:trnsctrl.obj","tier":"exact"}
 {"off":"0xf793d0","name":"_strncat","lib":"LIBCMT:strncat.obj","tier":"exact"}
 {"off":"0xf79546","name":"__ftol2","lib":"LIBCMT:ftol2.obj","tier":"exact"}

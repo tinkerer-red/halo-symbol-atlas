@@ -1,4 +1,4 @@
-{"sha256":"4094e994243ddeae3f1b478bde6a7ee81498218ccd7c9d7bc2327db547d95aae","md5":"","byte_size":"","game":"halo_ce","platform":"xbox","arch":"x86","build_tag":"unknown_date_unknown_build_retail__default_xbe","date":"","symbol_count":1856,"tiers":{"exact":1856},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
+{"sha256":"4094e994243ddeae3f1b478bde6a7ee81498218ccd7c9d7bc2327db547d95aae","md5":"","byte_size":"","game":"halo_ce","platform":"xbox","arch":"x86","build_tag":"unknown_date_unknown_build_retail__default_xbe","date":"","symbol_count":1859,"tiers":{"exact":1859},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
 {"off":"0x11040","name":"?distance_squared3d@@YAMPBTreal_point3d@@0@Z","lib":"i action_alert.obj","tier":"exact"}
 {"off":"0x11090","name":"?collision_test_line@@YA_NKPBTreal_point3d@@0JPAUcollision_result@@@Z","lib":"i action_charge.obj","tier":"exact"}
 {"off":"0x110d0","name":"?normalize2d@@YIMPATreal_vector2d@@@Z","lib":"i action_charge.obj","tier":"exact"}
@@ -252,7 +252,7 @@
 {"off":"0x207d3","name":"__lseek_lk","lib":"LIBCMT:lseek.obj","tier":"exact"}
 {"off":"0x20845","name":"__lseek","lib":"LIBCMT:lseek.obj","tier":"exact"}
 {"off":"0x208f0","name":"__filwbuf","lib":"LIBCMT:_filwbuf.obj","tier":"exact"}
-{"off":"0x209dc","name":"_mbtowc_l","lib":"LIBCMT:mbtowc.obj","tier":"exact"}
+{"off":"0x209dc","name":"_mbtowc_l","lib":"pdb","tier":"exact"}
 {"off":"0x20a13","name":"__ungetc_lk","lib":"LIBCMT:ungetc.obj","tier":"exact"}
 {"off":"0x20a7f","name":"_ungetc","lib":"LIBCMT:ungetc.obj","tier":"exact"}
 {"off":"0x20ac4","name":"__flswbuf","lib":"LIBCMT:_flswbuf.obj","tier":"exact"}
@@ -490,6 +490,7 @@
 {"off":"0x8b000","name":"@object_offset_interpolation@8","lib":"objects.obj","tier":"exact"}
 {"off":"0x8b050","name":"@object_start_interpolation@8","lib":"objects.obj","tier":"exact"}
 {"off":"0x8b220","name":"@object_get_attachment_marker_name@8","lib":"objects.obj","tier":"exact"}
+{"off":"0x8d2a0","name":"objects_disconnect_from_structure_bsp","lib":"pdb","tier":"exact"}
 {"off":"0x8e6a0","name":"@object_compute_node_matrices_recursive@4","lib":"objects.obj","tier":"exact"}
 {"off":"0x8eb40","name":"@object_translate@12","lib":"objects.obj","tier":"exact"}
 {"off":"0x8eb90","name":"@object_set_position@16","lib":"objects.obj","tier":"exact"}
@@ -699,8 +700,8 @@
 {"off":"0xd6e60","name":"@model_build_remapping_table_for_animation_graph@12","lib":"first_person_weapons.obj","tier":"exact"}
 {"off":"0xd6f70","name":"@model_remap_node_matrices_to_match_animation_graph@20","lib":"first_person_weapons.obj","tier":"exact"}
 {"off":"0xd6ff0","name":"@first_person_weapon_start_interpolation@8","lib":"first_person_weapons.obj","tier":"exact"}
-{"off":"0xd70b0","name":"@first_person_animation_type_from_weapon_state@4","lib":"first_person_weapons.obj","tier":"exact"}
-{"off":"0xd71c0","name":"@first_person_weapon_state_from_weapon_message@4","lib":"first_person_weapons.obj","tier":"exact"}
+{"off":"0xd70b0","name":"@first_person_animation_type_from_weapon_state@4","lib":"pdb","tier":"exact"}
+{"off":"0xd71c0","name":"@first_person_weapon_state_from_weapon_message@4","lib":"pdb","tier":"exact"}
 {"off":"0xd7280","name":"@first_person_weapon_get_local_index@4","lib":"first_person_weapons.obj","tier":"exact"}
 {"off":"0xd72d0","name":"@first_person_weapons_initialize_for_new_map@0","lib":"first_person_weapons.obj","tier":"exact"}
 {"off":"0xd7410","name":"@first_person_weapon_set_state@12","lib":"first_person_weapons.obj","tier":"exact"}
@@ -967,7 +968,9 @@
 {"off":"0x13ec90","name":"?ai_scripting_vehicle_candidate_qsort@@YAHPBX0@Z","lib":"ai_script.obj","tier":"exact"}
 {"off":"0x13fb60","name":"@ai_scripting_count_internal@16","lib":"ai_script.obj","tier":"exact"}
 {"off":"0x13fdb0","name":"@ai_index_squad_iterator_next@4","lib":"ai_script.obj","tier":"exact"}
+{"off":"0x13fff0","name":"ai_scripting_automatic_migration_target","lib":"pdb","tier":"exact"}
 {"off":"0x1406e0","name":"@ai_scripting_living_fraction@4","lib":"ai_script.obj","tier":"exact"}
+{"off":"0x142150","name":"ai_scripting_timer_expire","lib":"pdb","tier":"exact"}
 {"off":"0x1436b0","name":"?ai_communication_started@@YIXJFFPAUai_information_packet@@@Z","lib":"ai_communication.obj","tier":"exact"}
 {"off":"0x1454f0","name":"?reply_filter_same_target@@YI_NJPAUai_information_packet@@J@Z","lib":"ai_communication.obj","tier":"exact"}
 {"off":"0x145610","name":"@reply_filter_same_platoon@12","lib":"ai_communication.obj","tier":"exact"}

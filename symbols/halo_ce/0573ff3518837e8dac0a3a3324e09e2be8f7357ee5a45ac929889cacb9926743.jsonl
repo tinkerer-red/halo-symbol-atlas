@@ -1,4 +1,4 @@
-{"sha256":"0573ff3518837e8dac0a3a3324e09e2be8f7357ee5a45ac929889cacb9926743","md5":"4c12421ed6277e1914abda73fee2b501","byte_size":2793472,"game":"halo_ce","platform":"pc","arch":"x86","build_tag":"unknown_date_unknown_build_retail__halo_exe","date":"","symbol_count":446,"tiers":{"exact":435,"fuzzy":11},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
+{"sha256":"0573ff3518837e8dac0a3a3324e09e2be8f7357ee5a45ac929889cacb9926743","md5":"4c12421ed6277e1914abda73fee2b501","byte_size":2793472,"game":"halo_ce","platform":"pc","arch":"x86","build_tag":"unknown_date_unknown_build_retail__halo_exe","date":"","symbol_count":451,"tiers":{"exact":440,"fuzzy":11},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
 {"off":"0x401020","name":"?distance_squared3d@@YAMPBTreal_point3d@@0@Z","lib":"i action_alert.obj","tier":"exact"}
 {"off":"0x4018e0","name":"?normalize2d@@YIMPATreal_vector2d@@@Z","lib":"i action_charge.obj","tier":"exact"}
 {"off":"0x401990","name":"?normalize3d@@YIMPATreal_vector3d@@@Z","lib":"i action_charge.obj","tier":"exact"}
@@ -133,8 +133,8 @@
 {"off":"0x4898d0","name":"@object_list_get_first@8","lib":"object_lists.obj","tier":"exact"}
 {"off":"0x490930","name":"@get_next_event@8","lib":"event_manager.obj","tier":"exact"}
 {"off":"0x490d80","name":"@first_person_weapon_get_local_index@4","lib":"first_person_weapons.obj","tier":"exact"}
-{"off":"0x490e50","name":"@first_person_weapon_state_from_weapon_message@4","lib":"first_person_weapons.obj","tier":"exact"}
-{"off":"0x490f10","name":"@first_person_animation_type_from_weapon_state@4","lib":"first_person_weapons.obj","tier":"exact"}
+{"off":"0x490e50","name":"@first_person_weapon_state_from_weapon_message@4","lib":"pdb","tier":"exact"}
+{"off":"0x490f10","name":"@first_person_animation_type_from_weapon_state@4","lib":"pdb","tier":"exact"}
 {"off":"0x4913b0","name":"@first_person_weapon_next_state@4","lib":"first_person_weapons.obj","tier":"exact"}
 {"off":"0x4914f0","name":"@first_person_weapon_set_state@12","lib":"first_person_weapons.obj","tier":"exact"}
 {"off":"0x491740","name":"@first_person_weapon_start_interpolation@8","lib":"first_person_weapons.obj","tier":"exact"}
@@ -243,7 +243,9 @@
 {"off":"0x4f27f0","name":"@object_offset_interpolation@8","lib":"objects.obj","tier":"exact"}
 {"off":"0x4f2840","name":"@object_permute_region@16","lib":"objects.obj","tier":"exact"}
 {"off":"0x4f2a50","name":"?object_get_function_value@@YI_NJFPAM@Z","lib":"objects.obj","tier":"exact"}
+{"off":"0x4f2fc0","name":"objects_fix_for_deleted_object","lib":"pdb","tier":"exact"}
 {"off":"0x4f3030","name":"@object_set_garbage@8","lib":"objects.obj","tier":"exact"}
+{"off":"0x4f30d0","name":"objects_disconnect_from_structure_bsp","lib":"pdb","tier":"exact"}
 {"off":"0x4f46f0","name":"@object_postprocess_node_matrices@4","lib":"objects.obj","tier":"exact"}
 {"off":"0x4f4960","name":"@object_find_region_permutations_available_with_variant@12","lib":"objects.obj","tier":"exact"}
 {"off":"0x4f4ad0","name":"@object_determine_variant_number@8","lib":"objects.obj","tier":"exact"}
@@ -281,6 +283,7 @@
 {"off":"0x50b290","name":"@interpolate_normal@12","lib":"render_objects.obj","tier":"exact"}
 {"off":"0x50cf30","name":"_build_sprite_compute_scale","lib":"render_sprite.obj","tier":"exact"}
 {"off":"0x50f000","name":"@uncompress_int32_to_real_vector3d@4","lib":"rasterizer_geometry.obj","tier":"exact"}
+{"off":"0x5286c0","name":"rasterizer_set_target_as_texture_for_effect","lib":"pdb","tier":"exact"}
 {"off":"0x539ff0","name":"@scenario_material_definition_get@4","lib":"scenario.obj","tier":"exact"}
 {"off":"0x53a540","name":"@scenario_fog_region_get_fog_index@4","lib":"scenario.obj","tier":"exact"}
 {"off":"0x53b500","name":"?wind_variance_get@@YIXPBTreal_point3d@@PATreal_vector3d@@MM@Z","lib":"blamlibXboxCache_Profile:wind.obj","tier":"exact"}
@@ -358,6 +361,8 @@
 {"off":"0x60e66a","name":"?inflate_trees_bits@D3DX@@YAHPAI0PAPAUinflate_huft_s@1@PAU21@PAUz_stream_s@1@@Z","lib":"d3dx8:inftrees.obj","tier":"exact"}
 {"off":"0x60e80e","name":"?inflate_flush@D3DX@@YAHPAUinflate_blocks_state@1@PAUz_stream_s@1@H@Z","lib":"d3dx8:infutil.obj","tier":"fuzzy"}
 {"off":"0x60e91f","name":"?inflate_fast@D3DX@@YAHIIPAUinflate_huft_s@1@0PAUinflate_blocks_state@1@PAUz_stream_s@1@@Z","lib":"d3dx8:inffast.obj","tier":"exact"}
+{"off":"0x60fcd0","name":"gt2Think","lib":"pdb","tier":"exact"}
+{"off":"0x61bf00","name":"gti2CheckResponse","lib":"pdb","tier":"exact"}
 {"off":"0x61ea40","name":"_shortsort","lib":"LIBCMT:qsort.obj","tier":"exact"}
 {"off":"0x61eab0","name":"_qsort","lib":"LIBCMT:qsort.obj","tier":"exact"}
 {"off":"0x61f130","name":"_strncpy","lib":"LIBCMT:strncpy.obj","tier":"exact"}

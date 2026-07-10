@@ -1,4 +1,4 @@
-{"sha256":"fbcf1ac3da9b9a20ff36fa30b40ab229bad911fa090698802dca3c69045897fb","md5":"6a066ecc52ef52b306d31e34dad70099","byte_size":1835008,"game":"halo_custom_edition","platform":"pc","arch":"x86","build_tag":"unknown_date_unknown_build_retail__haloceded_exe","date":"","symbol_count":388,"tiers":{"exact":388},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
+{"sha256":"fbcf1ac3da9b9a20ff36fa30b40ab229bad911fa090698802dca3c69045897fb","md5":"6a066ecc52ef52b306d31e34dad70099","byte_size":1835008,"game":"halo_custom_edition","platform":"pc","arch":"x86","build_tag":"unknown_date_unknown_build_retail__haloceded_exe","date":"","symbol_count":393,"tiers":{"exact":393},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
 {"off":"0x401020","name":"?distance_squared3d@@YAMPBTreal_point3d@@0@Z","lib":"i action_alert.obj","tier":"exact"}
 {"off":"0x4018e0","name":"?normalize2d@@YIMPATreal_vector2d@@@Z","lib":"i action_charge.obj","tier":"exact"}
 {"off":"0x401990","name":"?normalize3d@@YIMPATreal_vector3d@@@Z","lib":"i action_charge.obj","tier":"exact"}
@@ -143,8 +143,8 @@
 {"off":"0x485930","name":"@object_list_get_first@8","lib":"object_lists.obj","tier":"exact"}
 {"off":"0x48c140","name":"@get_next_event@8","lib":"event_manager.obj","tier":"exact"}
 {"off":"0x48c2e0","name":"@first_person_weapon_get_local_index@4","lib":"first_person_weapons.obj","tier":"exact"}
-{"off":"0x48c3b0","name":"@first_person_weapon_state_from_weapon_message@4","lib":"first_person_weapons.obj","tier":"exact"}
-{"off":"0x48c470","name":"@first_person_animation_type_from_weapon_state@4","lib":"first_person_weapons.obj","tier":"exact"}
+{"off":"0x48c3b0","name":"@first_person_weapon_state_from_weapon_message@4","lib":"pdb","tier":"exact"}
+{"off":"0x48c470","name":"@first_person_animation_type_from_weapon_state@4","lib":"pdb","tier":"exact"}
 {"off":"0x48c770","name":"@first_person_weapon_next_state@4","lib":"first_person_weapons.obj","tier":"exact"}
 {"off":"0x48c8b0","name":"@first_person_weapon_set_state@12","lib":"first_person_weapons.obj","tier":"exact"}
 {"off":"0x48cb00","name":"@first_person_weapon_start_interpolation@8","lib":"first_person_weapons.obj","tier":"exact"}
@@ -238,7 +238,9 @@
 {"off":"0x4e1610","name":"@object_offset_interpolation@8","lib":"objects.obj","tier":"exact"}
 {"off":"0x4e1660","name":"@object_permute_region@16","lib":"objects.obj","tier":"exact"}
 {"off":"0x4e1870","name":"?object_get_function_value@@YI_NJFPAM@Z","lib":"objects.obj","tier":"exact"}
+{"off":"0x4e1de0","name":"objects_fix_for_deleted_object","lib":"pdb","tier":"exact"}
 {"off":"0x4e1e50","name":"@object_set_garbage@8","lib":"objects.obj","tier":"exact"}
+{"off":"0x4e1ef0","name":"objects_disconnect_from_structure_bsp","lib":"pdb","tier":"exact"}
 {"off":"0x4e3510","name":"@object_postprocess_node_matrices@4","lib":"objects.obj","tier":"exact"}
 {"off":"0x4e3780","name":"@object_find_region_permutations_available_with_variant@12","lib":"objects.obj","tier":"exact"}
 {"off":"0x4e38f0","name":"@object_determine_variant_number@8","lib":"objects.obj","tier":"exact"}
@@ -309,7 +311,10 @@
 {"off":"0x522660","name":"?unit_set_mouth_aperture@@YIXJM@Z","lib":"units.obj","tier":"exact"}
 {"off":"0x522d70","name":"@vehicle_reset@4","lib":"vehicles.obj","tier":"exact"}
 {"off":"0x5278a0","name":"@compute_airborne_ticks@12","lib":"vehicles.obj","tier":"exact"}
+{"off":"0x52b290","name":"gt2Think","lib":"pdb","tier":"exact"}
+{"off":"0x5311e0","name":"gti2SocketFindConnection","lib":"pdb","tier":"exact"}
 {"off":"0x539690","name":"@reference_list_new@8","lib":"i object_lists.obj","tier":"exact"}
+{"off":"0x539ac0","name":"gti2CheckResponse","lib":"pdb","tier":"exact"}
 {"off":"0x539db0","name":"_shortsort","lib":"LIBCMT:qsort.obj","tier":"exact"}
 {"off":"0x539e20","name":"_qsort","lib":"LIBCMT:qsort.obj","tier":"exact"}
 {"off":"0x53a4a0","name":"_strncpy","lib":"LIBCMT:strncpy.obj","tier":"exact"}

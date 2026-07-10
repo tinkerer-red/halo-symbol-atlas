@@ -20,11 +20,13 @@ builds that never had a `.map` still get named.
 ## By the numbers
 
 - **274 binaries** across the series, keyed by SHA-256.
-- **17.4M named function instances**; **462,870 distinct symbols**.
-- Three provenance tiers: **12.77M `map`** (ground truth), **4.65M `exact`**
-  (byte/structure-identical propagation), **10k `fuzzy`** (≥0.905, conflict-culled).
-- Now includes **original-Xbox Halo 1 & Halo 2** (x86), seeded from their own
-  2001/2003 linker maps and propagated to Halo Custom Edition / Map Pack.
+- **17.5M named function instances**; **522,098 distinct symbols**.
+- Three provenance tiers: **12.83M `map`** (ground truth), **4.67M `exact`**
+  (byte/structure-identical propagation), **14k `fuzzy`** (≥0.905, conflict-culled).
+- Ground truth comes from MSVC linker **maps** *and* debug **PDBs** (parsed via DIA,
+  which also resolves x360 OMAP and gives demangled names).
+- Now includes **original-Xbox Halo 1 & Halo 2** (x86) from their 2001/2003 maps,
+  and **Halo: CE Anniversary** direct from its Xbox-360 PDB.
 - Every symbol the maps carry — Bungie/343 **engine code and statically-linked
   libraries** (Havok, C-runtime, Bink). The `lib` field tags each one's origin
   (`ailib:`, `objectslib:`, `hkbase:`, `LIBCMT:` …) so you can filter to just game
@@ -38,8 +40,8 @@ builds that never had a `.map` still get named.
 | Halo 2 Anniversary | 13 | 714,423 | 0 | 714,422 |
 | Halo 2 Anniversary MP alpha | 12 | 657,669 | 0 | 657,669 |
 | Halo 2 (original Xbox) | 11 | 67,280 | 51,863 | 15,058 |
-| Halo CE (original Xbox) | 12 | 47,953 | 17,593 | 29,450 |
-| Halo: CE Anniversary | 4 | 43,981 | 0 | 43,560 |
+| Halo CE (original Xbox) | 12 | 47,971 | 17,593 | 29,450 |
+| Halo: CE Anniversary | 4 | 136,790 | 62,427 | 70,025 |
 | Halo 3: ODST | 1 | 5,212 | 0 | 4,899 |
 
 **Size floors (why some small functions aren't named).** Propagation is gated by
@@ -50,8 +52,9 @@ own map is truth for its own binary); `exact` propagation requires **>16
 instructions** (~91%+ same-function precision); `fuzzy` requires **≥50
 instructions** (n-gram identity is unreliable below that even when unambiguous).
 
-H2A / H2A-MP / HCEA / ODST have **zero** maps of their own — every name reached
-them by propagation from Halo 4's maps (shared MCC-era engine).
+H2A / H2A-MP / ODST have **zero** ground truth of their own — every name reached
+them by propagation from Halo 4 / HCEA (shared MCC-era engine). HCEA is now seeded
+directly from its own Xbox-360 PDB.
 
 ---
 
