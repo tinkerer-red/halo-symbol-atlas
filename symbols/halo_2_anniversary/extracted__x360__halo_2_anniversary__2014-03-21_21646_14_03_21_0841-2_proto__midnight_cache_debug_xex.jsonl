@@ -113,7 +113,7 @@
 {"off":"0x82812920","name":"?impacts_get_maximum_impact_count@@YAJXZ","lib":"blamlib:impacts.obj","tier":"exact"}
 {"off":"0x82812978","name":"?make_space_for_new_impact@c_havok_component@@QAA_NMJ@Z","lib":"blamlib:havok_component.obj","tier":"exact"}
 {"off":"0x82812cc8","name":"?matrix3x3_transpose@@YAPAUmatrix3x3@@PBU1@PAU1@@Z","lib":"blamlibXbox 360tag_debug:matrix_math.obj","tier":"exact"}
-{"off":"0x82812df8","name":"?matrix4x3_to_point_and_vectors@@YAXPBUreal_matrix4x3@@PATreal_point3d@@PATvector3d@@2@Z","lib":"blamlibXbox 360tag_debug:matrix_math.obj","tier":"exact"}
+{"off":"0x82812df8","name":"?matrix4x3_to_point_and_vectors@@YAXPBUreal_matrix4x3@@PATreal_point3d@@PATvector3d@@2@Z","lib":"matrix_math.obj","tier":"exact"}
 {"off":"0x82812e78","name":"?modify_begin@c_object_display_configuration_wrapper@@QAAPAUs_simulation_profiler_object_display_configuration@@XZ","lib":"networkinglib:simulation_profiler_object_display.obj","tier":"exact"}
 {"off":"0x82813058","name":"?network_configuration_get_specialized_replication_family_index_from_config_family_index@@YAJJJ@Z","lib":"networkinglib:network_configuration.obj","tier":"exact"}
 {"off":"0x82813250","name":"?network_lsp_leaderboard_ready@@YA_NXZ","lib":"networkinglib:network_lsp_leaderboard.obj","tier":"exact"}
@@ -1152,7 +1152,7 @@
 {"off":"0x828b2400","name":"?update_water_structure_part_list@c_water_renderer@@CAXPAUs_render_water_part_reference@@PAJ@Z","lib":"graphicslib:render_water.obj","tier":"exact"}
 {"off":"0x828b2708","name":"?weapon_get_maximum_damage_range@@YAMJ@Z","lib":"objectslib:weapons.obj","tier":"exact"}
 {"off":"0x828b28b8","name":"qsort","lib":"LIBCMTD:qsort.obj","tier":"exact"}
-{"off":"0x828b2ec0","name":"?RayHitHavokComponentSortFunc@@YAHPBX0@Z","lib":"blamlib:collisions.obj","tier":"exact"}
+{"off":"0x828b2ec0","name":"?RayHitHavokComponentSortFunc@@YAHPBX0@Z","lib":"actor_perception.obj","tier":"exact"}
 {"off":"0x828b2f28","name":"?set_bounds@c_draw_string@@QAAXPBTreal_rectangle2d@@@Z","lib":"blamlib:draw_string.obj","tier":"exact"}
 {"off":"0x828b3020","name":"?set_bounds@c_draw_string@@QAAXPBTreal_rectangle2d@@0@Z","lib":"blamlib:draw_string.obj","tier":"exact"}
 {"off":"0x828b3158","name":"?draw@c_rasterizer_draw_string@@UAA_NPAVc_font_cache_base@@PBUutf32@@@Z","lib":"graphicslibXbox 360tag_debug:rasterizer_text.obj","tier":"exact"}
@@ -1558,7 +1558,7 @@
 {"off":"0x828f3278","name":"?get_resource_member@c_model_animation_graph@@QBAPBVc_model_animation_tag_resource_member@@Vc_animation_id@@@Z","lib":"blamlib:animation_graph.obj","tier":"exact"}
 {"off":"0x828f33d0","name":"?object_pathfinding_immediate@@YA_NJ@Z","lib":"ailib:pathfinding_utilities.obj","tier":"exact"}
 {"off":"0x828f3468","name":"?render_patchy_fog@c_patchy_fog@@QAAXPBTreal_point3d@@PBTvector3d@@1PBTshort_rectangle2d@@2PBUreal_matrix4x3@@MQAY03$$CBMW4e_surface@@@Z","lib":"graphicslib:render_patchy_fog.obj","tier":"exact"}
-{"off":"0x828f4168","name":"XMemSet","lib":"xapilibd:xmemset.obj","tier":"exact"}
+{"off":"0x828f4168","name":"XMemSet","lib":"xapilib:xmemset.obj","tier":"exact"}
 {"off":"0x828f4308","name":"?Update@HavokAIManager@@QAAXXZ","lib":"ailib:HavokAIManager.obj","tier":"exact"}
 {"off":"0x828f4a50","name":"?points_interpolate@@YAXPBTreal_point3d@@0MPAT1@@Z","lib":"blamlibXbox 360tag_debug:real_math.obj","tier":"exact"}
 {"off":"0x828f4b00","name":"?valid@c_animation_data@@QBA_NXZ","lib":"i objectslibXbox 360tag_debug:objects.obj","tier":"exact"}
@@ -2125,7 +2125,7 @@
 {"off":"0x8295a198","name":"?get_compiled_vertex_shader@c_material_shader@@QBAPBVc_rasterizer_compiled_vertex_shader@@W4e_vertex_type@@W4e_entry_point@@PAPBUVertexShaderUniqueBindingInfo@@@Z","lib":"graphicslib:material_shader.obj","tier":"exact"}
 {"off":"0x8295a268","name":"?get_compiled_pixel_shader@c_material_shader@@QBAPBVc_rasterizer_compiled_pixel_shader@@W4e_entry_point@@@Z","lib":"graphicslib:material_shader.obj","tier":"exact"}
 {"off":"0x8295a2e8","name":"D3DDevice_ResolveEx","lib":"d3d9d:resolve.obj","tier":"exact"}
-{"off":"0x8295c7a8","name":"_set_exp","lib":"LIBCMTD:exp.obj","tier":"exact"}
+{"off":"0x8295c7a8","name":"_set_exp","lib":"LIBCMT:util.obj","tier":"exact"}
 {"off":"0x8295c7f0","name":"_decomp","lib":"LIBCMTD:util.obj","tier":"exact"}
 {"off":"0x8295c978","name":"?render@c_particleize_view@@QAAXXZ","lib":"graphicslib:render_particleize.obj","tier":"exact"}
 {"off":"0x8295d080","name":"?GetMaterialSortLayer@@YA?AW4e_transparent_sort_layer@@J@Z","lib":"graphicslib:render_submit.obj","tier":"exact"}
@@ -3168,7 +3168,7 @@
 {"off":"0x82a0def0","name":"?network_receive@@YAXXZ","lib":"networkinglib:network_globals.obj","tier":"exact"}
 {"off":"0x82a0e210","name":"D3DResource_IsSet","lib":"d3d9d:resource.obj","tier":"exact"}
 {"off":"0x82a0e350","name":"D3DDevice_EndExport","lib":"d3d9d:resource.obj","tier":"exact"}
-{"off":"0x82a0e760","name":"?InvalidateCaches@D3D@@YAXPAVCDevice@1@KK@Z","lib":"d3d9d:resource.obj","tier":"exact"}
+{"off":"0x82a0e760","name":"?InvalidateCaches@D3D@@YAXPAVCDevice@1@KK@Z","lib":"hkcollide2:hkAgentRegisterUtil.obj","tier":"exact"}
 {"off":"0x82a0e898","name":"?end_export@c_rasterizer_shaders@@SA_NJPAVc_rasterizer_vertex_buffer@@@Z","lib":"graphicslib:rasterizer_shaders.obj","tier":"exact"}
 {"off":"0x82a0e968","name":"D3DDevice_BeginExport","lib":"d3d9d:resource.obj","tier":"exact"}
 {"off":"0x82a0ebe0","name":"?GetExportIdentifier@D3D@@YAKPAUD3DResource@@@Z","lib":"d3d9d:resource.obj","tier":"exact"}
@@ -5993,7 +5993,7 @@
 {"off":"0x82b74e38","name":"?project_point2d@@YAPATreal_point3d@@PBTreal_point2d@@PBUplane3d@@F_NPAT1@@Z","lib":"i blamlib:real_math.obj","tier":"exact"}
 {"off":"0x82b750b0","name":"?magnitude_squared3d@@YANPBTreal64_vector3d@@@Z","lib":"i graphicslibXbox 360tag_debug:render_blurs.obj","tier":"exact"}
 {"off":"0x82b751a0","name":"?dot_product3d@@YANPBTreal64_vector3d@@0@Z","lib":"i graphicslibXbox 360tag_debug:render_blurs.obj","tier":"exact"}
-{"off":"0x82b751f0","name":"?cross_product3d@@YAPATreal64_vector3d@@PBT1@0PAT1@@Z","lib":"i blamlibXbox 360tag_debug:real_math.obj","tier":"exact"}
+{"off":"0x82b751f0","name":"?cross_product3d@@YAPATreal64_vector3d@@PBT1@0PAT1@@Z","lib":"i action_obey.obj","tier":"exact"}
 {"off":"0x82b752e8","name":"?triple_product3d@@YAMPBTvector3d@@00@Z","lib":"i graphicslibXbox 360tag_debug:render_visibility.obj","tier":"exact"}
 {"off":"0x82b75338","name":"?add_vectors3d@@YAPATvector3d@@PBT1@0PAT1@@Z","lib":"i graphicslibXbox 360tag_debug:render_player_view.obj","tier":"exact"}
 {"off":"0x82b753a0","name":"?subtract_vectors3d@@YAPATvector3d@@PBT1@0PAT1@@Z","lib":"i graphicslibXbox 360tag_debug:render_lens_flares.obj","tier":"exact"}
@@ -11049,7 +11049,7 @@
 {"off":"0x82e0b0c0","name":"?CinematicClipsInitializeForShot@@YAXPBUs_scene_shot@@@Z","lib":"blamlib:cinematics.obj","tier":"exact"}
 {"off":"0x82e0b448","name":"?CinematicClipsDestroy@@YAXXZ","lib":"blamlib:cinematics.obj","tier":"exact"}
 {"off":"0x82e0b598","name":"?cinematic_object_create_cinematic_anchor@@YAXJ@Z","lib":"blamlib:cinematics.obj","tier":"exact"}
-{"off":"0x82e0b700","name":"?cinematic_reset@@YAX_N@Z","lib":"blamlib:cinematics.obj","tier":"exact"}
+{"off":"0x82e0b700","name":"?cinematic_reset@@YAX_N@Z","lib":"blamlibxbox 360cache_profile:sound_manager.obj","tier":"exact"}
 {"off":"0x82e0b748","name":"?CinematicResetInternal@@YAX_N@Z","lib":"blamlib:cinematics.obj","tier":"exact"}
 {"off":"0x82e0b8a0","name":"?CinematicCheckScenarioPruning@@YAJPBD@Z","lib":"blamlib:cinematics.obj","tier":"exact"}
 {"off":"0x82e0bce8","name":"?CinematicSetWarning@@YAXPBDZZ","lib":"blamlib:cinematics.obj","tier":"exact"}
@@ -17207,7 +17207,7 @@
 {"off":"0x831a94a0","name":"?encode@s_action_object_attach_parameters@@QBAXPAVc_bitstream@@@Z","lib":"blamlib:megalogamengine_actions.obj","tier":"exact"}
 {"off":"0x831a9508","name":"?decode@s_action_object_attach_parameters@@QAAXPAVc_bitstream@@@Z","lib":"blamlibXbox 360tag_debug:megalogamengine_actions.obj","tier":"exact"}
 {"off":"0x831a9968","name":"?decode@s_action_player_adjust_money_parameters@@QAAXPAVc_bitstream@@@Z","lib":"blamlib:megalogamengine_actions.obj","tier":"exact"}
-{"off":"0x831a9a18","name":"?decode@s_action_player_enable_purchases_parameters@@QAAXPAVc_bitstream@@@Z","lib":"blamlib:megalogamengine_actions.obj","tier":"exact"}
+{"off":"0x831a9a18","name":"?encode@s_action_object_face_object_parameters@@QBAXPAVc_bitstream@@@Z","lib":"blamlib:megalogamengine_actions.obj","tier":"exact"}
 {"off":"0x831a9c70","name":"?encode@s_action_PlayerReportHealthAsShields_parameters@@QBAXPAVc_bitstream@@@Z","lib":"blamlib:megalogamengine_actions.obj","tier":"exact"}
 {"off":"0x831a9cb8","name":"?decode@s_action_PlayerReportHealthAsShields_parameters@@QAAXPAVc_bitstream@@@Z","lib":"blamlib:megalogamengine_actions.obj","tier":"exact"}
 {"off":"0x831a9e28","name":"?decode@s_action_weapon_set_pickup_priority_parameters@@QAAXPAVc_bitstream@@@Z","lib":"blamlib:megalogamengine_actions.obj","tier":"exact"}
@@ -18626,7 +18626,7 @@
 {"off":"0x833794d0","name":"?bitmap_mipmap_get_d3d_row_pitch@@YAJPBUbitmap_data@@F@Z","lib":"blamlib:bitmaps.obj","tier":"exact"}
 {"off":"0x833796d0","name":"?bitmap_mipmap_get_d3d_slice_pitch@@YAJPBUbitmap_data@@F@Z","lib":"blamlib:bitmaps.obj","tier":"exact"}
 {"off":"0x83379918","name":"?bitmap_size_get_mipmap_pixel_size@@YAJFFFFFF@Z","lib":"blamlib:bitmaps.obj","tier":"exact"}
-{"off":"0x83379c08","name":"?bitmap_size_get_total_pixel_size@@YAJFFFFFF@Z","lib":"blamlibXbox 360tag_debug:bitmaps.obj","tier":"exact"}
+{"off":"0x83379c08","name":"?bitmap_size_get_total_pixel_size@@YAJFFFFFF@Z","lib":"blamlibXboxTag_Debug:bitmaps.obj","tier":"exact"}
 {"off":"0x83379ca8","name":"?bitmap_verify@@YA_NPBUbitmap_data@@_N@Z","lib":"blamlib:bitmaps.obj","tier":"exact"}
 {"off":"0x8337a108","name":"?bitmap_format_type_valid_width@@YA_NFFF@Z","lib":"blamlibXbox 360tag_debug:bitmaps.obj","tier":"exact"}
 {"off":"0x8337a1a8","name":"?bitmap_format_type_valid_depth@@YA_NFFF@Z","lib":"blamlibXbox 360tag_debug:bitmaps.obj","tier":"exact"}
@@ -21595,7 +21595,7 @@
 {"off":"0x83599078","name":"?allocate@XAVAllocationOverrideXenon@@UAAPAXIU_XALLOC_ATTRIBUTES@@@Z","lib":"graphicslib:XAV.obj","tier":"exact"}
 {"off":"0x83599108","name":"?allocation_size@XAVAllocationOverrideXenon@@UAAIPAXU_XALLOC_ATTRIBUTES@@@Z","lib":"graphicslib:XAV.obj","tier":"exact"}
 {"off":"0x835991d8","name":"?deallocate@XAVAllocationOverrideXenon@@UAAXPAXU_XALLOC_ATTRIBUTES@@@Z","lib":"graphicslib:XAV.obj","tier":"exact"}
-{"off":"0x83599378","name":"?Update@XAVPlayerInterface@@QAAXXZ","lib":"graphicslib:XAV.obj","tier":"exact"}
+{"off":"0x83599378","name":"?Update@XAVPlayerInterface@@QAAXXZ","lib":"blamlibxbox 360cache_playtest:saved_film_manager.obj","tier":"exact"}
 {"off":"0x835993d8","name":"?Initialize@XAVPlayerInterface@@QAAJPAUD3DDevice@@@Z","lib":"graphicslib:XAV.obj","tier":"exact"}
 {"off":"0x83599798","name":"?shutdown@XAVPlayerInterface@@QAAXXZ","lib":"graphicslib:XAV.obj","tier":"exact"}
 {"off":"0x83599970","name":"?Render@XAVPlayerInterface@@QAA_NXZ","lib":"graphicslib:XAV.obj","tier":"exact"}
@@ -21766,7 +21766,7 @@
 {"off":"0x835b0e90","name":"?XMMatrixIdentity@@YA?AU_XMMATRIX@@XZ","lib":"i graphicslibXbox 360tag_debug:rasterizer_loading_screen_auntie_dot.obj","tier":"exact"}
 {"off":"0x835b0fe0","name":"??D_XMMATRIX@@QBA?AU0@ABU0@@Z","lib":"i graphicslib:rasterizer_hue_saturation.obj","tier":"exact"}
 {"off":"0x835b1050","name":"?XMMatrixMultiply@@YA?AU_XMMATRIX@@U1@0@Z","lib":"i graphicslibXbox 360tag_debug:rasterizer_loading_screen_auntie_dot.obj","tier":"exact"}
-{"off":"0x835b1650","name":"?xav_thread_main@@YAKPAX@Z","lib":"graphicslib:xav_playback.obj","tier":"exact"}
+{"off":"0x835b1650","name":"?xhttp_thread_main@@YAKPAX@Z","lib":"networkinglib:xhttp_client.obj","tier":"exact"}
 {"off":"0x835b16a0","name":"?initialize@CVideoLauncher@@QAA_NJ@Z","lib":"graphicslib:xav_playback.obj","tier":"exact"}
 {"off":"0x835b1700","name":"?update@CVideoLauncher@@UAA_NXZ","lib":"graphicslib:xav_playback.obj","tier":"exact"}
 {"off":"0x835b1790","name":"?initialize@CXavPlayback@@CA_NXZ","lib":"graphicslib:xav_playback.obj","tier":"exact"}
@@ -25913,9 +25913,9 @@
 {"off":"0x8381b800","name":"??Rc_load_version_from_content_item_async@WaypointStateManager@@QAA?AW4e_async_pending_bool@@PAVc_synchronized_int32@@@Z","lib":"interfacelib:waypoint_state_manager.obj","tier":"exact"}
 {"off":"0x8381bac8","name":"??0WaypointStateManager@@QAA@XZ","lib":"interfacelib:waypoint_state_manager.obj","tier":"exact"}
 {"off":"0x8381bb90","name":"?Update@WaypointStateManager@@QAAXXZ","lib":"interfacelib:waypoint_state_manager.obj","tier":"exact"}
-{"off":"0x8381bca0","name":"?switch_state@c_waypoint_state_component@@AAAXW4e_state@1@@Z","lib":"interfacelibxbox 360cache_debug:waypoint_state_component.obj","tier":"exact"}
+{"off":"0x8381bca0","name":"?switch_state@WaypointStateManager@@AAAXW4e_state@1@@Z","lib":"interfacelibxbox 360cache_debug:waypoint_state_component.obj","tier":"exact"}
 {"off":"0x8381bd18","name":"?can_exit_current_state@c_waypoint_state_component@@ABA_NXZ","lib":"interfacelibXbox 360tag_debug:waypoint_state_component.obj","tier":"exact"}
-{"off":"0x8381bd80","name":"?exit_current_state@c_waypoint_state_component@@AAAXXZ","lib":"interfacelibxbox 360cache_debug:waypoint_state_component.obj","tier":"exact"}
+{"off":"0x8381bd80","name":"?exit_current_state@WaypointStateManager@@AAAXXZ","lib":"interfacelibxbox 360cache_debug:waypoint_state_component.obj","tier":"exact"}
 {"off":"0x8381be00","name":"?enter_desired_state@c_waypoint_state_component@@AAAXXZ","lib":"interfacelibXbox 360tag_debug:waypoint_state_component.obj","tier":"exact"}
 {"off":"0x8381bef8","name":"?update_idle@WaypointStateManager@@AAAXXZ","lib":"interfacelib:waypoint_state_manager.obj","tier":"exact"}
 {"off":"0x8381c110","name":"?update_enumerate@WaypointStateManager@@AAAXXZ","lib":"interfacelib:waypoint_state_manager.obj","tier":"exact"}
@@ -34524,7 +34524,7 @@
 {"off":"0x83cdd020","name":"?stream_notify_packet_sent@@YAXJJ_NJJJ@Z","lib":"networkinglib:network_stream_manager.obj","tier":"exact"}
 {"off":"0x83cdd0b8","name":"?stream_manager_quality_statistics_get_reported_badness@@YAXPA_N000PAW4e_network_quality_context@@@Z","lib":"networkinglibXbox 360tag_debug:network_stream_manager.obj","tier":"exact"}
 {"off":"0x83cdd148","name":"?network_time_since@@YAJK@Z","lib":"networkinglib:network_stream_manager.obj","tier":"exact"}
-{"off":"0x83ce1398","name":"?simulation_profiler_recorder_record_event_wrapper@@YAXPBDZZ","lib":"i networkinglibxbox 360cache_debug:network_channel.obj","tier":"exact"}
+{"off":"0x83ce1398","name":"?simulation_profiler_recorder_record_event_wrapper@@YAXPBDZZ","lib":"i networkinglibxbox 360cache_playtest:network_globals.obj","tier":"exact"}
 {"off":"0x83ce13f8","name":"?update_synchronous@c_stream_manager@@QAAXXZ","lib":"networkinglib:network_stream_manager.obj","tier":"exact"}
 {"off":"0x83ce1d00","name":"?stream_balance_all_stream_bandwidth@c_stream_manager@@QAA?AW4e_stream_manager_expansion_state@@JJ_NJJJV?$c_flags@J_K$0CA@Us_default_enum_string_resolver@@@@J@Z","lib":"networkinglib:network_stream_manager.obj","tier":"exact"}
 {"off":"0x83ce2dd0","name":"?stream_update_bad_bandwidth_anticheating@c_stream_manager@@QAAXXZ","lib":"networkinglib:network_stream_manager.obj","tier":"exact"}
@@ -40956,7 +40956,7 @@
 {"off":"0x841447a0","name":"?CompressData@URDataAlienScout@@SAXABUData@1@PAUCompressedData@1@@Z","lib":"objectslib:UnitRecorderData.obj","tier":"exact"}
 {"off":"0x84144818","name":"?DecompressData@URDataAlienScout@@SAXABUCompressedData@1@PAUData@1@@Z","lib":"objectslib:UnitRecorderData.obj","tier":"exact"}
 {"off":"0x841448c0","name":"?Interpolate@URDataAlienScout@@SAXABUData@1@0MPAU21@@Z","lib":"objectslib:UnitRecorderData.obj","tier":"exact"}
-{"off":"0x84144960","name":"?ReadDataFromUnit@URDataThrottle2D@@SAXPBVUnitRecorderComponent@@PAUData@1@@Z","lib":"objectslib:UnitRecorderData.obj","tier":"exact"}
+{"off":"0x84144960","name":"?ReadDataFromUnit@URDataThrottle2D@@SAXPBVUnitRecorderComponent@@PAUData@1@@Z","lib":"objects.obj","tier":"exact"}
 {"off":"0x841449c0","name":"?WriteDataToUnit@URDataThrottle2D@@SAXPAVUnitRecorderComponent@@ABUData@1@@Z","lib":"objectslib:UnitRecorderData.obj","tier":"exact"}
 {"off":"0x84144ab8","name":"?CompressData@URDataThrottle2D@@SAXABUData@1@PAUCompressedData@1@@Z","lib":"objectslib:UnitRecorderData.obj","tier":"exact"}
 {"off":"0x84144b18","name":"?DecompressData@URDataThrottle2D@@SAXABUCompressedData@1@PAUData@1@@Z","lib":"objectslib:UnitRecorderData.obj","tier":"exact"}
@@ -41130,7 +41130,7 @@
 {"off":"0x84160360","name":"bi_flush","lib":"zlibXbox 360tag_debug:trees.obj","tier":"exact"}
 {"off":"0x84160470","name":"bi_windup","lib":"zlibXbox 360tag_debug:trees.obj","tier":"exact"}
 {"off":"0x84160558","name":"copy_block","lib":"zlibXbox 360tag_debug:trees.obj","tier":"exact"}
-{"off":"0x841606f8","name":"inflate_codes_new","lib":"zlibXbox 360tag_debug:infcodes.obj","tier":"exact"}
+{"off":"0x841606f8","name":"inflate_codes_new","lib":"d3dx8:infcodes.obj","tier":"exact"}
 {"off":"0x841607a0","name":"inflate_codes","lib":"zlibXbox 360tag_debug:infcodes.obj","tier":"exact"}
 {"off":"0x84161a60","name":"inflate_trees_bits","lib":"zlibXbox 360tag_debug:inftrees.obj","tier":"exact"}
 {"off":"0x84161b80","name":"huft_build","lib":"zlibXbox 360tag_debug:inftrees.obj","tier":"exact"}
@@ -41726,7 +41726,7 @@
 {"off":"0x848218b8","name":"__CxxDetectRethrow","lib":"LIBCMTD:frame.obj","tier":"exact"}
 {"off":"0x848219a8","name":"__CxxUnregisterExceptionObject","lib":"LIBCMTD:frame.obj","tier":"exact"}
 {"off":"0x84821ba0","name":"__CxxCallUnwindDtor","lib":"LIBCMTD:frame.obj","tier":"exact"}
-{"off":"0x84821d68","name":"__CxxCallUnwindVecDtor","lib":"LIBCMTD:frame.obj","tier":"exact"}
+{"off":"0x84821d68","name":"__CxxCallUnwindVecDtor","lib":"LIBCMT:frame.obj","tier":"exact"}
 {"off":"0x84821e10","name":"__mtold12","lib":"LIBCMTD:mantold.obj","tier":"exact"}
 {"off":"0x84821f98","name":"__add_12","lib":"i LIBCMTD:mantold.obj","tier":"exact"}
 {"off":"0x84822080","name":"_mbsnbcat_s","lib":"LIBCMTD:mbsnbcat_s.obj","tier":"exact"}
@@ -48174,7 +48174,7 @@
 {"off":"0x84b33308","name":"?isFaceChunkAdjacentToGoalChunk@hkaiHierarchicalNavMeshHeuristic@@IBA?AVhkBool@@HAAHAAM@Z","lib":"hkaiPathfinding:hkaiHierarchicalNavMeshHeuristic.obj","tier":"exact"}
 {"off":"0x84b33540","name":"?getClusterForFace@hkaiHierarchicalNavMeshHeuristic@@QBAIABUFace@hkaiNavMesh@@H@Z","lib":"i hkaiPathfinding:hkaiHierarchicalNavMeshHeuristic.obj","tier":"exact"}
 {"off":"0x84b33598","name":"?setGeneralAccessor@hkaiDirectedGraphVisitor@@QAAXH@Z","lib":"i hkaiPathfinding:hkaiHierarchicalNavMeshHeuristic.obj","tier":"exact"}
-{"off":"0x84b33740","name":"?getCost@hkaiDirectedGraphSearch@@QAAMH@Z","lib":"blamlibxbox 360cache_test:tag_resource_cache_external_access.obj","tier":"exact"}
+{"off":"0x84b33740","name":"?WriteMatchmakingStatusScreen@c_life_cycle_state_handler_matchmaking_assemble_match@@UBAXPAV?$c_static_stack@Uc_status_line@@$0BE@@@@Z","lib":"blamlibxbox 360cache_test:tag_resource_cache_external_access.obj","tier":"exact"}
 {"off":"0x84b33788","name":"?getMinDistanceToGoals@hkaiHierarchicalNavMeshHeuristic@@IBAMABVhkVector4@@@Z","lib":"i hkaiPathfinding:hkaiHierarchicalNavMeshHeuristic.obj","tier":"exact"}
 {"off":"0x84b33860","name":"?getCachedOutgoingEdge@hkaiNavMeshSectionGraph@@AAAABUEdge@hkaiNavMesh@@I@Z","lib":"i hkaiPathfinding:hkaiHierarchicalNavMeshHeuristic.obj","tier":"exact"}
 {"off":"0x84b338f0","name":"?getPositionForHeuristic@hkaiNavMeshSectionGraph@@QBAXIAAVhkVector4@@@Z","lib":"i hkaiPathfinding:hkaiHierarchicalNavMeshHeuristic.obj","tier":"exact"}
@@ -51833,7 +51833,7 @@
 {"off":"0x84cd42c0","name":"?_setSize@?$hkArrayBase@V?$hkArray@USingleEdge@hkgpMesh@@UhkContainerHeapAllocator@@@@@@QAAXAAVhkMemoryAllocator@@H@Z","lib":"i hkInternal:hkgpMesh.obj","tier":"exact"}
 {"off":"0x84cd4440","name":"?clear@?$hkArrayBase@USingleEdge@hkgpMesh@@@@QAAXXZ","lib":"i hkInternal:hkgpMesh.obj","tier":"exact"}
 {"off":"0x84cd4498","name":"?indexOf@?$hkArrayBase@USingleEdge@hkgpMesh@@@@QBAHABUSingleEdge@hkgpMesh@@HH@Z","lib":"i hkinternal:hkgpMesh.obj","tier":"exact"}
-{"off":"0x84cd4540","name":"??8SingleEdge@hkgpMesh@@QBA_NABU01@@Z","lib":"i hkinternal:hkgpMesh.obj","tier":"exact"}
+{"off":"0x84cd4540","name":"??8SingleEdge@hkgpMesh@@QBA_NABU01@@Z","lib":"i hkgeometryutil2:hkGeometryChecker.obj","tier":"exact"}
 {"off":"0x84cd45c8","name":"?_expandOne@?$hkArrayBase@USingleEdge@hkgpMesh@@@@QAAAAUSingleEdge@hkgpMesh@@AAVhkMemoryAllocator@@@Z","lib":"i hkInternal:hkgpMesh.obj","tier":"exact"}
 {"off":"0x84cd4740","name":"?clear@?$hkArrayBase@V?$hkArray@UVertexPointer@hkgpMeshInternals@@UhkContainerHeapAllocator@@@@@@QAAXXZ","lib":"i hkInternal:hkgpMesh.obj","tier":"exact"}
 {"off":"0x84cd4798","name":"?_clearAndDeallocate@?$hkArrayBase@V?$hkArray@UVertexPointer@hkgpMeshInternals@@UhkContainerHeapAllocator@@@@@@QAAXAAVhkMemoryAllocator@@@Z","lib":"i hkInternal:hkgpMesh.obj","tier":"exact"}
@@ -56417,7 +56417,7 @@
 {"off":"0x84eed1c8","name":"?Read@CMemToSeqStream@@UAAJPAXKPAK@Z","lib":"xavd:memorytosequentialstream.obj","tier":"exact"}
 {"off":"0x84eed278","name":"?Write@CMemToSeqStream@@UAAJPBXKPAK@Z","lib":"xavd:memorytosequentialstream.obj","tier":"exact"}
 {"off":"0x84eed330","name":"?SetBuffer@CMemToSeqStream@@QAAJPAXK@Z","lib":"xavd:memorytosequentialstream.obj","tier":"exact"}
-{"off":"0x84eed3a8","name":"?Release@CMemToSeqStream@@UAAKXZ","lib":"xavd:memorytosequentialstream.obj","tier":"exact"}
+{"off":"0x84eed3a8","name":"?Release@CMemToSeqStream@@UAAKXZ","lib":"xav:memorytosequentialstream.obj","tier":"exact"}
 {"off":"0x84eed450","name":"?CreateMemToSeqStream@@YAJABU_GUID@@PAPAXPAXK@Z","lib":"xavd:memorytosequentialstream.obj","tier":"exact"}
 {"off":"0x84eed610","name":"?Release@CMediaAttributeCollection@@UAAKXZ","lib":"xavd:sourceapi.obj","tier":"exact"}
 {"off":"0x84eed740","name":"??1CMediaAttributeCollection@@QAA@XZ","lib":"xavd:sourceapi.obj","tier":"exact"}
@@ -56489,7 +56489,7 @@
 {"off":"0x84ef3d28","name":"?Activate@CXMFDRMDecryptorQueue@@AAAXPAVCXMFDRMDecryptorTemplate@@0@Z","lib":"xavd:xmfdrmdecrypterqueue.obj","tier":"exact"}
 {"off":"0x84ef3e38","name":"??0CXMFDRMDecryptorTemplate@@QAA@ABU_GUID@@PAUIPegasusDecryptor@nmPegasusDRM@@@Z","lib":"i xav:xmfdrmdecrypterqueue.obj","tier":"exact"}
 {"off":"0x84ef3eb8","name":"??1CXMFDRMDecryptorTemplate@@QAA@XZ","lib":"i xav:xmfdrmdecrypterqueue.obj","tier":"exact"}
-{"off":"0x84ef3f20","name":"?SetOplData@CXMFDRMDecryptorTemplate@@QAAJPAEK@Z","lib":"i xavd:xmfdrmdecrypterqueue.obj","tier":"exact"}
+{"off":"0x84ef3f20","name":"?SetOplData@CXMFDRMDecryptorTemplate@@QAAJPAEK@Z","lib":"i xav:xmfdrmdecrypterqueue.obj","tier":"exact"}
 {"off":"0x84ef3fc8","name":"??_GCXMFDRMDecryptorTemplate@@QAAPAXI@Z","lib":"i xavd:xmfdrmdecrypterqueue.obj","tier":"exact"}
 {"off":"0x84ef4020","name":"?Select@CXMFDRMDecryptorQueue@@QAAPAUIPegasusDecryptor@nmPegasusDRM@@ABU_GUID@@PAPBEPAK@Z","lib":"xavd:xmfdrmdecrypterqueue.obj","tier":"exact"}
 {"off":"0x84ef4168","name":"?Remove@CXMFDRMDecryptorQueue@@QAAXABU_GUID@@@Z","lib":"xavd:xmfdrmdecrypterqueue.obj","tier":"exact"}
@@ -56498,7 +56498,7 @@
 {"off":"0x84ef43d8","name":"?AddDecryptor@CXMFDRMDecryptorQueue@@QAAJABU_GUID@@PAUIPegasusDecryptor@nmPegasusDRM@@PAEK@Z","lib":"xavd:xmfdrmdecrypterqueue.obj","tier":"exact"}
 {"off":"0x84ef4558","name":"?Stop@COutputProtectionManager@@QAAXXZ","lib":"xavd:outputprotectionmanager.obj","tier":"exact"}
 {"off":"0x84ef45c0","name":"?RegisterXMFDRMHandler@COutputProtectionManager@@QAAJPAUIXMFDRMHandler@@@Z","lib":"xav:outputprotectionmanager.obj","tier":"exact"}
-{"off":"0x84ef4650","name":"??_ECOutputProtectionManager@@UAAPAXI@Z","lib":"i xavd:outputprotectionmanager.obj","tier":"exact"}
+{"off":"0x84ef4650","name":"??_ECOutputProtectionManager@@UAAPAXI@Z","lib":"i xav:outputprotectionmanager.obj","tier":"exact"}
 {"off":"0x84ef46c0","name":"?Start@COutputProtectionManager@@QAAJPAU_XMFTRUST_PLAY_OPL@@@Z","lib":"xavd:outputprotectionmanager.obj","tier":"exact"}
 {"off":"0x84ef4b28","name":"?OutputProtectionCallback@COutputProtectionManager@@SAJPBUMSAL_CARDEA_MINIMUM_OUTPUT_PROTECTION_LEVELS@@PBUMSAL_CARDEA_VIDEO_OUTPUT_PROTECTION_IDS@@PAU_XMFTRUST_CARDEA_LICENSE_INFO@@@Z","lib":"xavd:outputprotectionmanager.obj","tier":"exact"}
 {"off":"0x84ef4d10","name":"??0CAsyncResult@MF@@QAA@PAUIUnknown@@PAUIMFAsyncCallback@@0@Z","lib":"xavd:asyncresult.obj","tier":"exact"}
@@ -57232,7 +57232,7 @@
 {"off":"0x84f3aa58","name":"?GetAttributes@CMP4P2DecMediaObject@MP4P2_MFTD@@UAAJPAPAUIMFAttributes@@@Z","lib":"xav:mp4p2decoder.obj","tier":"exact"}
 {"off":"0x84f3aba8","name":"?GetInputStreamInfo@CMP4P2DecMediaObject@MP4P2_MFTD@@UAAJKPAU_MFT_INPUT_STREAM_INFO@@@Z","lib":"xavd:mp4p2decoder.obj","tier":"exact"}
 {"off":"0x84f3ac38","name":"?GetOutputStreamInfo@CMP4P2DecMediaObject@MP4P2_MFTD@@UAAJKPAU_MFT_OUTPUT_STREAM_INFO@@@Z","lib":"xavd:mp4p2decoder.obj","tier":"exact"}
-{"off":"0x84f3ad80","name":"?MakeRatio@MP4P2_MFTD@@YA?AU_MFRatio@@KK@Z","lib":"i d3d9d:rtpm4instrumentation.obj","tier":"exact"}
+{"off":"0x84f3ad80","name":"?MakeChunk@D3D@@YA?AURTPM4Chunk@1@PBKK@Z","lib":"i d3d9d:rtpm4instrumentation.obj","tier":"exact"}
 {"off":"0x84f3ae18","name":"?GetOutputAvailableType@CMP4P2DecMediaObject@MP4P2_MFTD@@UAAJKKPAPAUIMFMediaType@@@Z","lib":"xavd:mp4p2decoder.obj","tier":"exact"}
 {"off":"0x84f3afa0","name":"?SetOutputType@CMP4P2DecMediaObject@MP4P2_MFTD@@UAAJKPAUIMFMediaType@@K@Z","lib":"xavd:mp4p2decoder.obj","tier":"exact"}
 {"off":"0x84f3b310","name":"?GetOutputStatus@CMP4P2DecMediaObject@MP4P2_MFTD@@UAAJPAK@Z","lib":"xavd:mp4p2decoder.obj","tier":"exact"}
@@ -57277,7 +57277,7 @@
 {"off":"0x84f3df70","name":"??1CMFTSimpleBase@MF@@UAA@XZ","lib":"i xavd:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f3e028","name":"?ProcessMessage@CMFTSimpleBase@MF@@UAAJW4_MFT_MESSAGE_TYPE@@K@Z","lib":"i xav:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f3e1b0","name":"??1CComBase@@UAA@XZ","lib":"i xavd:vc1decodertransform.obj","tier":"exact"}
-{"off":"0x84f3e250","name":"??_ECComBase@@UAAPAXI@Z","lib":"i xavd:vc1decodertransform.obj","tier":"exact"}
+{"off":"0x84f3e250","name":"??_GCComBase@MF_COMBASE@@UAAPAXI@Z","lib":"i xav:decoder.obj","tier":"exact"}
 {"off":"0x84f3e2d8","name":"?QueueSize@CMFVC1SampleList@@QAAKXZ","lib":"i xavd:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f3e328","name":"?GetSampleNumInQueue@CVC1DecoderBase@@QAAKXZ","lib":"i xavd:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f3e5f8","name":"?NDQueryInterface@CMFTVC1DecoderTransform@@UAAJABU_GUID@@PAPAX@Z","lib":"xavd:vc1decodertransform.obj","tier":"exact"}
@@ -57285,7 +57285,7 @@
 {"off":"0x84f3ea78","name":"?ProcessEvent@CMFTVC1DecoderTransform@@UAAJKPAUIMFMediaEvent@@@Z","lib":"xav:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f3ebf0","name":"?InternalProcessInput@CMFTVC1DecoderTransform@@UAAJPAUIMFSample@@K@Z","lib":"xav:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f3eca0","name":"?OnDrain@CMFTVC1DecoderTransform@@UAAJXZ","lib":"xav:vc1decodertransform.obj","tier":"exact"}
-{"off":"0x84f3ed10","name":"?InitializeVC1Decoder@CMFTVC1DecoderTransform@@AAAJH@Z","lib":"xavd:vc1decodertransform.obj","tier":"exact"}
+{"off":"0x84f3ed10","name":"?InitializeVC1Decoder@CMFTVC1DecoderTransform@@AAAJH@Z","lib":"xav:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f3ee68","name":"?ProcessMessage@CMFTVC1DecoderTransform@@UAAJW4_MFT_MESSAGE_TYPE@@K@Z","lib":"xav:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f3ef60","name":"?GetAttributes@CMFTVC1DecoderTransform@@UAAJPAPAUIMFAttributes@@@Z","lib":"xavd:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f3efe0","name":"?GetInputStreamAttributes@CMFTVC1DecoderTransform@@UAAJKPAPAUIMFAttributes@@@Z","lib":"xavd:vc1decodertransform.obj","tier":"exact"}
@@ -57321,7 +57321,7 @@
 {"off":"0x84f41e58","name":"?Release@CMFTVC1DecoderTransform@@UAAKXZ","lib":"i xavd:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f41fd0","name":"?FinalRelease@CMFTVC1DecoderTransform@@QAAXXZ","lib":"xavd:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f42058","name":"?OnEndStreaming@CMFTVC1DecoderTransform@@UAAJXZ","lib":"xav:vc1decodertransform.obj","tier":"exact"}
-{"off":"0x84f420e8","name":"CreateWVC1MFT","lib":"xavd:vc1decodertransform.obj","tier":"exact"}
+{"off":"0x84f420e8","name":"CreateWVC1MFT","lib":"xav:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f421f8","name":"CreatePreWMV9MFT","lib":"xavd:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f42258","name":"??1CMFTVC1DecoderTransform@@UAA@XZ","lib":"xavd:vc1decodertransform.obj","tier":"exact"}
 {"off":"0x84f42340","name":"??_GCMFTVC1DecoderTransform@@UAAPAXI@Z","lib":"i xavd:vc1decodertransform.obj","tier":"exact"}
@@ -58960,7 +58960,7 @@
 {"off":"0x84fe8d70","name":"?DestroyInstance@CWorkQueue@MF@@KAJPAV12@@Z","lib":"xavd:workqueue.obj","tier":"exact"}
 {"off":"0x84fe8dc0","name":"??_GCWorkQueue@MF@@IAAPAXI@Z","lib":"i xavd:workqueue.obj","tier":"exact"}
 {"off":"0x84fe8e10","name":"?AddRef@CWorkQueue@MF@@UAAKXZ","lib":"xavd:workqueue.obj","tier":"exact"}
-{"off":"0x84fe8e70","name":"?Release@CWorkQueue@MF@@UAAKXZ","lib":"xhv:engine.obj","tier":"exact"}
+{"off":"0x84fe8e70","name":"XHVEngineRelease","lib":"xhv:engine.obj","tier":"exact"}
 {"off":"0x84fe8f80","name":"?Lock@CWorkQueue@MF@@QAAKXZ","lib":"xav:workqueue.obj","tier":"exact"}
 {"off":"0x84fe8ff8","name":"?Unlock@CWorkQueue@MF@@QAAKXZ","lib":"xav:workqueue.obj","tier":"exact"}
 {"off":"0x84fe9070","name":"?Initialize@CWorkQueue@MF@@IAAJHP6AJPAVCWorkQueueClock@2@PAPAVCCompletionPort@2@@Z@Z","lib":"xavd:workqueue.obj","tier":"exact"}
@@ -59884,10 +59884,10 @@
 {"off":"0x85042de8","name":"?ReInitializeStrings@NamespaceManager@@QAAJXZ","lib":"xav:namespacemanager.obj","tier":"exact"}
 {"off":"0x85043190","name":"?Clear@?$Dictionary@PBUString@@PAUSNamespaceDeclaration@NamespaceManager@@$1?Equals@1@SA_NPBU1@0@Z$1?ComputeHash@1@SAK0K@Z@@QAAXXZ","lib":"i xav:namespacemanager.obj","tier":"exact"}
 {"off":"0x85043358","name":"?Equals@String@@SA_NPBU1@0@Z","lib":"i xav:namespacemanager.obj","tier":"exact"}
-{"off":"0x850433e8","name":"??1NamespaceManager@@UAA@XZ","lib":"xavd:namespacemanager.obj","tier":"exact"}
+{"off":"0x850433e8","name":"??1NamespaceManager@@UAA@XZ","lib":"xav:namespacemanager.obj","tier":"exact"}
 {"off":"0x85043458","name":"?Initialize@NamespaceManager@@QAAJXZ","lib":"xav:namespacemanager.obj","tier":"exact"}
 {"off":"0x850434c8","name":"?Reset@NamespaceManager@@QAAXXZ","lib":"xav:namespacemanager.obj","tier":"exact"}
-{"off":"0x850437f8","name":"??0NamespaceManager@@QAA@PAUIMalloc@@PAVStringManager@@@Z","lib":"xavd:namespacemanager.obj","tier":"exact"}
+{"off":"0x850437f8","name":"??0NamespaceManager@@QAA@PAUIMalloc@@PAVStringManager@@@Z","lib":"xav:namespacemanager.obj","tier":"exact"}
 {"off":"0x850438e8","name":"??_ENamespaceManager@@UAAPAXI@Z","lib":"i xavd:namespacemanager.obj","tier":"exact"}
 {"off":"0x85043ce0","name":"?Remove@?$Dictionary@PBUString@@PAUSNamespaceDeclaration@NamespaceManager@@$1?Equals@1@SA_NPBU1@0@Z$1?ComputeHash@1@SAK0K@Z@@QAAJPBUString@@@Z","lib":"i xavd:namespacemanager.obj","tier":"exact"}
 {"off":"0x85043d88","name":"?LookupNamespaceDeclaration@NamespaceManager@@AAAPAUSNamespaceDeclaration@1@PBUString@@@Z","lib":"xav:namespacemanager.obj","tier":"exact"}
@@ -59945,7 +59945,7 @@
 {"off":"0x85048490","name":"?FindIndex@?$CTEntryList@UPROP_ENTRY@CPropList@MF@@$0A@@MF@@QAAPAU_LIST_ENTRY@@K@Z","lib":"i xavd:tpropstore.obj","tier":"exact"}
 {"off":"0x85048598","name":"??2@YAPAXI@Z","lib":"xavd:tpropstore.obj","tier":"exact"}
 {"off":"0x85048628","name":"??D?$ComSmartPtr@UIPegasusDecryptor@nmPegasusDRM@@@MF@@QBAAAUIPegasusDecryptor@nmPegasusDRM@@XZ","lib":"i xavd:xmfdrmdecrypter.obj","tier":"exact"}
-{"off":"0x85048738","name":"?Attach@?$ComSmartPtr@UIPegasusDecryptor@nmPegasusDRM@@@MF@@QAAXPAUIPegasusDecryptor@nmPegasusDRM@@@Z","lib":"i xav:bytecachefileimpl.obj","tier":"exact"}
+{"off":"0x85048738","name":"?Attach@?$ComSmartPtr@VCMFSampleGrabberStreamSink@MF@@@MF@@QAAXPAVCMFSampleGrabberStreamSink@2@@Z","lib":"i xav:bytecachefileimpl.obj","tier":"exact"}
 {"off":"0x850487e0","name":"??0CXMFDRMDecryptor@@IAA@XZ","lib":"xav:xmfdrmdecrypter.obj","tier":"exact"}
 {"off":"0x85048898","name":"?Initialize@CXMFDRMDecryptor@@AAAJPAVCXMFDRMManager@@K@Z","lib":"xavd:xmfdrmdecrypter.obj","tier":"exact"}
 {"off":"0x85048928","name":"?SetDecrypt@CXMFDRMDecryptor@@QAAJPAUIPegasusDecryptor@nmPegasusDRM@@@Z","lib":"xavd:xmfdrmdecrypter.obj","tier":"exact"}
@@ -60584,7 +60584,7 @@
 {"off":"0x850810a0","name":"?audecCheckOutputSampleFormat@xWMA@@YAHPAU_PCMFormat@1@@Z","lib":"xav:msaudiodec.obj","tier":"exact"}
 {"off":"0x85081138","name":"audecCheckInitParams","lib":"xavd:msaudiodec.obj","tier":"exact"}
 {"off":"0x850813b0","name":"prvInitDecoderSetFunctionPtrs","lib":"xavd:msaudiodec.obj","tier":"exact"}
-{"off":"0x85081420","name":"audecInitRequantizeTo16Bits","lib":"xavd:msaudiodec.obj","tier":"exact"}
+{"off":"0x85081420","name":"?audecInitRequantizeTo16Bits@xWMA@@YAXPAUCAudioObjectDecoder@1@PAU_PCMFormat@1@@Z","lib":"xaudiod2:msaudiodec.obj","tier":"exact"}
 {"off":"0x850814a8","name":"audecChangeOutputFormat","lib":"xavd:msaudiodec.obj","tier":"exact"}
 {"off":"0x85081950","name":"audecInput","lib":"xavd:msaudiodec.obj","tier":"exact"}
 {"off":"0x85081ce0","name":"prvDecodeInfo","lib":"xavd:msaudiodec.obj","tier":"exact"}
@@ -60594,7 +60594,7 @@
 {"off":"0x85082bf8","name":"prvInterpolate2X","lib":"xavd:msaudiodec.obj","tier":"exact"}
 {"off":"0x85082ef8","name":"prvInterpolateResample","lib":"xavd:msaudiodec.obj","tier":"exact"}
 {"off":"0x85084558","name":"prvDecodeSubFrame","lib":"xavd:msaudiodec.obj","tier":"exact"}
-{"off":"0x85084d70","name":"prvUpdateSubFrameConfig","lib":"xavd:msaudiodec.obj","tier":"exact"}
+{"off":"0x85084d70","name":"?prvUpdateSubFrameConfig@xWMA@@YAHPAUCAudioObjectDecoder@1@J@Z","lib":"xaudiod2:msaudiodec.obj","tier":"exact"}
 {"off":"0x85084f10","name":"auReconCoefficentsHighRate_Dec","lib":"xavd:msaudiodec.obj","tier":"exact"}
 {"off":"0x850859e8","name":"prvDecodeSubFrameHighRate","lib":"xavd:msaudiodec.obj","tier":"exact"}
 {"off":"0x85086458","name":"?auAdaptToSubFrameConfigDEC@xWMA@@YAHPAUCAudioObject@1@@Z","lib":"xav:msaudiodec.obj","tier":"exact"}
@@ -60683,7 +60683,7 @@
 {"off":"0x8508ffb0","name":"?IsTimeSeekSupported@XmfHttpByteStream@XMF@@UAAJPAH@Z","lib":"xavd:xmfhttpbytestream.obj","tier":"exact"}
 {"off":"0x85090000","name":"?TimeSeek@XmfHttpByteStream@XMF@@UAAJ_K@Z","lib":"xavd:xmfhttpbytestream.obj","tier":"exact"}
 {"off":"0x850900e8","name":"?GetTimeSeekResult@XmfHttpByteStream@XMF@@UAAJPA_K00@Z","lib":"xavd:xmfhttpbytestream.obj","tier":"exact"}
-{"off":"0x85090238","name":"?HttpCheckCancel@XmfHttpByteStream@XMF@@IAAJXZ","lib":"i xavd:xmfhttpbytestream.obj","tier":"exact"}
+{"off":"0x85090238","name":"?HttpCheckCancel@XmfHttpByteStream@XMF@@IAAJXZ","lib":"blamlibXboxTag_Debug:unit_action_system.obj","tier":"exact"}
 {"off":"0x85090290","name":"?GetAverageBitrate@XmfHttpByteStream@XMF@@UAAKXZ","lib":"xavd:xmfhttpbytestream.obj","tier":"exact"}
 {"off":"0x850902d8","name":"?GetLastBitrateSample@XmfHttpByteStream@XMF@@UAAJPAUXmfByteStreamBitrateSample@@@Z","lib":"xavd:xmfhttpbytestream.obj","tier":"exact"}
 {"off":"0x85090328","name":"?GetLastSampleBitrate@XmfHttpByteStream@XMF@@UAAKXZ","lib":"xavd:xmfhttpbytestream.obj","tier":"exact"}
@@ -64921,7 +64921,7 @@
 {"off":"0x852493f0","name":"MaxSamplesPerPacket","lib":"xavd:configcommon.obj","tier":"exact"}
 {"off":"0x85249770","name":"auDelete","lib":"xav:msaudio.obj","tier":"exact"}
 {"off":"0x852499a0","name":"auDeletePcInfoCommon","lib":"xav:msaudio.obj","tier":"exact"}
-{"off":"0x85249d90","name":"prvInitOutputSampleFormatSecondaryFixed","lib":"xavd:msaudio.obj","tier":"exact"}
+{"off":"0x85249d90","name":"?prvInitOutputSampleFormatSecondaryFixed@xWMA@@YAHPAUCAudioObject@1@@Z","lib":"xaudiod2:msaudio.obj","tier":"exact"}
 {"off":"0x85249e10","name":"prvAllocatePcInfoCommon","lib":"xav:msaudio.obj","tier":"exact"}
 {"off":"0x85249ec8","name":"prvInitCommonAllocate","lib":"xavd:msaudio.obj","tier":"exact"}
 {"off":"0x8524a4d8","name":"prvInitCommonSecondaryAllocated","lib":"xavd:msaudio.obj","tier":"exact"}
@@ -64931,7 +64931,7 @@
 {"off":"0x8524b610","name":"auAdaptToSubFrameConfig","lib":"xavd:msaudio.obj","tier":"exact"}
 {"off":"0x8524b9d8","name":"?SetActualPower@xWMA@@YAXPBJJPAUPerChannelInfo@1@W4Status@1@@Z","lib":"xav:msaudio.obj","tier":"exact"}
 {"off":"0x8524bc40","name":"?auReconSampleFloat@xWMA@@YAHPAUCAudioObject@1@PAJG@Z","lib":"xav:msaudio.obj","tier":"exact"}
-{"off":"0x8524bea8","name":"prvSetPCMSampleFloatBuf","lib":"xav:msaudio.obj","tier":"exact"}
+{"off":"0x8524bea8","name":"?prvSetPCMSampleFloatBuf@xWMA@@YAXJPAJPBUCAudioObject@1@J@Z","lib":"xav:msaudio.obj","tier":"exact"}
 {"off":"0x8524bef0","name":"?prvGetPCMSampleFloatBuf@xWMA@@YAJPBJJJJ@Z","lib":"xav:msaudio.obj","tier":"exact"}
 {"off":"0x8524bf88","name":"auNew","lib":"xav:msaudio.obj","tier":"exact"}
 {"off":"0x8524c270","name":"prvInitCommonSecondaryFixed","lib":"xavd:msaudio.obj","tier":"exact"}
@@ -64948,20 +64948,20 @@
 {"off":"0x8524fa50","name":"prvSubFrameDeQuantize","lib":"xav:losslessdecprolsl.obj","tier":"exact"}
 {"off":"0x852500b0","name":"prvDecLMSPredictor_I16_C","lib":"xavd:losslessdecprolsl.obj","tier":"exact"}
 {"off":"0x852505d8","name":"prvDecLMSPredictor_I32_C","lib":"xavd:losslessdecprolsl.obj","tier":"exact"}
-{"off":"0x85250b38","name":"ibstrmLoadBits","lib":"xavd:strmdec_wma.obj","tier":"exact"}
-{"off":"0x85250c98","name":"ibstrmProcessGap","lib":"xavd:strmdec_wma.obj","tier":"exact"}
-{"off":"0x85250dd8","name":"ibstrmResetPacket","lib":"xavd:strmdec_wma.obj","tier":"exact"}
+{"off":"0x85250b38","name":"?ibstrmLoadBits@xWMA@@YAXPAUCWMAInputBitStream@1@J@Z","lib":"xaudiod2:strmdec_wma.obj","tier":"exact"}
+{"off":"0x85250c98","name":"?ibstrmProcessGap@xWMA@@YAXPAUCWMAInputBitStream@1@@Z","lib":"xaudiod2:strmdec_wma.obj","tier":"exact"}
+{"off":"0x85250dd8","name":"?ibstrmResetPacket@xWMA@@YAXPAUCWMAInputBitStream@1@@Z","lib":"xaudiod2:strmdec_wma.obj","tier":"exact"}
 {"off":"0x85250f30","name":"?ibstrmNoMoreInput@xWMA@@YAJPBUCWMAInputBitStream@1@@Z","lib":"xaudio2:strmdec_wma.obj","tier":"exact"}
-{"off":"0x85250f80","name":"ibstrmBitsInDots","lib":"xavd:strmdec_wma.obj","tier":"exact"}
-{"off":"0x85251050","name":"ibstrmSetGap","lib":"xavd:strmdec_wma.obj","tier":"exact"}
+{"off":"0x85250f80","name":"?ibstrmBitsInDots@xWMA@@YAJPBUCWMAInputBitStream@1@@Z","lib":"xaudiod2:strmdec_wma.obj","tier":"exact"}
+{"off":"0x85251050","name":"?ibstrmSetGap@xWMA@@YAXPAUCWMAInputBitStream@1@K@Z","lib":"xaudiod2:strmdec_wma.obj","tier":"exact"}
 {"off":"0x85251568","name":"ibstrmGetMoreData","lib":"xavd:strmdec_wma.obj","tier":"exact"}
-{"off":"0x85251a30","name":"ibstrmCountSerial1Bits","lib":"xavd:strmdec_wma.obj","tier":"exact"}
+{"off":"0x85251a30","name":"ibstrmCountSerial1Bits","lib":"xav:strmdec_wma.obj","tier":"exact"}
 {"off":"0x85251d18","name":"prvDecodeTrailerBit","lib":"xavd:entropydecprolsl.obj","tier":"exact"}
 {"off":"0x85251d60","name":"?prvInitDecodeTileHdr@xWMA@@YAXPAUCAudioObjectDecoder@1@W4ConfigFrame@1@@Z","lib":"xaudio2:entropydecprolsl.obj","tier":"exact"}
 {"off":"0x85251db8","name":"prvDecodeTileHdr","lib":"xavd:entropydecprolsl.obj","tier":"exact"}
 {"off":"0x85252448","name":"prvSetBarkIndex","lib":"xavd:msaudiostdpro.obj","tier":"exact"}
-{"off":"0x85252c90","name":"prvCalcQ1Q2","lib":"xavd:msaudiostdpro.obj","tier":"exact"}
-{"off":"0x85252d68","name":"prvCalcQ3Q4","lib":"xav:msaudiostdpro.obj","tier":"exact"}
+{"off":"0x85252c90","name":"?prvCalcQ1Q2@xWMA@@YAXPAUCAudioObject@1@JFFPAF1@Z","lib":"xaudiod2:msaudiostdpro.obj","tier":"exact"}
+{"off":"0x85252d68","name":"?prvCalcQ3Q4@xWMA@@YAXPAUCAudioObject@1@JFFJPAF1@Z","lib":"xav:msaudiostdpro.obj","tier":"exact"}
 {"off":"0x85252fd0","name":"?auUpdateMaxEsc@xWMA@@YAXPAUCAudioObject@1@J@Z","lib":"xav:msaudiostdpro.obj","tier":"exact"}
 {"off":"0x852530a8","name":"InitQstQuantStepLUT","lib":"xavd:msaudiostdpro.obj","tier":"exact"}
 {"off":"0x85253170","name":"qstCalcQuantStep","lib":"xavd:msaudiostdpro.obj","tier":"exact"}
@@ -64979,7 +64979,7 @@
 {"off":"0x85259d80","name":"quantScaleFactor","lib":"i xavd:drccommonpro.obj","tier":"exact"}
 {"off":"0x85259e38","name":"getMaxAbsSample","lib":"i xavd:drccommonpro.obj","tier":"exact"}
 {"off":"0x8525a588","name":"?drcDataZero@xWMA@@YAXPAU_DRCData@1@@Z","lib":"xaudio2:drccommonpro.obj","tier":"exact"}
-{"off":"0x8525a818","name":"drcApplyDrcCurve","lib":"xavd:drccommonpro.obj","tier":"exact"}
+{"off":"0x8525a818","name":"?drcApplyDrcCurve@xWMA@@YAJPAU_DRC@1@J@Z","lib":"xaudiod2:drccommonpro.obj","tier":"exact"}
 {"off":"0x8525ab28","name":"drcCreateScaleTables","lib":"xav:drccommonpro.obj","tier":"exact"}
 {"off":"0x8525ad78","name":"drcCreateUnquantTables","lib":"xav:drccommonpro.obj","tier":"exact"}
 {"off":"0x8525add8","name":"drcInit","lib":"xavd:drccommonpro.obj","tier":"exact"}
@@ -65076,7 +65076,7 @@
 {"off":"0x85266b60","name":"?InitializeFromAtom@CMSMetadataCollection@@UAAJPAVCQTDataBuffer@@KK@Z","lib":"xavd:msmetadata.obj","tier":"exact"}
 {"off":"0x85266c98","name":"??0CMSMetadataAtom@@AAA@XZ","lib":"xav:msmetadata.obj","tier":"exact"}
 {"off":"0x85266d60","name":"?ParseAtom@CMSMetadataAtom@@MAAJXZ","lib":"xav:msmetadata.obj","tier":"exact"}
-{"off":"0x85266ec0","name":"??1Node@?$CMetadataList@VCMSMetadataRecord@@@@QAA@XZ","lib":"i xav:applemetadata.obj","tier":"exact"}
+{"off":"0x85266ec0","name":"??1Node@?$CMetadataList@VCAppleMetadataRecord@@@@QAA@XZ","lib":"i xav:applemetadata.obj","tier":"exact"}
 {"off":"0x85266f58","name":"??1CMSMetadataRecord@@UAA@XZ","lib":"xavd:msmetadata.obj","tier":"exact"}
 {"off":"0x85267020","name":"?GetProperty@CMSMetadataCollection@@UAAJPB_WKPAUtagPROPVARIANT@@@Z","lib":"xavd:msmetadata.obj","tier":"exact"}
 {"off":"0x85267148","name":"?GetPropertyNameByIndex@CMSMetadataCollection@@UAAJJPAPA_W@Z","lib":"xavd:msmetadata.obj","tier":"exact"}
@@ -65961,7 +65961,7 @@
 {"off":"0x852c10c8","name":"?GetCacheEntryGuid@CPlaylistManager@@UAAJKPAPB_W@Z","lib":"xavd:playlistmanager.obj","tier":"exact"}
 {"off":"0x852c1190","name":"?Debug_DeleteCacheEntryLocation@CPlaylistManager@@UAAJK@Z","lib":"xavd:playlistmanager.obj","tier":"exact"}
 {"off":"0x852c1228","name":"?Debug_DeleteAll@CPlaylistManager@@UAAJXZ","lib":"xavd:playlistmanager.obj","tier":"exact"}
-{"off":"0x852c12d0","name":"?Debug_DeleteCacheLinkLocation@CPlaylistManager@@UAAJXZ","lib":"xavd:playlistmanager.obj","tier":"exact"}
+{"off":"0x852c12d0","name":"?node_matrices_from_orientations_with_gun_hand_swap@c_animation_manager@@QBAXPAUreal_matrix4x3@@PBUreal_orientation@@PBU2@JJ@Z","lib":"blamlibxbox 360cache_profile:animation_manager.obj","tier":"exact"}
 {"off":"0x852c1318","name":"?FindPlaylistEntry@CPlaylistManager@@QAAJPAVCEntryDescriptor@@JPAPAVCPlaylistEntry@@@Z","lib":"xavd:playlistmanager.obj","tier":"exact"}
 {"off":"0x852c13f8","name":"?SetEndOfPresentation@CPlaylistManager@@QAAXPAVCEntryDescriptor@@@Z","lib":"xavd:playlistmanager.obj","tier":"exact"}
 {"off":"0x852c14c0","name":"?GetCacheByDesc@CPlaylistManager@@QAAJPAVCEntryDescriptor@@PAPAVCMediaCache@@@Z","lib":"xavd:playlistmanager.obj","tier":"exact"}
@@ -67647,9 +67647,9 @@
 {"off":"0x85366b78","name":"prvLMSPredictorUpdate_I32_C","lib":"xavd:lpcprolsl.obj","tier":"exact"}
 {"off":"0x85366d88","name":"prvResetLMSPredictor","lib":"xavd:lpcprolsl.obj","tier":"exact"}
 {"off":"0x85366ef0","name":"prvLMSPredictorUpdateSpeedChange","lib":"xav:lpcprolsl.obj","tier":"exact"}
-{"off":"0x853671a8","name":"prvScanForNextBarkIndex","lib":"xavd:lowrate_commonstd.obj","tier":"exact"}
+{"off":"0x853671a8","name":"?prvScanForNextBarkIndex@xWMA@@YAJJPAJHQBJUMaskResampleInfo@1@@Z","lib":"xaudiod2:lowrate_commonstd.obj","tier":"exact"}
 {"off":"0x85367258","name":"prvGetBandWeightMidRate","lib":"xavd:lowrate_commonstd.obj","tier":"exact"}
-{"off":"0x85367670","name":"prvInitNoiseSubSecondaryFixed","lib":"xavd:lowrate_commonstd.obj","tier":"exact"}
+{"off":"0x85367670","name":"?prvInitNoiseSubSecondaryFixed@xWMA@@YAHPAUCAudioObject@1@@Z","lib":"xaudiod2:lowrate_commonstd.obj","tier":"exact"}
 {"off":"0x853679a8","name":"prvInitNoiseSubSecondaryAllocated","lib":"xav:lowrate_commonstd.obj","tier":"exact"}
 {"off":"0x85367bb8","name":"auResampleWeightFactorLPC","lib":"xavd:lowrate_commonstd.obj","tier":"exact"}
 {"off":"0x85368db8","name":"prvReconMonoPureLLM","lib":"xav:msaudiolsl.obj","tier":"exact"}
@@ -68183,7 +68183,7 @@
 {"off":"0x853aa288","name":"?GetSpecifierForStream@CASFIndexObject@MF@@UAAJGW4_ASF_INTERNAL_INDEX_TYPE@@PAG@Z","lib":"xavd:index.obj","tier":"exact"}
 {"off":"0x853aa3d0","name":"?GetIndexBlockCount@CASFIndexObject@MF@@UAAJPAK@Z","lib":"xavd:index.obj","tier":"exact"}
 {"off":"0x853aa450","name":"?GetIndexBlock@CASFIndexObject@MF@@UAAJKPAPAUIASFIndexBlock@@@Z","lib":"xavd:index.obj","tier":"exact"}
-{"off":"0x853aa7c8","name":"??0CASFTimecodeIndexBlock@MF@@QAA@PAUIASFIndexObject@@PAJ@Z","lib":"i xavd:index.obj","tier":"exact"}
+{"off":"0x853aa7c8","name":"??0HavokAIPhysicsListener@@QAA@PAVhkpWorld@@PAVhkaiWorld@@@Z","lib":"i xavd:index.obj","tier":"exact"}
 {"off":"0x853aa8a0","name":"?GetIndexBlockHeaderSize@CASFIndexObject@MF@@UAAJPAK@Z","lib":"xavd:index.obj","tier":"exact"}
 {"off":"0x853aa968","name":"?FindIndexBlockContainingValue@CASFIndexObject@MF@@UAAJ_KPAPAUIASFIndexBlock@@PAK@Z","lib":"xavd:index.obj","tier":"exact"}
 {"off":"0x853aae28","name":"?GetOffsetToStartOfBlock@CASFIndexObject@MF@@UAAJPAUIASFIndexBlock@@PA_K@Z","lib":"xavd:index.obj","tier":"exact"}
@@ -68982,7 +68982,7 @@
 {"off":"0x85404610","name":"?GetDataTypeU@@YA?AW4ME_DATATYPE@@_K@Z","lib":"xavd:commonroutines.obj","tier":"exact"}
 {"off":"0x85404690","name":"?GetDataType@@YA?AW4ME_DATATYPE@@_J@Z","lib":"xavd:commonroutines.obj","tier":"exact"}
 {"off":"0x85404778","name":"?ReorderBytes4@@YAII@Z","lib":"xavd:commonroutines.obj","tier":"exact"}
-{"off":"0x854047d8","name":"?ReorderBytes8@@YA_K_K@Z","lib":"xavd:commonroutines.obj","tier":"exact"}
+{"off":"0x854047d8","name":"?ReorderBytes8@@YA_K_K@Z","lib":"CIL library: CIL module","tier":"exact"}
 {"off":"0x85404838","name":"?GetHist@@YAJIPA_KPAI01@Z","lib":"xavd:commonroutines.obj","tier":"exact"}
 {"off":"0x85404b08","name":"?Decode@BinaryDecoder@@UAAJIPA_KIPAVCBufferBasedStream@@I1@Z","lib":"xavd:binarydecoder.obj","tier":"exact"}
 {"off":"0x85404d58","name":"?Decode@DiffDecoder@@UAAJIPA_KIPAVCBufferBasedStream@@I1@Z","lib":"xavd:diffdecoder.obj","tier":"exact"}
@@ -69555,7 +69555,7 @@
 {"off":"0x85441e38","name":"?ParsePacketHeader@CASFPacketParser@MF@@IAAJPAK@Z","lib":"xavd:packetparser.obj","tier":"exact"}
 {"off":"0x854427a8","name":"?BQPeekWORD@MF@@YAJPAGPAVCLegacyMediaBufferQueue@1@@Z","lib":"i xavd:packetparser.obj","tier":"exact"}
 {"off":"0x85442818","name":"?GetASFVarField@CASFPacketParser@MF@@IAAKEPAEPAK@Z","lib":"i xavd:packetparser.obj","tier":"exact"}
-{"off":"0x85442900","name":"?GetASFVarFieldSize@CASFPacketParser@MF@@IAAEE@Z","lib":"i xavd:packetparser.obj","tier":"exact"}
+{"off":"0x85442900","name":"?GetASFVarFieldSize@CASFPacketParser@MF@@IAAEE@Z","lib":"blamlibXboxTag_Debug:transport.obj","tier":"exact"}
 {"off":"0x85442988","name":"?ParseNextPayload@CASFPacketParser@MF@@IAAJPAK@Z","lib":"xavd:packetparser.obj","tier":"exact"}
 {"off":"0x85443908","name":"?SafeReadBYTES@MF@@YAJPAEAAPAEK0@Z","lib":"i xavd:packetparser.obj","tier":"exact"}
 {"off":"0x85443998","name":"?ParseECData@CASFPacketParser@MF@@IAAJPAK@Z","lib":"xavd:packetparser.obj","tier":"exact"}
@@ -69774,7 +69774,7 @@
 {"off":"0x8545a678","name":"?ReadItem@CUTILrwqueue@@QAAHPAX@Z","lib":"xavd:utillist.obj","tier":"exact"}
 {"off":"0x8545a778","name":"?GetWriteItem@CUTILrwqueue@@QAAPAXXZ","lib":"xavd:utillist.obj","tier":"exact"}
 {"off":"0x8545a830","name":"?CommitWriteItem@CUTILrwqueue@@QAAXXZ","lib":"xavd:utillist.obj","tier":"exact"}
-{"off":"0x8545a8c8","name":"?WriteItem@CUTILrwqueue@@QAAHPAX@Z","lib":"xavd:utillist.obj","tier":"exact"}
+{"off":"0x8545a8c8","name":"?WriteItem@CUTILrwqueue@@QAAHPAX@Z","lib":"xav:utillist.obj","tier":"exact"}
 {"off":"0x8545a998","name":"?EndOfFile@CUTILrwqueue@@QAAHXZ","lib":"xavd:utillist.obj","tier":"exact"}
 {"off":"0x8545aa08","name":"?Flush@CUTILrwqueue@@QAAHP6AXPAX@Z@Z","lib":"xavd:utillist.obj","tier":"exact"}
 {"off":"0x8545abc0","name":"??0CUTILlist@@QAA@XZ","lib":"xavd:utillist.obj","tier":"exact"}
@@ -70248,7 +70248,7 @@
 {"off":"0x8547f0a8","name":"XAuthGetRelyingPartyId","lib":"xauthd:XAuthToken.obj","tier":"exact"}
 {"off":"0x8547f170","name":"XAuthWaitForList","lib":"xauthd:XAuthToken.obj","tier":"exact"}
 {"off":"0x8547f1e0","name":"DmDebugAlloc","lib":"xbdm:debugheap.obj","tier":"exact"}
-{"off":"0x8547f228","name":"DmDebugFree","lib":"xbdm:debugheap.obj","tier":"exact"}
+{"off":"0x8547f228","name":"DmDebugFree","lib":"networkinglibxbox 360cache_profile:online_files.obj","tier":"exact"}
 {"off":"0x8547f278","name":"XGetSystemVersion","lib":"xapilibd:debugver.obj","tier":"exact"}
 {"off":"0x8547f318","name":"XDebugGetSystemVersionA","lib":"xapilibd:debugver.obj","tier":"exact"}
 {"off":"0x8547f3b8","name":"XDebugGetXTLVersionA","lib":"xapilibd:debugver.obj","tier":"exact"}
@@ -72743,7 +72743,7 @@
 {"off":"0x8558d860","name":"?FindFunction@CCompiler@D3DXShader@@IAAPAVCNode@2@PBD@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x8558d9b8","name":"?FindFunction@CCompiler@D3DXShader@@IAAPAVCNode@2@PAV32@PAPBD@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x8558db20","name":"??_GCArgument@D3DXShader@@QAAPAXI@Z","lib":"i d3dx9d:ccompiler.obj","tier":"exact"}
-{"off":"0x8558db78","name":"?PragmaDef@CCompiler@D3DXShader@@IAAJXZ","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
+{"off":"0x8558db78","name":"?PragmaDef@CCompiler@D3DXShader@@IAAJXZ","lib":"d3dx9:ccompiler.obj","tier":"exact"}
 {"off":"0x8558dcb0","name":"?GetToken@CCompiler@D3DXShader@@SAPAUD3DXTOKEN@2@PAVCNode@2@@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x8558ddf0","name":"?CompareSemantic@CCompiler@D3DXShader@@KAHIIPBX@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x8558dff0","name":"UCodeGetPhysicalOffsetAndSizeOfMicrocodePass","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
@@ -72772,8 +72772,8 @@
 {"off":"0x85592530","name":"?EmitPositive@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAI11I@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x85592840","name":"?ApplyType@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAII@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x855928f0","name":"?VectorizeVar@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAIIHH01001@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
-{"off":"0x85592c18","name":"?Vectorize@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAIIHH00@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
-{"off":"0x85592d88","name":"?Unalias@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAII@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
+{"off":"0x85592c18","name":"?Vectorize@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAIIHH00@Z","lib":"d3dx9:ccompiler.obj","tier":"exact"}
+{"off":"0x85592d88","name":"?Unalias@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAII@Z","lib":"d3dx9:ccompiler.obj","tier":"exact"}
 {"off":"0x85592f48","name":"?IsLimited@CCompiler@D3DXShader@@IAAHIIPAI0@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x85593448","name":"?EmitIf@CCompiler@D3DXShader@@IAAJPAVCNode@2@I00PAI@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x855945a0","name":"?EmitForLoop@CCompiler@D3DXShader@@IAAJPAVCNode@2@000PAI@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
@@ -72783,7 +72783,7 @@
 {"off":"0x8559d948","name":"?EmitFor@CCompiler@D3DXShader@@IAAJPAVCNode@2@000@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x8559dae0","name":"?EmitStatement@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAI@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x8559e088","name":"?EmitFunction@CCompiler@D3DXShader@@IAAJPBDPAVCNode@2@1PAIHH@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
-{"off":"0x8559ee08","name":"?EmitProgram@CCompiler@D3DXShader@@IAAJXZ","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
+{"off":"0x8559ee08","name":"?EmitProgram@CCompiler@D3DXShader@@IAAJXZ","lib":"d3dx9:ccompiler.obj","tier":"exact"}
 {"off":"0x8559ef98","name":"?EmitExpression@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAIH@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x855a0a18","name":"?EmitArgs@CCompiler@D3DXShader@@IAAJPAVCNode@2@PAII@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
 {"off":"0x855a0d20","name":"?EmitEval@CCompiler@D3DXShader@@IAAJPAVCNode@2@@Z","lib":"d3dx9d:ccompiler.obj","tier":"exact"}
@@ -72813,7 +72813,7 @@
 {"off":"0x855a3bd0","name":"??1CFragmentInfo@D3DXShader@@QAA@XZ","lib":"d3dx9d:cassembler.obj","tier":"exact"}
 {"off":"0x855a3c28","name":"?GetRegisterInfo@CFragmentInfo@D3DXShader@@QAAJPAVCTErrors@2@PAVCFragmentConstants@2@PAUD3DXTOKEN@2@PBDPAVCNode@2@PAK55@Z","lib":"d3dx9d:cassembler.obj","tier":"exact"}
 {"off":"0x855a42a0","name":"?DecodeRegister@CAssembler@D3DXShader@@IAAPAVCNode@2@PAUD3DXTOKEN@2@PAV32@@Z","lib":"d3dx9d:cassembler.obj","tier":"exact"}
-{"off":"0x855a4ac8","name":"?Assure@CAssembler@D3DXShader@@IAAJI@Z","lib":"d3dx9d:cassembler.obj","tier":"exact"}
+{"off":"0x855a4ac8","name":"?Assure@CAssembler@D3DXShader@@IAAJI@Z","lib":"d3dx9:cassembler.obj","tier":"exact"}
 {"off":"0x855a4be8","name":"?EmitInstruction@CAssembler@D3DXShader@@IAAJPAVCNode@2@@Z","lib":"d3dx9d:cassembler.obj","tier":"exact"}
 {"off":"0x855a55d8","name":"?EmitFragmentInfo@CAssembler@D3DXShader@@IAAJXZ","lib":"d3dx9d:cassembler.obj","tier":"exact"}
 {"off":"0x855a58f0","name":"?EmitDebugInfo@CAssembler@D3DXShader@@IAAJXZ","lib":"d3dx9d:cassembler.obj","tier":"exact"}
@@ -73084,7 +73084,7 @@
 {"off":"0x855bcba8","name":"?EmitMOV@C30SWProgram@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855bd088","name":"??1C30SWProgram@D3DXShader@@UAA@XZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855be1c0","name":"?InitCaps@C30SWProgram@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
-{"off":"0x855be2b8","name":"?AssureSW@C30SWProgram@D3DXShader@@IAAJI@Z","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
+{"off":"0x855be2b8","name":"?AssureSW@C30SWProgram@D3DXShader@@IAAJI@Z","lib":"d3dx9:c30swprogram.obj","tier":"exact"}
 {"off":"0x855be678","name":"??0C30SWProgram@D3DXShader@@QAA@HHPBD@Z","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855be760","name":"?EmitSW@C30SWProgram@D3DXShader@@IAAJPBDZZ","lib":"d3dx9:c30swprogram.obj","tier":"exact"}
 {"off":"0x855be838","name":"?EmitMargin@C30SWProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
@@ -73188,7 +73188,7 @@
 {"off":"0x855c87c0","name":"?EmitRSQ@C30SWProgramCI@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c8820","name":"?EmitMIN@C30SWProgramCI@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c8880","name":"?EmitMAX@C30SWProgramCI@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
-{"off":"0x855c89a0","name":"?EmitADD@C30SWProgramCI@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
+{"off":"0x855c89a0","name":"?EmitADD@C30SWProgramCI@D3DXShader@@MAAJXZ","lib":"d3dx9:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c8a60","name":"?EmitMUL@C30SWProgramCI@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c8ac0","name":"?EmitDOT3@C30SWProgramCI@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c8b20","name":"?EmitDOT4@C30SWProgramCI@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
@@ -73203,7 +73203,7 @@
 {"off":"0x855c9078","name":"?EmitRSQ@C30SWProgramML@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c90d8","name":"?EmitMIN@C30SWProgramML@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c9138","name":"?EmitMAX@C30SWProgramML@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
-{"off":"0x855c9258","name":"?EmitADD@C30SWProgramML@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
+{"off":"0x855c9258","name":"?EmitADD@C30SWProgramML@D3DXShader@@MAAJXZ","lib":"d3dx9:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c9318","name":"?EmitMUL@C30SWProgramML@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c9378","name":"?EmitDOT3@C30SWProgramML@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
 {"off":"0x855c93d8","name":"?EmitDOT4@C30SWProgramML@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30swprogram.obj","tier":"exact"}
@@ -73221,14 +73221,14 @@
 {"off":"0x855ca060","name":"?Reset@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855ca148","name":"?PropCentroid@CShaderProgram@D3DXShader@@MAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855ca2d0","name":"?MatchBREAK2@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
-{"off":"0x855ca4c8","name":"?MatchENDWHILE@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
-{"off":"0x855ca758","name":"?MatchSINCOS@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
+{"off":"0x855ca4c8","name":"?MatchENDWHILE@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
+{"off":"0x855ca758","name":"?MatchSINCOS@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855ca9d0","name":"?ExchangeRow@D3DXShader@@YAXPAVCInstruction@1@I@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855caa80","name":"?SortInstruction@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cab80","name":"?ResolveAddress@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cb068","name":"?CompressOrigin@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cb110","name":"?MatchRepMov@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
-{"off":"0x855cb530","name":"?MatchNEZero@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
+{"off":"0x855cb530","name":"?MatchNEZero@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cb688","name":"?ConvertDP2@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cb808","name":"?PlaceInstruction@CShaderProgram@D3DXShader@@IAAJPAVCInstruction@2@PAPAV32@I@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cbb20","name":"?MatchMAX@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
@@ -73237,7 +73237,7 @@
 {"off":"0x855cbeb0","name":"?FindComp@CShaderProgram@D3DXShader@@IAAJIPAPAVCInstruction@2@PAI@Z","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cc050","name":"?BuildLRP@CShaderProgram@D3DXShader@@IAAJPAI000PAVCInstruction@2@1I@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cc468","name":"?IsInstructionPred@CShaderProgram@D3DXShader@@IAAHPAVCInstruction@2@PAI1I@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
-{"off":"0x855cc520","name":"?RFC_Convert@CShaderProgram@D3DXShader@@AAAJPBDKPAVCArgument@2@PAI@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
+{"off":"0x855cc520","name":"?RFC_Convert@CShaderProgram@D3DXShader@@AAAJPBDKPAVCArgument@2@PAI@Z","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cc898","name":"?Reschedule_Exchange@CShaderProgram@D3DXShader@@AAAJII@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cc938","name":"?SwapRegisters@CShaderProgram@D3DXShader@@IAAJIII@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855cca48","name":"?IsIf@D3DXShader@@YAHI@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
@@ -73295,27 +73295,27 @@
 {"off":"0x855d73e8","name":"?GroupIfs@CShaderProgram@D3DXShader@@IAAJIIPAI000IHHII@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d8138","name":"?NegateReg@D3DXShader@@YAKK@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d8268","name":"?EmitTypeInfo@D3DXShader@@YAJPAVCCommentBlock@1@PAVCNode@1@IKPAK@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
-{"off":"0x855d85a0","name":"?Assure@CShaderProgram@D3DXShader@@IAAJI@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
+{"off":"0x855d85a0","name":"?Assure@CShaderProgram@D3DXShader@@IAAJI@Z","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d86a0","name":"?FindObjectDims@CShaderProgram@D3DXShader@@MAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
-{"off":"0x855d88d8","name":"?TempRegister@CShaderProgram@D3DXShader@@MAAJIPAII0I@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
+{"off":"0x855d88d8","name":"?TempRegister@CShaderProgram@D3DXShader@@MAAJIPAII0I@Z","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d8c28","name":"?FindSemantic@CShaderProgram@D3DXShader@@IAAPAUD3DX_SEMANTIC@2@K@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d8d10","name":"?IndexSemanticFromTable@CShaderProgram@D3DXShader@@IAAJPAVCArgument@2@PAUD3DX_SEMANTIC@2@GPAH@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d9070","name":"?MatchSourceModifier@CShaderProgram@D3DXShader@@IAAJIIPAIIPAVCInstruction@2@H@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d9758","name":"?MatchNEG@CShaderProgram@D3DXShader@@IAAJH@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d97e8","name":"?MatchABSModifier@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
-{"off":"0x855d98d8","name":"?MatchBiasModifier@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
+{"off":"0x855d98d8","name":"?MatchBiasModifier@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d9ca0","name":"?MatchX2Modifier@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855d9e80","name":"?MatchCompModifier@CShaderProgram@D3DXShader@@IAAJPAVCInstruction@2@@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855da078","name":"?MatchComplexComp@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855da160","name":"?MatchComplexBX2@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855da3a0","name":"?ResolveFlowControl@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
-{"off":"0x855da868","name":"?EmitPreShader@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
+{"off":"0x855da868","name":"?EmitPreShader@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855daa00","name":"?EmitSymbolTable@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855db678","name":"?EmitDebugInfo@CShaderProgram@D3DXShader@@IAAJXZ","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855dbea0","name":"?AddExtraSymbolTableEntries@CShaderProgram@D3DXShader@@MAAJPAVCCommentBlock@2@PAU_D3DXSHADER_CONSTANTINFO@@I@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855dc0e0","name":"?GenerateCode@CShaderProgram@D3DXShader@@UAAJPAPAUID3DXBuffer@@@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855dd380","name":"?IndexSemantic@CShaderProgram@D3DXShader@@UAAJPAVCArgument@2@H@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
-{"off":"0x855dd778","name":"?EmitInst@CShaderProgram@D3DXShader@@IAAJK@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
+{"off":"0x855dd778","name":"?EmitInst@CShaderProgram@D3DXShader@@IAAJK@Z","lib":"d3dx9:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855dd8a0","name":"?EmitReg@CShaderProgram@D3DXShader@@IAAJK@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855dd8f8","name":"?EmitDest@CShaderProgram@D3DXShader@@MAAJKKK@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
 {"off":"0x855dd988","name":"?EmitSrc@CShaderProgram@D3DXShader@@MAAJKKK@Z","lib":"d3dx9d:cshaderprogram.obj","tier":"exact"}
@@ -73381,7 +73381,7 @@
 {"off":"0x855e25a8","name":"?DestRegister@C30Program@D3DXShader@@MAAJPAVCArgument@2@PAK1PAH@Z","lib":"d3dx9d:c30program.obj","tier":"exact"}
 {"off":"0x855e2908","name":"?GetParameters@CInstruction@D3DXShader@@QAAIXZ","lib":"i d3dx9d:c30program.obj","tier":"exact"}
 {"off":"0x855e29b0","name":"?ValidateArguments@C30Program@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30program.obj","tier":"exact"}
-{"off":"0x855e2a18","name":"?MatchVFace@C30Program@D3DXShader@@IAAJXZ","lib":"d3dx9d:c30program.obj","tier":"exact"}
+{"off":"0x855e2a18","name":"?MatchVFace@C30Program@D3DXShader@@IAAJXZ","lib":"d3dx9:c30program.obj","tier":"exact"}
 {"off":"0x855e3040","name":"?EmitAddresses@C30Program@D3DXShader@@IAAJXZ","lib":"d3dx9d:c30program.obj","tier":"exact"}
 {"off":"0x855e30f0","name":"?Translate@C30Program@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30program.obj","tier":"exact"}
 {"off":"0x855e3b08","name":"?EmitInstructions@C30Program@D3DXShader@@MAAJXZ","lib":"d3dx9d:c30program.obj","tier":"exact"}
@@ -73415,7 +73415,7 @@
 {"off":"0x855e5db8","name":"??3CArgument@D3DXShader@@SAXPAX@Z","lib":"d3dx9d:cargument.obj","tier":"exact"}
 {"off":"0x855e5f40","name":"??_GCPool@D3DXShader@@QAAPAXI@Z","lib":"i d3dx9d:cbaseprogram.obj","tier":"exact"}
 {"off":"0x855e5fa0","name":"?AddPool@CBaseProgram@D3DXShader@@QAAIPAVCPool@2@@Z","lib":"d3dx9d:cbaseprogram.obj","tier":"exact"}
-{"off":"0x855e6088","name":"?AddArgument@CBaseProgram@D3DXShader@@QAAIPAVCArgument@2@@Z","lib":"d3dx9d:cbaseprogram.obj","tier":"exact"}
+{"off":"0x855e6088","name":"?AddArgument@CBaseProgram@D3DXShader@@QAAIPAVCArgument@2@@Z","lib":"d3dx9:cbaseprogram.obj","tier":"exact"}
 {"off":"0x855e6250","name":"?AddInstruction@CBaseProgram@D3DXShader@@QAAIPAVCInstruction@2@@Z","lib":"d3dx9d:cbaseprogram.obj","tier":"exact"}
 {"off":"0x855e6330","name":"?AddPool@CBaseProgram@D3DXShader@@QAAIPBDKII@Z","lib":"d3dx9d:cbaseprogram.obj","tier":"exact"}
 {"off":"0x855e63e8","name":"?AddArgument@CBaseProgram@D3DXShader@@QAAIIIIN@Z","lib":"d3dx9d:cbaseprogram.obj","tier":"exact"}
@@ -73791,10 +73791,10 @@
 {"off":"0x856311c0","name":"?EmitPool@CFXLProgram@D3DXShader@@QAAJPAVCArgument@2@@Z","lib":"d3dx9:cfxlprogram.obj","tier":"exact"}
 {"off":"0x85631318","name":"?EmitDouble@CFXLProgram@D3DXShader@@QAAJN@Z","lib":"d3dx9d:cfxlprogram.obj","tier":"exact"}
 {"off":"0x85631398","name":"?EmitDoubleSwapped@CFXLProgram@D3DXShader@@QAAJN@Z","lib":"d3dx9d:cfxlprogram.obj","tier":"exact"}
-{"off":"0x85631490","name":"?EmitAddress@CFXLProgram@D3DXShader@@QAAJIK@Z","lib":"d3dx9d:cfxlprogram.obj","tier":"exact"}
+{"off":"0x85631490","name":"?EmitAddress@CFXLProgram@D3DXShader@@QAAJIK@Z","lib":"d3dx9:cfxlprogram.obj","tier":"exact"}
 {"off":"0x85631540","name":"?GenerateCode@CFXLProgram@D3DXShader@@UAAJPAPAUID3DXBuffer@@@Z","lib":"d3dx9d:cfxlprogram.obj","tier":"exact"}
 {"off":"0x85632538","name":"?IndexSemantic@CFXLProgram@D3DXShader@@UAAJPAVCArgument@2@H@Z","lib":"d3dx9d:cfxlprogram.obj","tier":"exact"}
-{"off":"0x85632830","name":"?EmitZeroDefaultValue@D3DXShader@@YAJPAVCCommentBlock@1@IPAK@Z","lib":"d3dx9d:d3dx9fragment.obj","tier":"exact"}
+{"off":"0x85632830","name":"?EmitZeroDefaultValue@D3DXShader@@YAJPAVCCommentBlock@1@IPAK@Z","lib":"d3dx9:d3dx9fragment.obj","tier":"exact"}
 {"off":"0x856328d0","name":"?CalcNumRegisters@D3DXShader@@YAJPAVCNode@1@PAI1@Z","lib":"d3dx9d:d3dx9fragment.obj","tier":"exact"}
 {"off":"0x85632a70","name":"?GetConstantSize@CFragmentConstants@D3DXShader@@QAAJPAUD3DXTOKEN@2@PBDPAI@Z","lib":"d3dx9d:d3dx9fragment.obj","tier":"exact"}
 {"off":"0x85632c60","name":"?EmitDefaultValue@D3DXShader@@YAJPAVCCommentBlock@1@IIPAVCNode@1@PAK@Z","lib":"d3dx9d:d3dx9fragment.obj","tier":"exact"}
@@ -73811,7 +73811,7 @@
 {"off":"0x85633a38","name":"?SwapBytes@CCommentBlock@D3DXShader@@IAAXPAEPAUD3DXCB_SEGMENT@2@@Z","lib":"d3dx9d:ccommentblock.obj","tier":"exact"}
 {"off":"0x85633c20","name":"?SizeInDwords@CCommentBlock@D3DXShader@@QAAIXZ","lib":"d3dx9d:ccommentblock.obj","tier":"exact"}
 {"off":"0x85633c68","name":"??1CCommentBlock@D3DXShader@@QAA@XZ","lib":"d3dx9d:ccommentblock.obj","tier":"exact"}
-{"off":"0x85633ce8","name":"?Add@CCommentBlock@D3DXShader@@QAAJPBXIKPAKW4SegmentType@2@@Z","lib":"d3dx9d:ccommentblock.obj","tier":"exact"}
+{"off":"0x85633ce8","name":"?Add@CCommentBlock@D3DXShader@@QAAJPBXIKPAKW4SegmentType@2@@Z","lib":"d3dx9:ccommentblock.obj","tier":"exact"}
 {"off":"0x85633ee8","name":"?WriteOrderedComment@CCommentBlock@D3DXShader@@IAAJPAKIH@Z","lib":"d3dx9d:ccommentblock.obj","tier":"exact"}
 {"off":"0x85633fe8","name":"?WriteComment@CCommentBlock@D3DXShader@@QAAJPAKIH@Z","lib":"d3dx9d:ccommentblock.obj","tier":"exact"}
 {"off":"0x85634078","name":"?SeenBreakInLocalLoopOrRep@CShaderFlowBlockStack@@QAAXXZ","lib":"d3dx9d:valbase.obj","tier":"exact"}
@@ -74027,7 +74027,7 @@
 {"off":"0x85647a38","name":"?png_write_filtered_row@D3DX@@YAXPAUpng_struct_def@1@PAE@Z","lib":"d3dx9d:pngwutil.obj","tier":"exact"}
 {"off":"0x85647b28","name":"?png_write_find_filter@D3DX@@YAXPAUpng_struct_def@1@PAUpng_row_info_struct@1@@Z","lib":"d3dx9d:pngwutil.obj","tier":"exact"}
 {"off":"0x856486f0","name":"?deflateSetDictionary@D3DX@@YAHPAUz_stream_s@1@PBEI@Z","lib":"d3dx9d:deflate.obj","tier":"exact"}
-{"off":"0x85648848","name":"?putShortMSB@D3DX@@YAXPAUinternal_state@1@I@Z","lib":"d3dx9d:deflate.obj","tier":"exact"}
+{"off":"0x85648848","name":"?putShortMSB@D3DX@@YAXPAUinternal_state@1@I@Z","lib":"deflate.obj","tier":"exact"}
 {"off":"0x856488b8","name":"?flush_pending@D3DX@@YAXPAUz_stream_s@1@@Z","lib":"d3dx9d:deflate.obj","tier":"exact"}
 {"off":"0x85648980","name":"?deflate@D3DX@@YAHPAUz_stream_s@1@H@Z","lib":"d3dx9d:deflate.obj","tier":"exact"}
 {"off":"0x85648d78","name":"?deflateEnd@D3DX@@YAHPAUz_stream_s@1@@Z","lib":"d3dx9d:deflate.obj","tier":"exact"}
@@ -74123,7 +74123,7 @@
 {"off":"0x856527a0","name":"?IsInsideStaticOrDynamicIf@CShaderFlowBlockStack@@QAA_NXZ","lib":"i d3dx9d:vsval20.obj","tier":"exact"}
 {"off":"0x856527f8","name":"?IsCurrentNestingLevelStaticIf@CShaderFlowBlockStack@@QAA_NXZ","lib":"i d3dx9d:vsval20.obj","tier":"exact"}
 {"off":"0x85652948","name":"?IsInSubroutineCalledFromNotInLoop@CShaderFlowBlockStack@@QAA_NXZ","lib":"i d3dx9d:vsval20.obj","tier":"exact"}
-{"off":"0x856529e0","name":"?GetCurrentFlowType@CShaderFlowBlockStack@@QAA?AW4_FLOWTYPE@@XZ","lib":"i d3dx9d:vsval20.obj","tier":"exact"}
+{"off":"0x856529e0","name":"?get_stack_start@c_stack_marker@@QAAFXZ","lib":"i d3dx9d:vsval20.obj","tier":"exact"}
 {"off":"0x85652b08","name":"?InitValidation@CVShaderValidator20@@EAAJPAU_VSVALIDATOR_PARAMS@@@Z","lib":"d3dx9d:vsval20.obj","tier":"exact"}
 {"off":"0x856537d0","name":"?Rule_ValidSrcPredicate@CVShaderValidator20@@AAA_NXZ","lib":"d3dx9d:vsval20.obj","tier":"exact"}
 {"off":"0x85653a98","name":"?Rule_ValidSrcParams@CVShaderValidator20@@AAA_NXZ","lib":"d3dx9d:vsval20.obj","tier":"exact"}
@@ -75255,7 +75255,7 @@
 {"off":"0x856d9628","name":"?OBJLIST_RemoveByIndex@XGRAPHICS@@YAPAU_OBJECT_LIST_ITEM@1@PAU_OBJECT_LIST@1@I@Z","lib":"xgraphicsd:linkedlist.obj","tier":"exact"}
 {"off":"0x856d9798","name":"?OBJLIST_RemoveFirstItem@XGRAPHICS@@YAPAU_OBJECT_LIST_ITEM@1@PAU_OBJECT_LIST@1@@Z","lib":"xgraphicsd:linkedlist.obj","tier":"exact"}
 {"off":"0x856d9968","name":"?OBJLIST_RemoveItem@XGRAPHICS@@YAPAU_OBJECT_LIST_ITEM@1@PAU_OBJECT_LIST@1@PAU21@@Z","lib":"xgraphicsd:linkedlist.obj","tier":"exact"}
-{"off":"0x856d9a28","name":"?OBJLIST_GetPrevItem@XGRAPHICS@@YAPAU_OBJECT_LIST_ITEM@1@PAU_OBJECT_LIST@1@PAU21@@Z","lib":"xgraphicsd:linkedlist.obj","tier":"exact"}
+{"off":"0x856d9a28","name":"?OBJLIST_GetPrevItem@XGRAPHICS@@YAPAU_OBJECT_LIST_ITEM@1@PAU_OBJECT_LIST@1@PAU21@@Z","lib":"xgraphics:linkedlist.obj","tier":"exact"}
 {"off":"0x856d9ab8","name":"?OBJLIST_GetNextItem@XGRAPHICS@@YAPAU_OBJECT_LIST_ITEM@1@PAU_OBJECT_LIST@1@PAU21@@Z","lib":"xgraphicsd:linkedlist.obj","tier":"exact"}
 {"off":"0x856d9b40","name":"?OBJLIST_DestroyListItem@XGRAPHICS@@YAXPAU_OBJECT_LIST_ITEM@1@@Z","lib":"xgraphicsd:linkedlist.obj","tier":"exact"}
 {"off":"0x856d9d20","name":"?OLIST_CreateList@XGRAPHICS@@YAPAU_KEY_LIST@1@PAXP6APAX0I@ZP6A?AW4_E_SSM_RETURNCODE@1@00@ZI@Z","lib":"xgraphicsd:linkedlist.obj","tier":"exact"}
@@ -75942,7 +75942,7 @@
 {"off":"0x8572e580","name":"?GetArray@?$ArrayBitSet@I@D3DXShader@@QAAPAIXZ","lib":"i xgraphicsd:predication.obj","tier":"exact"}
 {"off":"0x8572e600","name":"?GetBitCapacity@?$ArrayBitSet@I@D3DXShader@@QAAIXZ","lib":"i xgraphicsd:predication.obj","tier":"exact"}
 {"off":"0x8572ee38","name":"?IsMemExport@Instruction@D3DXShader@@QAA_NXZ","lib":"i xgraphicsd:predication.obj","tier":"exact"}
-{"off":"0x8572eea8","name":"?HasExternalSideEffects@Instruction@D3DXShader@@QAA_NXZ","lib":"i xgraphicsd:predication.obj","tier":"exact"}
+{"off":"0x8572eea8","name":"?actor_can_do_ranged_damage@@YA_NJ@Z","lib":"i xgraphicsd:predication.obj","tier":"exact"}
 {"off":"0x8572ef08","name":"?GetAllocSize@Dependency@D3DXShader@@QAAKPAVCompiler@2@@Z","lib":"i xgraphicsd:predication.obj","tier":"exact"}
 {"off":"0x8572ef50","name":"?FindNextBlock@DomGraphDepthFirstEnumerator@D3DXShader@@AAAPAVBlock@2@PAV32@@Z","lib":"i xgraphicsd:predication.obj","tier":"exact"}
 {"off":"0x8572efc8","name":"?GetNext@DomGraphDepthFirstEnumerator@D3DXShader@@QAAPAVBlock@2@XZ","lib":"i xgraphicsd:predication.obj","tier":"exact"}
@@ -77303,7 +77303,7 @@
 {"off":"0x85874798","name":"?InsertTFetch@XGRAPHICS@@YAXPAU_XLT_CONTEXT@1@PAU_XLT_TEXTURE_INFO@1@IIIIII@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
 {"off":"0x85874a58","name":"?InsertAlloc@XGRAPHICS@@YAXPAU_XLT_CONTEXT@1@I@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
 {"off":"0x85874b50","name":"?SetHardwareSwizzle@XGRAPHICS@@YAEPATIL_Src_Mod@1@@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
-{"off":"0x85874c38","name":"?SetOpcode@XGRAPHICS@@YAXPAU_XLT_CONTEXT@1@III@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
+{"off":"0x85874c38","name":"?SetOpcode@XGRAPHICS@@YAXPAU_XLT_CONTEXT@1@III@Z","lib":"xgraphics:xltconvert.obj","tier":"exact"}
 {"off":"0x85874fb8","name":"?SetDst@XGRAPHICS@@YAXPAU_XLT_CONTEXT@1@PATIL_Dst@1@PATIL_Dst_Mod@1@PATIL_Rel_Addr@1@II@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
 {"off":"0x85875320","name":"?SetSrc@XGRAPHICS@@YAXPAU_XLT_CONTEXT@1@PATIL_Src@1@PATIL_Src_Mod@1@PATIL_Rel_Addr@1@IIPAI@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
 {"off":"0x858757d0","name":"?DoInitPredStack@XGRAPHICS@@YAPATIL_Token@1@PAU_XLT_CONTEXT@1@PAT21@@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
@@ -77319,7 +77319,7 @@
 {"off":"0x85876e78","name":"?DoLit@XGRAPHICS@@YAPATIL_Token@1@PAU_XLT_CONTEXT@1@PAU_XLT_IL_INSTRUCTION@1@PAT21@@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
 {"off":"0x858777f8","name":"?DoLogp@XGRAPHICS@@YAPATIL_Token@1@PAU_XLT_CONTEXT@1@PAU_XLT_IL_INSTRUCTION@1@PAT21@@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
 {"off":"0x85877c20","name":"?DoLrp@XGRAPHICS@@YAPATIL_Token@1@PAU_XLT_CONTEXT@1@PAU_XLT_IL_INSTRUCTION@1@PAT21@@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
-{"off":"0x85877f28","name":"?DoMMul@XGRAPHICS@@YAPATIL_Token@1@PAU_XLT_CONTEXT@1@PAU_XLT_IL_INSTRUCTION@1@PAT21@@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
+{"off":"0x85877f28","name":"?DoMMul@XGRAPHICS@@YAPATIL_Token@1@PAU_XLT_CONTEXT@1@PAU_XLT_IL_INSTRUCTION@1@PAT21@@Z","lib":"xgraphics:xltconvert.obj","tier":"exact"}
 {"off":"0x858783c0","name":"?DoMod@XGRAPHICS@@YAPATIL_Token@1@PAU_XLT_CONTEXT@1@PAU_XLT_IL_INSTRUCTION@1@PAT21@@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
 {"off":"0x85878a18","name":"?DoNrm@XGRAPHICS@@YAPATIL_Token@1@PAU_XLT_CONTEXT@1@PAU_XLT_IL_INSTRUCTION@1@PAT21@@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
 {"off":"0x85878e08","name":"?DoPow@XGRAPHICS@@YAPATIL_Token@1@PAU_XLT_CONTEXT@1@PAU_XLT_IL_INSTRUCTION@1@PAT21@@Z","lib":"xgraphicsd:xltconvert.obj","tier":"exact"}
@@ -77679,14 +77679,14 @@
 {"off":"0x858a9200","name":"?CompileWithBilinearModeShadowBuffering@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAU_CS_COMPILED_SHADER@1@P6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
 {"off":"0x858a9cf8","name":"?CompileWithHOSMode@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAU_CS_COMPILED_SHADER@1@P6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
 {"off":"0x858a9fd0","name":"?CompileWithVertexStreamFrequencyDivide@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAU_CS_COMPILED_SHADER@1@P6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
-{"off":"0x858aa2f0","name":"?CompileGetHOSMode@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@PAHP6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
+{"off":"0x858aa2f0","name":"?CompileGetHOSMode@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@PAHP6AXPAXPBDZZ2@Z","lib":"xgraphics:compilertossm.obj","tier":"exact"}
 {"off":"0x858aa498","name":"?CompileGetTextureFormatData@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAU_SSM_TEXTUREFORMAT_DATA@1@P6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
 {"off":"0x858aa598","name":"?CompileGetVertexFormatData@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAU_SSM_VERTEXFORMAT_DATA@1@PAU_SSM_REGISTRY@1@P6AXPAXPBDZZ3@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
 {"off":"0x858aa840","name":"?CompileGetVertexFetchMask@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HHPAPADPAU_SSM_REGISTRY@1@P6AXPAXPBDZZ3@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
 {"off":"0x858aaa48","name":"?CompileGetVertexNumDwords@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAHPAU_SSM_REGISTRY@1@P6AXPAXPBDZZ3@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
 {"off":"0x858aac20","name":"?CompileGetVertexNumFetches@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAHPAU_SSM_REGISTRY@1@P6AXPAXPBDZZ3@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
 {"off":"0x858aada0","name":"?CompileGetTexClampMode@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAH11P6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
-{"off":"0x858ab008","name":"?CompileGetWincoordOffsetsForPolyStippleY@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAMP6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
+{"off":"0x858ab008","name":"?CompileGetWincoordOffsetsForPolyStippleY@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAMP6AXPAXPBDZZ2@Z","lib":"xgraphics:compilertossm.obj","tier":"exact"}
 {"off":"0x858ab6b0","name":"?CompileGetFogBias@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAMP6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
 {"off":"0x858ab7c0","name":"?CompileGetFogScale@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAMP6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
 {"off":"0x858abf40","name":"?CompileGetVertexStreamFrequencyDivideInterval@XGRAPHICS@@YA?AW4_SSM_COMPILEWITH_RESULT@1@PAUCompAState@1@HPAMP6AXPAXPBDZZ2@Z","lib":"xgraphicsd:compilertossm.obj","tier":"exact"}
@@ -77703,7 +77703,7 @@
 {"off":"0x858ad7e0","name":"?r400ConvertColorFloatArrayToHwIntArray@XGRAPHICS@@YAIQAMQAIIIII@Z","lib":"xgraphicsd:cp_common.obj","tier":"exact"}
 {"off":"0x858ad9e8","name":"?r400ConvertTexFmtToColorNormalization@XGRAPHICS@@YAIPAU_R400_TEXTURE_ELEMENT_FMT@1@@Z","lib":"xgraphicsd:cp_common.obj","tier":"exact"}
 {"off":"0x858adb58","name":"?CP_GetR400ColorElementFmt@XGRAPHICS@@YAXPAU_ABSTRACT_STATE@1@IPAU_R400_COLOR_ELEMENT_FMT@1@@Z","lib":"xgraphics:cp_common.obj","tier":"exact"}
-{"off":"0x858adfe8","name":"?CP_GetXenosColorElementFmt@XGRAPHICS@@YAXPAU_ABSTRACT_STATE@1@IPAU_XENOS_COLOR_ELEMENT_FMT@1@@Z","lib":"xgraphicsd:cp_common.obj","tier":"exact"}
+{"off":"0x858adfe8","name":"?CP_GetXenosColorElementFmt@XGRAPHICS@@YAXPAU_ABSTRACT_STATE@1@IPAU_XENOS_COLOR_ELEMENT_FMT@1@@Z","lib":"xgraphics:cp_common.obj","tier":"exact"}
 {"off":"0x858ae128","name":"?CP_GetR400TextureElementFmt@XGRAPHICS@@YAXPAU_ABSTRACT_STATE@1@IPAU_R400_TEXTURE_ELEMENT_FMT@1@PAI22@Z","lib":"xgraphicsd:cp_common.obj","tier":"exact"}
 {"off":"0x858ae5a8","name":"?GetR400TextureElementFmt@XGRAPHICS@@YAXPAU_ABSTRACT_STATE@1@IIPAU_R400_TEXTURE_ELEMENT_FMT@1@@Z","lib":"xgraphicsd:cp_common.obj","tier":"exact"}
 {"off":"0x858aeba0","name":"?DumpCFExecute@XGRAPHICS@@YAXPATr400_flowctrl_instr@1@I@Z","lib":"xgraphicsd:xltdebug.obj","tier":"exact"}
@@ -78472,7 +78472,7 @@
 {"off":"0x858e4ff0","name":"?Validate@IRInst@XGRAPHICS@@QBA_NXZ","lib":"xgraphicsd:irinst.obj","tier":"exact"}
 {"off":"0x858e5368","name":"?GetIndexingMode@IRInst@XGRAPHICS@@QBA?AW4IDX_MODE@2@H@Z","lib":"xgraphicsd:irinst.obj","tier":"exact"}
 {"off":"0x858e5400","name":"?Init@IRInst@XGRAPHICS@@AAAXXZ","lib":"xgraphicsd:irinst.obj","tier":"exact"}
-{"off":"0x858e5570","name":"?SetOperandWithVReg@IRInst@XGRAPHICS@@QAAXHPAVVRegInfo@2@@Z","lib":"xgraphicsd:irinst.obj","tier":"exact"}
+{"off":"0x858e5570","name":"?SetOperandWithVReg@IRInst@XGRAPHICS@@QAAXHPAVVRegInfo@2@@Z","lib":"xgraphics:irinst.obj","tier":"exact"}
 {"off":"0x858e55f0","name":"?SetConstArg@IRInst@XGRAPHICS@@AAAXPAVCFG@2@HUkonst@2@111@Z","lib":"xgraphicsd:irinst.obj","tier":"exact"}
 {"off":"0x858e59a0","name":"?Kill@IRLoadConst@XGRAPHICS@@UAAXXZ","lib":"xgraphicsd:irinst.obj","tier":"exact"}
 {"off":"0x858e5a08","name":"?RemoveFromBlock@IRInst@XGRAPHICS@@QAAXXZ","lib":"xgraphicsd:irinst.obj","tier":"exact"}
@@ -78486,7 +78486,7 @@
 {"off":"0x858e5f70","name":"?SetComponent@IRMovBase@XGRAPHICS@@QAAXH@Z","lib":"xgraphicsd:irinst.obj","tier":"exact"}
 {"off":"0x858e5fc8","name":"?FindInitialMova@IRMovBase@XGRAPHICS@@QAAPAVIRInst@2@XZ","lib":"xgraphicsd:irinst.obj","tier":"exact"}
 {"off":"0x858e6148","name":"?GetStreamNumAndEtc@IRVertexFetch@XGRAPHICS@@QAAXPAIPAH1@Z","lib":"xgraphicsd:irinst.obj","tier":"exact"}
-{"off":"0x858e6218","name":"?ChangeToScalar@IRInst@XGRAPHICS@@QAAXHH_N@Z","lib":"xgraphicsd:irinst.obj","tier":"exact"}
+{"off":"0x858e6218","name":"?ChangeToScalar@IRInst@XGRAPHICS@@QAAXHH_N@Z","lib":"xgraphics:irinst.obj","tier":"exact"}
 {"off":"0x858e6350","name":"?ChangeToVector@IRInst@XGRAPHICS@@QAA_NXZ","lib":"xgraphicsd:irinst.obj","tier":"exact"}
 {"off":"0x858e6458","name":"??0IRInst@XGRAPHICS@@IAA@W4Op@R400Tables@@PAVCompiler@1@@Z","lib":"xgraphicsd:irinst.obj","tier":"exact"}
 {"off":"0x858e64d8","name":"?AddAnInput@IRInst@XGRAPHICS@@QAAXPAVVRegInfo@2@@Z","lib":"xgraphics:irinst.obj","tier":"exact"}
@@ -78606,7 +78606,7 @@
 {"off":"0x858ee020","name":"??_GIfFooterStatic@XGRAPHICS@@UAAPAXI@Z","lib":"i xgraphicsd:block.obj","tier":"exact"}
 {"off":"0x858ee100","name":"?MakeInst@CFG@XGRAPHICS@@AAAPAVIRInst@2@W4ILOpCode@2@@Z","lib":"xgraphics:expansion.obj","tier":"exact"}
 {"off":"0x858ee1f0","name":"??8ScopedLabel@XGRAPHICS@@QBA_NABV01@@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
-{"off":"0x858ee268","name":"?GetChMask@XGRAPHICS@@YA?AW4ModDestChannel@R400Tables@@D@Z","lib":"xgraphicsd:expansion.obj","tier":"exact"}
+{"off":"0x858ee268","name":"?GetChMask@XGRAPHICS@@YA?AW4ModDestChannel@R400Tables@@D@Z","lib":"xgraphics:expansion.obj","tier":"exact"}
 {"off":"0x858ee4c8","name":"??2EXP_DIR@XGRAPHICS@@SAPAXIPBVArena@1@@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
 {"off":"0x858ee520","name":"??3EXP_DIR@XGRAPHICS@@SAXPAX@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
 {"off":"0x858ee568","name":"?IL2IR_RegType@CFG@XGRAPHICS@@AAA?AW4RegType@R400Tables@@W4ILRegType@2@@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
@@ -78646,9 +78646,9 @@
 {"off":"0x858efd20","name":"?RemoveNegate@ILFormatDecode@XGRAPHICS@@SAHPBTIL_Src@2@@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
 {"off":"0x858efd78","name":"?ArgAbs@ILFormatDecode@XGRAPHICS@@SAHPBTIL_Src@2@@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
 {"off":"0x858efdc8","name":"?RemoveAbs@ILFormatDecode@XGRAPHICS@@SAHPBTIL_Src@2@@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
-{"off":"0x858f0018","name":"?numDestinationRegisters@XGRAPHICS@@YA?BHW4ILOpCode@1@@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
+{"off":"0x858f0018","name":"?numDestinationRegisters@XGRAPHICS@@YA?BHW4ILOpCode@1@@Z","lib":"i xgraphics:expansion.obj","tier":"exact"}
 {"off":"0x858f0120","name":"?numNeighbors@XGRAPHICS@@YA?BHW4ILOpCode@1@H@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
-{"off":"0x858f01f8","name":"?getExpansion@XGRAPHICS@@YAPBTexpansion_token@1@W4ILOpCode@1@@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
+{"off":"0x858f01f8","name":"?getExpansion@XGRAPHICS@@YAPBTexpansion_token@1@W4ILOpCode@1@@Z","lib":"i xgraphics:expansion.obj","tier":"exact"}
 {"off":"0x858f0378","name":"?IL2IR_TexCoordModes@XGRAPHICS@@YA?AW4TexCoordMode@R400Tables@@I@Z","lib":"i xgraphicsd:expansion.obj","tier":"exact"}
 {"off":"0x858f03d8","name":"?IL2IR_ImportComponent@XGRAPHICS@@YAHI@Z","lib":"i xgraphics:expansion.obj","tier":"exact"}
 {"off":"0x858f0478","name":"?IL2IR_ImportUsage@XGRAPHICS@@YAHI@Z","lib":"i xgraphics:expansion.obj","tier":"exact"}
@@ -79271,7 +79271,7 @@
 {"off":"0x8592c470","name":"?SetDefault@BufferedAsynchronousDiskLogger@XCR@@UAA?AVResult@2@XZ","lib":"i xecr:XCR.obj","tier":"exact"}
 {"off":"0x8592c5e0","name":"?xcr_rand@XCR@@YAHXZ","lib":"xecr:Core.obj","tier":"exact"}
 {"off":"0x8592c648","name":"??0Core@ControlUnit@XCR@@QAA@XZ","lib":"xecr:Core.obj","tier":"exact"}
-{"off":"0x8592c750","name":"??1Core@ControlUnit@XCR@@QAA@XZ","lib":"xecr:Core.obj","tier":"exact"}
+{"off":"0x8592c750","name":"??1CPacketHandlerChain@@UAA@XZ","lib":"xecr:Core.obj","tier":"exact"}
 {"off":"0x8592c7b0","name":"?ConnectComponent@Core@ControlUnit@XCR@@QAA?AVResult@3@PBDPAVIComponent@23@@Z","lib":"xecr:Core.obj","tier":"exact"}
 {"off":"0x8592ca30","name":"?NotifyState@Core@ControlUnit@XCR@@QAAXPBD@Z","lib":"xecr:Core.obj","tier":"exact"}
 {"off":"0x8592caf8","name":"?SetSignalCallback@Core@ControlUnit@XCR@@QAAXP6AXPBDPAX@Z1@Z","lib":"xecr:Core.obj","tier":"exact"}
@@ -80642,8 +80642,8 @@
 {"off":"0x859ed898","name":"??0CMixMatrix@XAUDIO2@@QAA@PAUILeapFilter@@II@Z","lib":"xaudiod2:x2mixmatrix.obj","tier":"exact"}
 {"off":"0x859edd18","name":"?Initialize@CMixMatrix@XAUDIO2@@QAAJMPAM@Z","lib":"xaudiod2:x2mixmatrix.obj","tier":"exact"}
 {"off":"0x859ee0f0","name":"??1CMixMatrix@XAUDIO2@@QAA@XZ","lib":"xaudiod2:x2mixmatrix.obj","tier":"exact"}
-{"off":"0x859ee428","name":"?auDelete@xWMA@@YAXPAUCAudioObject@1@@Z","lib":"xaudio2:msaudio.obj","tier":"exact"}
-{"off":"0x859ee658","name":"?auDeletePcInfoCommon@xWMA@@YAXPAUCAudioObject@1@PAUPerChannelInfo@1@@Z","lib":"xaudio2:msaudio.obj","tier":"exact"}
+{"off":"0x859ee428","name":"?auDelete@xWMA@@YAXPAUCAudioObject@1@@Z","lib":"xaudiod2:msaudio.obj","tier":"exact"}
+{"off":"0x859ee658","name":"?auDeletePcInfoCommon@xWMA@@YAXPAUCAudioObject@1@PAUPerChannelInfo@1@@Z","lib":"xaudiod2:msaudio.obj","tier":"exact"}
 {"off":"0x859eeac8","name":"?prvAllocatePcInfoCommon@xWMA@@YAHPAUCAudioObject@1@PAUPerChannelInfo@1@@Z","lib":"xaudio2:msaudio.obj","tier":"exact"}
 {"off":"0x859eeb80","name":"?prvInitCommonAllocate@xWMA@@YAHPAUCAudioObject@1@@Z","lib":"xaudiod2:msaudio.obj","tier":"exact"}
 {"off":"0x859ef190","name":"?prvInitCommonSecondaryAllocated@xWMA@@YAHPAUCAudioObject@1@@Z","lib":"xaudiod2:msaudio.obj","tier":"exact"}
@@ -81377,7 +81377,7 @@
 {"off":"0x85a5fb70","name":"??$AkDelete@VCAkRSSub@@@@YAXJPAVCAkRSSub@@@Z","lib":"i akMusicEngine:AkMusicRanSeqCntr.obj","tier":"exact"}
 {"off":"0x85a5fbd0","name":"??$AkDelete@VCAkRSSegment@@@@YAXJPAVCAkRSSegment@@@Z","lib":"i akMusicEngine:AkMusicRanSeqCntr.obj","tier":"exact"}
 {"off":"0x85a5fce0","name":"?AddLast@?$AkArray@PAVCAkRSNode@@PAV1@UArrayPoolDefault@@$0BA@@@QAAPAPAVCAkRSNode@@XZ","lib":"i akMusicEngine:AkMusicRanSeqCntr.obj","tier":"exact"}
-{"off":"0x85a5fd98","name":"??_GCAkMusicRanSeqCntr@@MAAPAXI@Z","lib":"i akMusicEngine:AkMusicRanSeqCntr.obj","tier":"exact"}
+{"off":"0x85a5fd98","name":"??_ECAkMusicRanSeqCntr@@MAAPAXI@Z","lib":"i akMusicEngine:AkMusicRanSeqCntr.obj","tier":"exact"}
 {"off":"0x85a5fe88","name":"??0CAkSequencableSegmentCtx@@QAA@PAVCAkMusicSegment@@PAVCAkMusicCtx@@@Z","lib":"akMusicEngine:AkSequencableSegmentCtx.obj","tier":"exact"}
 {"off":"0x85a5ff10","name":"??1CAkSequencableSegmentCtx@@UAA@XZ","lib":"akMusicEngine:AkSequencableSegmentCtx.obj","tier":"exact"}
 {"off":"0x85a5ff80","name":"?SetupSegmentChain@CAkSequencableSegmentCtx@@AAA?AW4AKRESULT@@PAVCAkRegisteredObj@@AAVUserParams@@JAAJ@Z","lib":"akMusicEngine:AkSequencableSegmentCtx.obj","tier":"exact"}
@@ -81449,7 +81449,7 @@
 {"off":"0x85a65db8","name":"?PerformSwitchChange@CAkMusicSwitchCtx@@AAAXK@Z","lib":"akMusicEngine:AkMusicSwitchCtx.obj","tier":"exact"}
 {"off":"0x85a65e48","name":"?Init@CAkMusicSwitchCtx@@QAA?AW4AKRESULT@@PAVCAkRegisteredObj@@AAVUserParams@@KW4AkGroupType@@@Z","lib":"akMusicEngine:AkMusicSwitchCtx.obj","tier":"exact"}
 {"off":"0x85a65f60","name":"?SetSwitch@CAkMusicSwitchCtx@@UAAXKPAVCAkRegisteredObj@@@Z","lib":"akMusicEngine:AkMusicSwitchCtx.obj","tier":"exact"}
-{"off":"0x85a66278","name":"??_ECAkNothingCtx@@UAAPAXI@Z","lib":"i akMusicEngine:AkMusicSwitchCtx.obj","tier":"exact"}
+{"off":"0x85a66278","name":"??_GCAkNothingCtx@@UAAPAXI@Z","lib":"i akMusicEngine:AkMusicSwitchCtx.obj","tier":"exact"}
 {"off":"0x85a664a8","name":"??_GCAkMusicSwitchTransition@@QAAPAXI@Z","lib":"i akMusicEngine:AkMusicSwitchCtx.obj","tier":"exact"}
 {"off":"0x85a66508","name":"??$AkDelete@VCAkMusicSwitchTransition@@@@YAXJPAVCAkMusicSwitchTransition@@@Z","lib":"i akMusicEngine:AkMusicSwitchCtx.obj","tier":"exact"}
 {"off":"0x85a66600","name":"?GetTransitionRule@CAkMusicTransAware@@QAAABVAkMusicTransitionRule@@KK@Z","lib":"akMusicEngine:AkMusicTransAware.obj","tier":"exact"}
@@ -81716,9 +81716,9 @@
 {"off":"0x85a76c78","name":"?Unregister@AkMonitor@@UAAXPAVIALMonitorSink@AK@@@Z","lib":"akSoundEngine:AkMonitor.obj","tier":"exact"}
 {"off":"0x85a76d38","name":"?StopMonitoring@AkMonitor@@QAAXXZ","lib":"akSoundEngine:AkMonitor.obj","tier":"exact"}
 {"off":"0x85a76ee8","name":"??1AkMonitor@@UAA@XZ","lib":"akSoundEngine:AkMonitor.obj","tier":"exact"}
-{"off":"0x85a76ff0","name":"?Begin@?$AkHashList@ID$0BP@@@QAA?AUIterator@1@XZ","lib":"i akSoundEngine:AkMonitor.obj","tier":"exact"}
-{"off":"0x85a77058","name":"?FindEx@?$AkHashList@ID$0BP@@@QAA?AUIteratorEx@1@I@Z","lib":"i akSoundEngine:AkMonitor.obj","tier":"exact"}
-{"off":"0x85a772f8","name":"?Begin@?$AkHashList@UAkSwitchKey@@K$0MB@@@QAA?AUIterator@1@XZ","lib":"i akSoundEngine:AkMonitor.obj","tier":"exact"}
+{"off":"0x85a76ff0","name":"?Begin@?$AkHashList@KPAD$0BP@@@QAA?AUIterator@1@XZ","lib":"i akSoundEngine:AkMonitor.obj","tier":"exact"}
+{"off":"0x85a77058","name":"?FindEx@?$AkHashList@IM$0BP@@@QAA?AUIteratorEx@1@I@Z","lib":"i akSoundEngine:AkMonitor.obj","tier":"exact"}
+{"off":"0x85a772f8","name":"?Begin@?$AkHashList@IPAVCAkRegisteredObj@@$0MB@@@QAA?AUIterator@1@XZ","lib":"i akSoundEngine:AkMonitor.obj","tier":"exact"}
 {"off":"0x85a77608","name":"??EIterator@?$AkHashList@IPAVCAkRegisteredObj@@$0MB@@@QAAAAU01@XZ","lib":"i akSoundEngine:AkMonitor.obj","tier":"exact"}
 {"off":"0x85a779c0","name":"?RemoveItem@?$AkHashList@IK$0BP@@@QAAXIPAUItem@1@0@Z","lib":"i akSoundEngine:AkMonitor.obj","tier":"exact"}
 {"off":"0x85a77bb0","name":"?GrowArray@?$AkArray@UWatch@AkMonitorData@@ABU12@UMonitorPoolDefault@AkMonitor@@$00@@QAA_NK@Z","lib":"i akSoundEngine:AkMonitor.obj","tier":"exact"}
@@ -82086,7 +82086,7 @@
 {"off":"0x85a93830","name":"??$AkDelete@VProxyFrameworkConnected@@@@YAXJPAVProxyFrameworkConnected@@@Z","lib":"i akSoundEngine:ProxyFrameworkConnected.obj","tier":"exact"}
 {"off":"0x85a93970","name":"??_EIProxyFrameworkConnected@Comm@AK@@MAAPAXI@Z","lib":"i akSoundEngine:ProxyFrameworkConnected.obj","tier":"exact"}
 {"off":"0x85a939f0","name":"?RemoveAll@?$AkHashList@KVObjectProxyConnectedWrapper@@$0BP@@@QAAXXZ","lib":"i akSoundEngine:ProxyFrameworkConnected.obj","tier":"exact"}
-{"off":"0x85a93a68","name":"?Exists@?$AkHashList@KVObjectProxyConnectedWrapper@@$0BP@@@QAAPAVObjectProxyConnectedWrapper@@K@Z","lib":"i akSoundEngine:ProxyFrameworkConnected.obj","tier":"exact"}
+{"off":"0x85a93a68","name":"?Exists@?$AkHashList@KPAD$0BP@@@QAAPAPADK@Z","lib":"i akSoundEngine:ProxyFrameworkConnected.obj","tier":"exact"}
 {"off":"0x85a93ad0","name":"?Unset@?$AkHashList@KVObjectProxyConnectedWrapper@@$0BP@@@QAAXK@Z","lib":"i akSoundEngine:ProxyFrameworkConnected.obj","tier":"exact"}
 {"off":"0x85a93c00","name":"?Init@CAkBankReader@@QAA?AW4AKRESULT@@XZ","lib":"akSoundEngine:AkBankReader.obj","tier":"exact"}
 {"off":"0x85a93c68","name":"?Term@CAkBankReader@@QAA?AW4AKRESULT@@XZ","lib":"akSoundEngine:AkBankReader.obj","tier":"exact"}
@@ -83221,7 +83221,7 @@
 {"off":"0x85ae5660","name":"?SetInitialValues@CAkEvent@@QAA?AW4AKRESULT@@PAEK@Z","lib":"akSoundEngine:AkEvent.obj","tier":"exact"}
 {"off":"0x85ae5718","name":"?QueryAudioObjectIDs@CAkEvent@@QAA?AW4AKRESULT@@AAKPAUAkObjectInfo@@@Z","lib":"akSoundEngine:AkEvent.obj","tier":"exact"}
 {"off":"0x85ae5888","name":"?Add@CAkEvent@@QAA?AW4AKRESULT@@K@Z","lib":"akSoundEngine:AkEvent.obj","tier":"exact"}
-{"off":"0x85ae5ae8","name":"??_ECAkEvent@@UAAPAXI@Z","lib":"i akSoundEngine:AkEvent.obj","tier":"exact"}
+{"off":"0x85ae5ae8","name":"??_GCAkEvent@@UAAPAXI@Z","lib":"i akSoundEngine:AkEvent.obj","tier":"exact"}
 {"off":"0x85ae5bb0","name":"?Remove@CAkBankList@@QAAXK@Z","lib":"akSoundEngine:AkBankList.obj","tier":"exact"}
 {"off":"0x85ae5c08","name":"?Set@CAkBankList@@QAAXKPAVCAkUsageSlot@@@Z","lib":"akSoundEngine:AkBankList.obj","tier":"exact"}
 {"off":"0x85ae5ca0","name":"?Get@CAkBankList@@QAAPAVCAkUsageSlot@@K@Z","lib":"akSoundEngine:AkBankList.obj","tier":"exact"}
@@ -83506,7 +83506,7 @@
 {"off":"0x85af96d8","name":"?MonitorNotification@ALMonitorProxyConnected@@UAAXABUMonitorDataItem@AkMonitorData@@_N@Z","lib":"akSoundEngine:ALMonitorProxyConnected.obj","tier":"exact"}
 {"off":"0x85af9770","name":"??0ALMonitorProxyConnected@@QAA@XZ","lib":"akSoundEngine:ALMonitorProxyConnected.obj","tier":"exact"}
 {"off":"0x85af97e0","name":"?HandleExecute@ALMonitorProxyConnected@@QAAXAAVCommandDataSerializer@@0@Z","lib":"akSoundEngine:ALMonitorProxyConnected.obj","tier":"exact"}
-{"off":"0x85af99c0","name":"??_GALMonitorProxyConnected@@UAAPAXI@Z","lib":"i akSoundEngine:ALMonitorProxyConnected.obj","tier":"exact"}
+{"off":"0x85af99c0","name":"??_EALMonitorProxyConnected@@UAAPAXI@Z","lib":"i akSoundEngine:ALMonitorProxyConnected.obj","tier":"exact"}
 {"off":"0x85af9a38","name":"??0FxBaseProxyConnected@@QAA@K_N@Z","lib":"akSoundEngine:FxBaseProxyConnected.obj","tier":"exact"}
 {"off":"0x85af9ac8","name":"?HandleExecute@FxBaseProxyConnected@@UAAXAAVCommandDataSerializer@@0@Z","lib":"akSoundEngine:FxBaseProxyConnected.obj","tier":"exact"}
 {"off":"0x85af9d40","name":"?Deserialize@?$CommandData2@$03KK@ObjectProxyCommandData@@QAA_NAAVCommandDataSerializer@@@Z","lib":"i akSoundEngine:FxBaseProxyConnected.obj","tier":"exact"}
@@ -83606,7 +83606,7 @@
 {"off":"0x85b02858","name":"?RemoveChild@CAkFeedbackBus@@UAAXPAVCAkParameterNodeBase@@@Z","lib":"akSoundEngine:AkFeedbackBus.obj","tier":"exact"}
 {"off":"0x85b028f0","name":"?CanAddChild@CAkFeedbackBus@@UAA?AW4AKRESULT@@PAVCAkParameterNodeBase@@@Z","lib":"akSoundEngine:AkFeedbackBus.obj","tier":"exact"}
 {"off":"0x85b02958","name":"?GetFeedbackParameters@CAkFeedbackBus@@UAA?AW4AKRESULT@@AAVAkFeedbackParams@@PAVCAkSource@@PAVCAkRegisteredObj@@_N@Z","lib":"akSoundEngine:AkFeedbackBus.obj","tier":"exact"}
-{"off":"0x85b02d08","name":"??_ECAkFeedbackBus@@EAAPAXI@Z","lib":"i akSoundEngine:AkFeedbackBus.obj","tier":"exact"}
+{"off":"0x85b02d08","name":"??_GCAkFeedbackBus@@EAAPAXI@Z","lib":"i akSoundEngine:AkFeedbackBus.obj","tier":"exact"}
 {"off":"0x85b02e68","name":"??1CAkState@@UAA@XZ","lib":"akSoundEngine:AkState.obj","tier":"exact"}
 {"off":"0x85b02ec8","name":"?SetInitialValues@CAkState@@QAA?AW4AKRESULT@@PAEK@Z","lib":"akSoundEngine:AkState.obj","tier":"exact"}
 {"off":"0x85b03038","name":"?SetAkProp@CAkState@@QAAXW4AkPropID@@M@Z","lib":"akSoundEngine:AkState.obj","tier":"exact"}
@@ -83687,7 +83687,7 @@
 {"off":"0x85b07ec8","name":"?AddLast@?$AkArray@U?$MapStruct@KUAkDataReference@@@@ABU1@UArrayPoolDefault@@$02@@QAAPAU?$MapStruct@KUAkDataReference@@@@XZ","lib":"i akSoundEngine:AkFXContext.obj","tier":"exact"}
 {"off":"0x85b07f88","name":"?Set@?$CAkKeyArray@KUAkDataReference@@$02@@QAAPAUAkDataReference@@K@Z","lib":"i akSoundEngine:AkFXContext.obj","tier":"exact"}
 {"off":"0x85b08078","name":"??_GCAkInsertFXContext@@UAAPAXI@Z","lib":"i akSoundEngine:AkFXContext.obj","tier":"exact"}
-{"off":"0x85b080e0","name":"??_ECAkBusFXContext@@UAAPAXI@Z","lib":"i akSoundEngine:AkFXContext.obj","tier":"exact"}
+{"off":"0x85b080e0","name":"??_GCAkBusFXContext@@UAAPAXI@Z","lib":"i networkinglibxbox 360cache_profile:network_http_buffer_downloader.obj","tier":"exact"}
 {"off":"0x85b081d0","name":"?Create@CAkVPLSrcNode@@SAPAV1@PAVCAkPBI@@@Z","lib":"akSoundEngine:AkVPLSrcNode.obj","tier":"exact"}
 {"off":"0x85b083c0","name":"?Term@CAkVPLSrcNode@@QAAXW4AkCtxDestroyReason@@@Z","lib":"akSoundEngine:AkVPLSrcNode.obj","tier":"exact"}
 {"off":"0x85b08448","name":"?Pause@CAkVPLSrcNode@@QAAXXZ","lib":"akSoundEngine:AkVPLSrcNode.obj","tier":"exact"}
@@ -83981,7 +83981,7 @@
 {"off":"0x85b21618","name":"?VirtualOn@CAkSrcFileADPCM@@UAAXW4AkVirtualQueueBehavior@@@Z","lib":"akSoundEngine:AkSrcFileADPCM.obj","tier":"exact"}
 {"off":"0x85b21668","name":"?ParseHeader@CAkSrcFileADPCM@@MAA?AW4AKRESULT@@PAE@Z","lib":"akSoundEngine:AkSrcFileADPCM.obj","tier":"exact"}
 {"off":"0x85b219e0","name":"??1CAkSrcFileADPCM@@UAA@XZ","lib":"akSoundEngine:AkSrcFileADPCM.obj","tier":"exact"}
-{"off":"0x85b21a40","name":"??_ECAkSrcFileADPCM@@UAAPAXI@Z","lib":"i akSoundEngine:AkSrcFileADPCM.obj","tier":"exact"}
+{"off":"0x85b21a40","name":"??_GCAkSrcFileADPCM@@UAAPAXI@Z","lib":"i akSoundEngine:AkSrcFileADPCM.obj","tier":"exact"}
 {"off":"0x85b21c10","name":"?ReleaseBuffer@CAkSrcPhysModel@@UAAXXZ","lib":"akSoundEngine:AkSrcPhysModel.obj","tier":"exact"}
 {"off":"0x85b21cb0","name":"?TimeSkip@CAkSrcPhysModel@@UAA?AW4AKRESULT@@AAK@Z","lib":"akSoundEngine:AkSrcPhysModel.obj","tier":"exact"}
 {"off":"0x85b21d78","name":"?ChangeSourcePosition@CAkSrcPhysModel@@UAA?AW4AKRESULT@@XZ","lib":"akSoundEngine:AkSrcPhysModel.obj","tier":"exact"}
@@ -84227,7 +84227,7 @@
 {"off":"0x85b3c4e8","name":"?SetParam@CAkFDNReverbFXParams@@UAA?AW4AKRESULT@@FPBXK@Z","lib":"akMatrixReverbFX:AkFDNReverbFXParams.obj","tier":"exact"}
 {"off":"0x85b3c6d0","name":"??0CAkFDNReverbFXParams@@QAA@ABV0@@Z","lib":"akMatrixReverbFX:AkFDNReverbFXParams.obj","tier":"exact"}
 {"off":"0x85b3c798","name":"?Clone@CAkFDNReverbFXParams@@UAAPAVIAkPluginParam@AK@@PAVIAkPluginMemAlloc@3@@Z","lib":"akMatrixReverbFX:AkFDNReverbFXParams.obj","tier":"exact"}
-{"off":"0x85b3c848","name":"?Term@CAkFDNReverbFXParams@@UAA?AW4AKRESULT@@PAVIAkPluginMemAlloc@AK@@@Z","lib":"AkRoomVerbFX:AkRoomVerbFXParams.obj","tier":"exact"}
+{"off":"0x85b3c848","name":"?Term@CAkFxSrcSilenceParams@@UAA?AW4AKRESULT@@PAVIAkPluginMemAlloc@AK@@@Z","lib":"AkRoomVerbFX:AkRoomVerbFXParams.obj","tier":"exact"}
 {"off":"0x85b3c8b8","name":"?SetParamsBlock@CAkFDNReverbFXParams@@UAA?AW4AKRESULT@@PBXK@Z","lib":"akMatrixReverbFX:AkFDNReverbFXParams.obj","tier":"exact"}
 {"off":"0x85b3cda0","name":"?Clone@CAkFxSrcSilenceParams@@UAAPAVIAkPluginParam@AK@@PAVIAkPluginMemAlloc@3@@Z","lib":"AkSilenceSource:AkFXSrcSilence.obj","tier":"exact"}
 {"off":"0x85b3ce98","name":"?Init@CAkFXSrcSilence@@UAA?AW4AKRESULT@@PAVIAkPluginMemAlloc@AK@@PAVIAkSourcePluginContext@4@PAVIAkPluginParam@4@AAUAkAudioFormat@@@Z","lib":"AkSilenceSource:AkFXSrcSilence.obj","tier":"exact"}
@@ -84319,7 +84319,7 @@
 {"off":"0x85b44fc0","name":"?ChangeSourcePosition@CAkSrcBankVorbis@@UAA?AW4AKRESULT@@XZ","lib":"AkVorbisDecoder:AkSrcBankVorbis.obj","tier":"exact"}
 {"off":"0x85b45070","name":"?OnLoopComplete@CAkSrcBankVorbis@@MAA?AW4AKRESULT@@_N@Z","lib":"AkVorbisDecoder:AkSrcBankVorbis.obj","tier":"exact"}
 {"off":"0x85b45128","name":"??0CAkSrcBankVorbis@@QAA@PAVCAkPBI@@@Z","lib":"AkVorbisDecoder:AkSrcBankVorbis.obj","tier":"exact"}
-{"off":"0x85b45180","name":"??_ECAkSrcBankVorbis@@UAAPAXI@Z","lib":"i AkVorbisDecoder:AkSrcBankVorbis.obj","tier":"exact"}
+{"off":"0x85b45180","name":"??_GCAkSrcBankVorbis@@UAAPAXI@Z","lib":"i AkVorbisDecoder:AkSrcBankVorbis.obj","tier":"exact"}
 {"off":"0x85b45200","name":"?GetBuffer@CAkSrcBankVorbis@@UAAXAAUAkVPLState@@@Z","lib":"AkVorbisDecoder:AkSrcBankVorbis.obj","tier":"exact"}
 {"off":"0x85b45330","name":"?StopStream@CAkSrcBankVorbis@@UAAXXZ","lib":"AkVorbisDecoder:AkSrcBankVorbis.obj","tier":"exact"}
 {"off":"0x85b453a0","name":"?VirtualOff@CAkSrcBankVorbis@@UAA?AW4AKRESULT@@W4AkVirtualQueueBehavior@@_N@Z","lib":"AkVorbisDecoder:AkSrcBankVorbis.obj","tier":"exact"}
@@ -89625,7 +89625,7 @@
 {"off":"0x85de25d0","name":"?data_decode_memory@@YAPAXPAUdata_encoding_state@@FJ@Z","lib":"blamlib:data_encoding.obj","tier":"exact"}
 {"off":"0x85de2870","name":"?data_decode_byte@@YAEPAUdata_encoding_state@@@Z","lib":"blamlibXbox 360tag_debug:data_encoding.obj","tier":"exact"}
 {"off":"0x85de28d0","name":"?data_decode_short@@YAFPAUdata_encoding_state@@@Z","lib":"blamlibXbox 360tag_debug:data_encoding.obj","tier":"exact"}
-{"off":"0x85de2938","name":"?data_decode_long@@YAJPAUdata_encoding_state@@@Z","lib":"blamlibXbox 360tag_debug:data_encoding.obj","tier":"exact"}
+{"off":"0x85de2938","name":"?data_decode_long@@YAJPAUdata_encoding_state@@@Z","lib":"data_encoding.obj","tier":"exact"}
 {"off":"0x85de2998","name":"?data_decode_int64@@YA_KPAUdata_encoding_state@@@Z","lib":"blamlibXbox 360tag_debug:data_encoding.obj","tier":"exact"}
 {"off":"0x85de29f8","name":"?data_decode_integer@@YAJPAUdata_encoding_state@@J@Z","lib":"blamlib:data_encoding.obj","tier":"exact"}
 {"off":"0x85de2ad8","name":"?data_decode_array@@YAPAXPAUdata_encoding_state@@JPAJJPAUbyte_swap_definition@@@Z","lib":"blamlib:data_encoding.obj","tier":"exact"}

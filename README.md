@@ -20,9 +20,11 @@ builds that never had a `.map` still get named.
 ## By the numbers
 
 - **274 binaries** across the series, keyed by SHA-256.
-- **13.0M named function instances**; **402,709 distinct symbols**.
-- Three provenance tiers: **7.69M `map`** (ground truth), **5.30M `exact`**
-  (byte/structure-identical propagation), **9.6k `fuzzy`** (≥0.905, conflict-culled).
+- **17.4M named function instances**; **462,870 distinct symbols**.
+- Three provenance tiers: **12.77M `map`** (ground truth), **4.65M `exact`**
+  (byte/structure-identical propagation), **10k `fuzzy`** (≥0.905, conflict-culled).
+- Now includes **original-Xbox Halo 1 & Halo 2** (x86), seeded from their own
+  2001/2003 linker maps and propagated to Halo Custom Edition / Map Pack.
 - Every symbol the maps carry — Bungie/343 **engine code and statically-linked
   libraries** (Havok, C-runtime, Bink). The `lib` field tags each one's origin
   (`ailib:`, `objectslib:`, `hkbase:`, `LIBCMT:` …) so you can filter to just game
@@ -30,13 +32,15 @@ builds that never had a `.map` still get named.
 
 | game | binaries | names | map | exact (propagated) |
 |---|---:|---:|---:|---:|
-| Halo 4 | 161 | 10,362,930 | 6,929,166 | 3,427,279 |
-| Halo 3 | 29 | 805,976 | 346,968 | 458,404 |
-| Halo Reach | 17 | 730,183 | 410,003 | 318,085 |
-| Halo 2 Anniversary | 13 | 551,913 | 0 | 551,912 |
-| Halo 2 Anniversary MP alpha | 12 | 517,839 | 0 | 517,839 |
-| Halo: CE Anniversary | 4 | 25,726 | 0 | 25,432 |
-| Halo 3: ODST | 1 | 3,120 | 0 | 3,037 |
+| Halo 4 | 161 | 14,159,490 | 11,761,841 | 2,392,377 |
+| Halo Reach | 17 | 917,506 | 588,743 | 326,705 |
+| Halo 3 | 29 | 806,368 | 346,968 | 458,787 |
+| Halo 2 Anniversary | 13 | 714,423 | 0 | 714,422 |
+| Halo 2 Anniversary MP alpha | 12 | 657,669 | 0 | 657,669 |
+| Halo 2 (original Xbox) | 11 | 67,280 | 51,863 | 15,058 |
+| Halo CE (original Xbox) | 12 | 47,953 | 17,593 | 29,450 |
+| Halo: CE Anniversary | 4 | 43,981 | 0 | 43,560 |
+| Halo 3: ODST | 1 | 5,212 | 0 | 4,899 |
 
 **Size floors (why some small functions aren't named).** Propagation is gated by
 function size, because distinct trivial functions genuinely share identical code
@@ -77,11 +81,12 @@ See [`docs/SCHEMA.md`](docs/SCHEMA.md) and [`docs/METHODOLOGY.md`](docs/METHODOL
 
 ## Known gaps
 
-- **Halo Online (ElDorado) and original-Xbox Halo 1/2 are nearly empty.** They are
-  x86 recompiles; our maps are x360 PPC. Symbol propagation here is architecture-
-  bound (byte/instruction identity), so it can't bridge PPC→x86. Cross-architecture
-  naming (via decompiled-pseudocode / call-graph alignment) is a separate future
-  layer.
+- **Halo Online (ElDorado) is nearly empty.** It is an x86 recompile of Halo 3's
+  x360 PPC code, and no ElDorado-specific map exists. Symbol propagation is
+  architecture-bound (byte/instruction identity), so PPC names can't bridge to it.
+  Original-Xbox Halo 1 & 2 are now covered because they had their *own* x86 maps;
+  ElDorado would need the same, or cross-architecture (pseudocode/call-graph)
+  matching — a separate future layer.
 - Names are MSVC-mangled; run them through a demangler (or let IDA/Ghidra do it) for
   readable signatures.
 
