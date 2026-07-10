@@ -1,4 +1,4 @@
-{"sha256":"2d852827b7a3cb5b9297e814e5228dde03fb8b173c656e73286548e9e52961b0","md5":"d89594b2ab155cfb61a10cbd778cd778","byte_size":23014912,"game":"halo_online","platform":"pc","arch":"x86","build_tag":"unknown_date_unknown_build_cert__eldorado_exe","date":"","symbol_count":119,"tiers":{"exact":93,"fuzzy":26},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
+{"sha256":"2d852827b7a3cb5b9297e814e5228dde03fb8b173c656e73286548e9e52961b0","md5":"d89594b2ab155cfb61a10cbd778cd778","byte_size":23014912,"game":"halo_online","platform":"pc","arch":"x86","build_tag":"unknown_date_unknown_build_cert__eldorado_exe","date":"","symbol_count":129,"tiers":{"exact":102,"fuzzy":27},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
 {"off":"0x427990","name":"??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAA@$$QAV01@@Z","lib":"i blamlib:profiler_render.obj","tier":"exact"}
 {"off":"0x42e320","name":"?shell_application_pause@@YAX_N@Z","lib":"shell.obj","tier":"exact"}
 {"off":"0x430730","name":"?transport_register_transition_functions@@YAXP6AXPAX@Z110@Z","lib":"networkinglibxbox 360cache_profile:transport.obj","tier":"exact"}
@@ -45,6 +45,7 @@
 {"off":"0x601ab0","name":"?allocate_scratch_buffer@@YA?AV?$c_basic_buffer@X@@PAVc_allocation_interface@@K@Z","lib":"blamlibxbox 360cache_play:wrapped_arrays.obj","tier":"exact"}
 {"off":"0x601ad0","name":"?allocate_tracked_scratch_buffer@@YA?AV?$c_basic_buffer@X@@PAVc_allocation_interface@@KPBD@Z","lib":"blamlibxbox 360cache_play:wrapped_arrays.obj","tier":"exact"}
 {"off":"0x616930","name":"?bink_playback_active_fullscreen@@YA_NXZ","lib":"blamlib:bink_playback.obj","tier":"fuzzy"}
+{"off":"0x667a30","name":"platform_sound_valid_sound_definition_xenon","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x669080","name":"?sound_playback_has_sound_effect_components@@YA_NJJPAPBUs_sound_effect_definition@@@Z","lib":"blamlibxbox 360cache_profile:sound_effect_manager.obj","tier":"exact"}
 {"off":"0x669da0","name":"?get_room_distance@c_game_audibility@@QBAMJJ@Z","lib":"blamlibXbox 360tag_debug:game_audibility_shim.obj","tier":"exact"}
 {"off":"0x670f50","name":"?string_is_not_empty@@YA_NPBD@Z","lib":"blamlib:cseries_strings.obj","tier":"fuzzy"}
@@ -93,15 +94,24 @@
 {"off":"0xbb2870","name":"?unit_scripting_has_weapon@@YA_NJJ@Z","lib":"objectslib:unit_scripting.obj","tier":"exact"}
 {"off":"0xbb8e90","name":"?scenery_pathfinding_policy@@YAFJPAUs_scenario_scenery@@@Z","lib":"objectslibxbox 360cache_debug:scenery.obj","tier":"exact"}
 {"off":"0xbbfac0","name":"?set_program@c_motor_program_state@@QAA_NJW4e_motor_program@@@Z","lib":"objectslibxbox 360cache_profile:motor_programs.obj","tier":"exact"}
+{"off":"0xbf9bf0","name":"_ascii_stricmp","lib":"recomp:twist84","tier":"exact"}
 {"off":"0xc08d62","name":"?unit_camera_get@@YAPBUs_unit_camera@@J@Z","lib":"blamlibxbox 360cache_test:following_camera.obj","tier":"fuzzy"}
+{"off":"0xc0d61a","name":"get_exp","lib":"recomp:twist84","tier":"fuzzy"}
 {"off":"0xc26fd3","name":"?getVehicleTypeName@@YAPBDH@Z","lib":"blamlib:determinism_debug_consumers.obj","tier":"exact"}
 {"off":"0xc28880","name":"?KnownArea@HEAP@@QAAEPAX@Z","lib":"Rockall:Heap.obj","tier":"exact"}
 {"off":"0xc305e0","name":"?read@hkStdioStreamReader@@UAAHPAXH@Z","lib":"i hkbase:hkBaseSystem.obj","tier":"exact"}
+{"off":"0xc31820","name":"hkOstreamManip_endl","lib":"recomp:twist84","tier":"exact"}
+{"off":"0xc59d70","name":"hkGetShapeTypeName","lib":"recomp:twist84","tier":"exact"}
+{"off":"0xc59f00","name":"hkRegisterAlternateShapeTypes","lib":"recomp:twist84","tier":"exact"}
+{"off":"0xca6260","name":"hkCpuSolveExportResultsJob","lib":"recomp:twist84","tier":"exact"}
+{"off":"0xd08df0","name":"hkPredGskAgent3_createZombie","lib":"recomp:twist84","tier":"exact"}
+{"off":"0xd5d61c","name":"D3DDevice_InsertCallback","lib":"recomp:twist84","tier":"exact"}
 {"off":"0xd6d515","name":"?IsVariantType@@YAHG@Z","lib":"xavd:propvar.obj","tier":"fuzzy"}
 {"off":"0xd6d682","name":"?IsVariantType@@YAHG@Z","lib":"xavd:propvar.obj","tier":"fuzzy"}
 {"off":"0xd76f75","name":"?IsDisc2SpartanOpsSeasonOneMapId@@YA_NW4e_map_id@@@Z","lib":"blamlibXbox 360tag_debug:tag_field_editor_defaults.obj","tier":"exact"}
 {"off":"0xd7b046","name":"?Log2MicroTileWidth@@YAII@Z","lib":"i xgraphicsd:surface.obj","tier":"fuzzy"}
 {"off":"0xda33f0","name":"?sort_recycling_entry_descending@@YAHPBX0@Z","lib":"objectslib:object_recycling.obj","tier":"exact"}
+{"off":"0xe281d0","name":"r400SliceAtByte","lib":"recomp:twist84","tier":"exact"}
 {"off":"0xec3350","name":"??_ECMediaMBRChunkDownLoader@@UAAPAXI@Z","lib":"i xav:ssmechunk.obj","tier":"exact"}
 {"off":"0x1434180","name":"?ai_place@@YAXJ@Z","lib":"ailibxbox 360cache_profile:ai.obj","tier":"exact"}
 {"off":"0x143c920","name":"?ai_cast@@YA_NJJ_NFJJJJJ@Z","lib":"ailibXbox 360tag_debug:ai_script.obj","tier":"exact"}

@@ -1,4 +1,4 @@
-{"sha256":"55d495f6a91226c4c4c1febb9cf8efd1a3d0a9d00024abc8aa0d6391de5b1769","md5":"27d36045d4375c8fe0877bbad4341fcd","byte_size":26177536,"game":"halo_4","platform":"x360","arch":"ppc","build_tag":"2012-08-19_2012_retail__midnight_cache_release_internal_xex","date":"2012-08-19","symbol_count":154,"tiers":{"exact":154},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
+{"sha256":"55d495f6a91226c4c4c1febb9cf8efd1a3d0a9d00024abc8aa0d6391de5b1769","md5":"27d36045d4375c8fe0877bbad4341fcd","byte_size":26177536,"game":"halo_4","platform":"x360","arch":"ppc","build_tag":"2012-08-19_2012_retail__midnight_cache_release_internal_xex","date":"2012-08-19","symbol_count":169,"tiers":{"exact":169},"note":"offsets are absolute virtual addresses; names are MSVC-mangled (tools auto-demangle)"}
 {"off":"0x822c1578","name":"?convex_hull2d_test_circle@@YA_NFPBTreal_point2d@@0M@Z","lib":"blamlibxbox 360cache_test:convex_hulls.obj","tier":"exact"}
 {"off":"0x822c1738","name":"__unwind$68913","lib":"i Rockall:Page.obj","tier":"exact"}
 {"off":"0x822c1828","name":"__unwind$68878","lib":"i Rockall:Page.obj","tier":"exact"}
@@ -49,6 +49,7 @@
 {"off":"0x823055f8","name":"?GetFirstChunk@CRingAllocList@D3D@@QAAPAURingAllocChunk@2@XZ","lib":"i d3d9i:tile.obj","tier":"exact"}
 {"off":"0x82307ff0","name":"??0?$hkMapBase@KKU?$hkMapOperations@K@@@@QAA@PAXH@Z","lib":"i hkbase:hkMap.obj","tier":"exact"}
 {"off":"0x8230a2f8","name":"?getSizeInBytesFor@?$hkMapBase@KKU?$hkMapOperations@K@@@@SAHH@Z","lib":"i hkBase:hkMap.obj","tier":"exact"}
+{"off":"0x8230b580","name":"XGSetTextureHeader","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x8230bb08","name":"?setContactPointProperties@hkpSimpleConstraintContactMgr@@IAAPAVhkpRigidBody@@ABVhkpCdBody@@0HPAVhkpContactPointProperties@@@Z","lib":"i hkpDynamics:hkpSimpleConstraintContactMgr.obj","tier":"exact"}
 {"off":"0x8230c340","name":"?getNextKey@hkpListShape@@UBAII@Z","lib":"i blamlib:physics_model_definitions.obj","tier":"exact"}
 {"off":"0x8230eea8","name":"?set_bounds@c_draw_string@@QAAXPBTshort_rectangle2d@@@Z","lib":"blamlibxbox 360cache_test:draw_string.obj","tier":"exact"}
@@ -66,6 +67,7 @@
 {"off":"0x8231f528","name":"?draw@c_rasterizer_draw_string@@UAA_NPAVc_font_cache_base@@PBUutf32@@@Z","lib":"graphicslibxbox 360cache_test:rasterizer_text.obj","tier":"exact"}
 {"off":"0x8231f708","name":"?add_character_to_glyph_cache@c_rasterizer_draw_string@@AAAXPAVc_font_cache_base@@W4e_font_id@@W4e_utf32@@KKMMMMMM@Z","lib":"graphicslibxbox 360cache_test:rasterizer_text.obj","tier":"exact"}
 {"off":"0x8231f830","name":"?draw_character@c_rasterizer_draw_string@@EAAXPAVc_font_cache_base@@W4e_font_id@@W4e_utf32@@KKMMMMMM@Z","lib":"graphicslibxbox 360cache_test:rasterizer_text.obj","tier":"exact"}
+{"off":"0x82321f50","name":"asin","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x82322018","name":"?quaternion_normalize@@YAXPAUreal32_quaternion@@@Z","lib":"blamlibxbox 360cache_test:real_math.obj","tier":"exact"}
 {"off":"0x82322098","name":"?quaternions_interpolate@@YAXPBUreal_quaternion@@0MPAU1@@Z","lib":"blamlibxbox 360cache_test:real_math.obj","tier":"exact"}
 {"off":"0x82324ce0","name":"?getEdge@hkaiNavMeshInstance@@QBAABUEdge@hkaiNavMesh@@H@Z","lib":"i hkaiPathfinding:hkaiLineOfSightUtil.obj","tier":"exact"}
@@ -77,18 +79,22 @@
 {"off":"0x8232ece8","name":"?getEdgePosition@hkaiHierarchicalNavMeshHeuristic@@QBAXIAAVhkVector4@@@Z","lib":"i hkaiPathfinding:hkaiHierarchicalNavMeshHeuristic.obj","tier":"exact"}
 {"off":"0x8232ed70","name":"?insertSearchIndex@hkaiHeapOpenSet@@QAAXHM@Z","lib":"i hkaiPathfinding:hkaiHierarchyUtils.obj","tier":"exact"}
 {"off":"0x82330e50","name":"?real_rectangle2d_enclose_points@@YAPATreal_rectangle2d@@PAT1@JQBTreal_point2d@@@Z","lib":"blamlib:real_math.obj","tier":"exact"}
+{"off":"0x82331520","name":"strstr","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x82331fe0","name":"?projectile_aim@@YA_NU?$TagHandleOf@Uprojectile_definition@@@@PBTreal_point3d@@1_NPAM3332PATvector3d@@333PA_N@Z","lib":"objectslib:projectiles.obj","tier":"exact"}
 {"off":"0x82333b48","name":"?ai_dialogue_globals_get@@YAPAUai_dialogue_definitions@@XZ","lib":"ailibxbox 360cache_play:ai_dialogue.obj","tier":"exact"}
 {"off":"0x82334138","name":"?force_one_time_state@c_command_buffer_cache@@QAAXXZ","lib":"graphicslibxbox 360cache_test:command_buffer_cache.obj","tier":"exact"}
 {"off":"0x82335ab0","name":"??1hkaiObstacleCollector@@QAA@XZ","lib":"i hkaiPathfinding:hkaiWorld_character.obj","tier":"exact"}
 {"off":"0x82335f80","name":"?matrix4x3_transform_plane@@YAPAUplane3d@@PBUreal_matrix4x3@@PBU1@PAU1@@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
 {"off":"0x82337578","name":"?matrix4x3_rotation_from_vectors@@YAXPAUreal_matrix4x3@@PBTvector3d@@1@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
+{"off":"0x82339d60","name":"D3D_GetGpuTextureDimensions","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x8233abc8","name":"?evaluate@c_exponent_function_compact@@QBAMM@Z","lib":"i blamlibxbox 360cache_test:function_definitions.obj","tier":"exact"}
 {"off":"0x8233ae18","name":"?FindOrdnanceEquipment@@YAPAUEquipmentInstance@@JW4_equipmentAbilityType@@@Z","lib":"objectslib:equipment_types.obj","tier":"exact"}
 {"off":"0x8233bba0","name":"?IntersectAxisAlignedBox6Planes@@YAHPBUAxisAlignedBox@@U__vector4@@11111@Z","lib":"blamlibxbox 360cache_test:xboxmath_collision.obj","tier":"exact"}
 {"off":"0x8233c608","name":"?actor_move_animation_busy@@YA_NJ@Z","lib":"ailibxbox 360cache_release:actor_moving.obj","tier":"exact"}
 {"off":"0x8233d180","name":"?active_channel_contains_motion_data@c_animation_manager@@QBA_NXZ","lib":"blamlib:animation_manager.obj","tier":"exact"}
+{"off":"0x8233dc00","name":"XGGetBlockDimensions","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x8233e488","name":"??$hkaiTree_queryAabb@VDefaultTree48Storage@hkcdDynamicTree@@@@YAXPBXABVhkAabb@@PAVAabbCollector@hkaiTreeQueries@@@Z","lib":"i hkaiInternal:hkaiDynamicTree.obj","tier":"exact"}
+{"off":"0x823423b0","name":"XGGetMipLevelOffset","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x82342920","name":"?BlockSizeOfGpuFormat@D3D@@YAXKPAK0@Z","lib":"i d3d9d:texture.obj","tier":"exact"}
 {"off":"0x82344a28","name":"?setup_global_shader@c_rasterizer_global_shaders@@SAXW4e_global_shader_type@@@Z","lib":"graphicslibxbox 360cache_profile:rasterizer_global_shaders.obj","tier":"exact"}
 {"off":"0x82345b50","name":"?evaluate@c_spline2_function_compact@@QBAMM@Z","lib":"i blamlibxbox 360cache_test:function_definitions.obj","tier":"exact"}
@@ -118,12 +124,18 @@
 {"off":"0x823628f8","name":"?safe_xmmatrix_transpose@@YA?AU_XMMATRIX@@U1@@Z","lib":"i graphicslib:rasterizer_hue_saturation.obj","tier":"exact"}
 {"off":"0x82362ed8","name":"?IsPageValidButNotLoaded@PageManager@ResourceCache@Tag@@QAA_NUPageHandle@23@@Z","lib":"blamlib:PageManager.obj","tier":"exact"}
 {"off":"0x82363df8","name":"?safe_xmmatrix_multiply@@YA?AU_XMMATRIX@@U1@0@Z","lib":"i graphicslib:rasterizer_hue_saturation.obj","tier":"exact"}
+{"off":"0x82364560","name":"free","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x82364ca8","name":"?render_mesh_submit_rigid_matrix@@YAXPBUreal_matrix4x3@@@Z","lib":"graphicslibxbox 360cache_profile:render_mesh.obj","tier":"exact"}
+{"off":"0x82364d28","name":"sin","lib":"recomp:twist84","tier":"exact"}
+{"off":"0x82364f20","name":"cos","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x82365100","name":"?matrix4x3_inverse_transform_point@@YAPATreal_point3d@@PBUreal_matrix4x3@@PBT1@PAT1@@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
+{"off":"0x823687d8","name":"get_exp","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x8236a5f8","name":"?render_context_submit_valid@@YAX_N@Z","lib":"graphicslib:render_context.obj","tier":"exact"}
+{"off":"0x8236d358","name":"d_inttype","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x8236dcd8","name":"?effect_location_get_next_valid_index@@YAJPBUeffect_datum@@JF@Z","lib":"CIL library: CIL module","tier":"exact"}
 {"off":"0x8236e138","name":"?data_next_index@@YAJPAUs_data_array@@J@Z","lib":"blamlibxbox 360cache_release:data.obj","tier":"exact"}
 {"off":"0x8236eb88","name":"?game_in_progress@@YA_NXZ","lib":"blamlibxbox 360cache_test:game.obj","tier":"exact"}
+{"off":"0x8236f1b8","name":"D3DResource_GetType","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x8236f740","name":"?tag_name_strip_path@@YAPBDPBD@Z","lib":"blamlibxbox 360cache_play:tag_groups.obj","tier":"exact"}
 {"off":"0x82372728","name":"?draw_primitive@c_rasterizer@@SAXW4e_primitive_type@@JJ@Z","lib":"graphicslibxbox 360cache_test:rasterizer_primitives.obj","tier":"exact"}
 {"off":"0x823731d0","name":"??0GPUTimingMarkerSmall@D3D@@QAA@W4_PixSmallOpcodesType@@PAVCDevice@1@@Z","lib":"i d3d9i:draw.obj","tier":"exact"}
@@ -134,7 +146,10 @@
 {"off":"0x8237d688","name":"?MaterialSubmitSetTextureWithMipLevels@@YA_NPAUD3DDevice@@JJJJJ@Z","lib":"graphicslib:material_submit.obj","tier":"exact"}
 {"off":"0x8237dd88","name":"?get_specialized_surface@c_surface_group@@QAAPAVc_render_surface@@W4e_surface@@@Z","lib":"graphicslib:rasterizer_render_targets.obj","tier":"exact"}
 {"off":"0x8237f1b0","name":"?part_is_renderable@@YA_NPBUs_part@@PBUgeometry_material@@J@Z","lib":"graphicslib:render_mesh.obj","tier":"exact"}
+{"off":"0x823815f8","name":"tan","lib":"recomp:twist84","tier":"exact"}
+{"off":"0x823816d0","name":"D3DDevice_GetDeviceState","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x823825e8","name":"?squad_iterator_next@@YAPAUsquad_datum@@PAUsquad_iterator@@@Z","lib":"ailibxbox 360cache_play:squads.obj","tier":"exact"}
+{"off":"0x82383f50","name":"decomp","lib":"recomp:twist84","tier":"exact"}
 {"off":"0x82384dd0","name":"?next@c_animation_graph_universal_path_iterator@@QAA_NPAJ000J@Z","lib":"blamlibxbox 360cache_test:animation_search_path_iterator.obj","tier":"exact"}
 {"off":"0x82385310","name":"?matrix4x3_from_point_and_quaternion@@YAXPAUreal_matrix4x3@@PBTreal_point3d@@PBUreal_quaternion@@@Z","lib":"blamlibxbox 360cache_test:matrix_math.obj","tier":"exact"}
 {"off":"0x82389f58","name":"??$unary@UhkpTreeBroadPhaseSpatialTree@@U?$FixedCpu@$0EA@G@hkcdTreeQueriesStacks@@U?$RayCastWrapper@URayCastQuery@hkpTreeBroadPhaseInternals@@@?$hkcdTreeQueries@UFixedCpu@hkcdTreeQueriesStacks@@$0EA@$00@@@?$hkcdTreeQueries@UFixedCpu@hkcdTreeQueriesStacks@@$0EA@$00@@SAXABUhkpTreeBroadPhaseSpatialTree@@AAU?$FixedCpu@$0EA@G@hkcdTreeQueriesStacks@@AAU?$RayCastWrapper@URayCastQuery@hkpTreeBroadPhaseInternals@@@0@@Z","lib":"i hkpInternal:hkpTreeBroadPhase.obj","tier":"exact"}

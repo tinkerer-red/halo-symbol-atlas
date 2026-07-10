@@ -20,21 +20,21 @@ builds that never had a `.map` still get named.
 ## By the numbers
 
 - **274 binaries** across the series, keyed by SHA-256.
-- **10.6M named function instances**; **360,212 distinct symbols**.
-- Three provenance tiers: **6.45M `map`** (ground truth), **4.15M `exact`**
-  (byte/structure-identical propagation), **12.5k `fuzzy`** (≥0.905, conflict-culled).
+- **10.8M named function instances**; **371,143 distinct symbols**.
+- Three provenance tiers: **6.46M `map`** (ground truth), **4.35M `exact`**
+  (byte/structure-identical propagation), **12.7k `fuzzy`** (≥0.905, conflict-culled).
 - Game code only — Havok / C-runtime / D3D / XAudio symbols are excluded (you'd
   import those from FLIRT/SDKs anyway).
 
 | game | binaries | names | map | exact (propagated) |
 |---|---:|---:|---:|---:|
-| Halo 4 | 161 | 8,402,032 | 5,820,853 | 2,572,301 |
-| Halo 3 | 29 | 673,601 | 271,456 | 401,434 |
-| Halo Reach | 17 | 638,879 | 354,157 | 282,294 |
-| Halo 2 Anniversary | 13 | 459,511 | 0 | 459,428 |
-| Halo 2 Anniversary MP alpha | 12 | 427,739 | 0 | 427,671 |
-| Halo: CE Anniversary | 4 | 6,944 | 0 | 6,731 |
-| Halo 3: ODST | 1 | 1,492 | 0 | 1,424 |
+| Halo 4 | 161 | 8,485,952 | 5,820,853 | 2,656,173 |
+| Halo 3 | 29 | 775,244 | 285,328 | 489,116 |
+| Halo Reach | 17 | 649,694 | 354,157 | 293,107 |
+| Halo 2 Anniversary | 13 | 466,197 | 0 | 466,114 |
+| Halo 2 Anniversary MP alpha | 12 | 434,175 | 0 | 434,107 |
+| Halo: CE Anniversary | 4 | 8,774 | 0 | 8,552 |
+| Halo 3: ODST | 1 | 2,171 | 0 | 2,092 |
 
 H2A / H2A-MP / HCEA / ODST have **zero** maps of their own — every name reached
 them by propagation from Halo 4's maps (shared MCC-era engine).
@@ -74,6 +74,17 @@ See [`docs/SCHEMA.md`](docs/SCHEMA.md) and [`docs/METHODOLOGY.md`](docs/METHODOL
   layer.
 - Names are MSVC-mangled; run them through a demangler (or let IDA/Ghidra do it) for
   readable signatures.
+
+## Sources & credits
+
+- Ground-truth names come from MSVC linker `.map` files shipped/leaked with various
+  builds.
+- Additional Halo 3 (build `08172.07.03.08.2240.delta`) names come from
+  [twist84's ReXGlue recomp configs](https://github.com/twist84/halo3_cache_release_recomp)
+  ([debug](https://github.com/twist84/halo3_cache_debug_recomp)). These are
+  **demangled** and tagged `"lib":"recomp:twist84"` in the data (most other names are
+  MSVC-mangled). They fill gaps the release map's public symbols missed, then
+  propagate like any other seed.
 
 ## License
 
